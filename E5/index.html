@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misión salud · E5 · Programación y Robótica para Docentes</title>
+<meta name="description" content="Videojuego interactivo sobre el ODS 3: la Doctora Salud guía a una heroína que atrapa hábitos saludables (fruta, brócoli, agua: +1) y esquiva los no saludables (hamburgue">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E5/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#15803D;--accent2:#052E16">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E5 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      
+      <p class="eyebrow">E5 · Modelo 2022 · código 10061703 (planteamiento 1: Scratch; se elige entre 2)</p>
+      <h1>Misión salud</h1>
+      <p class="lead">Videojuego interactivo sobre el ODS 3: la Doctora Salud guía a una heroína que atrapa hábitos saludables (fruta, brócoli, agua: +1) y esquiva los no saludables (hamburguesa, refresco, dona: −1). Se empieza con 5 puntos de salud y se juega hasta llegar a 10 (victoria) o bajar a 0 (derrota). Incluye un condicional if-else (¿el hábito es sano?), un bucle while implementado con «repetir hasta que» y variables.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 4.º de Educación Primaria</li>
+        <li><b>Tema</b> Ciencias de la Naturaleza · Educación para la Salud · ODS 3 (Salud y Bienestar)</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E5_mision-salud_modelo-2022_10061703.pdf</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE5%2Fproyecto.sb3&amp;fps=30" title="Juego Misión salud en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Flechas ← → para mover a la heroína.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Salud empieza en 5. Hábito saludable +1; no saludable −1. Victoria a los 10 puntos; derrota a los 0 puntos. Sin tiempo límite.</p>
+          <h3>Pantalla final</h3>
+          <p>Dos pantallas finales: «¡Misión salud cumplida!» (Salud = 10) y «¡A reponer fuerzas!» (Salud = 0). En ambas se ocultan héroe y clones, se muestra un consejo de salud y el botón OTRA VEZ.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE5%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E5/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E5.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E5/">https://margandona.github.io/examen-programacion-robotica/E5/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Una misión de salud pública en formato arcade: atrapar lo que suma bienestar y esquivar lo que resta, con dos finales posibles (misión cumplida o reponer fuerzas).</p>
+          <p><strong>Guía:</strong> Doctora Salud 🩺 con bata y fonendoscopio; explica objetivo y reglas en la portada y queda como icono en la esquina superior izquierda durante el juego.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Portada con título, reglas, guía y botón COMENZAR.</li><li>Caen 6 hábitos: Fruta 🍎, Brócoli 🥦 y Agua 💧 (saludables, +1); Hamburguesa 🍔, Refresco 🥤 y Dona 🍩 (no saludables, −1).</li><li>La heroína 🏃 se mueve con las flechas izquierda y derecha y atrapa tocando la ficha.</li><li>Cada clon decide al nacer si es sano con un if-else y al ser atrapado suma o resta Salud.</li><li>Se empieza con Salud = 5. Al llegar a 10 se muestra «¡Misión salud cumplida!»; al bajar a 0, «¡A reponer fuerzas!». Ambos finales permiten pulsar OTRA VEZ.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado clasifica hábitos cotidianos como saludables o no saludables, los relaciona con el ODS 3 y comprende que las decisiones repetidas tienen consecuencias acumulativas sobre la salud.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Misión salud: hábitos que suman bienestar</strong><br><span class="note">4.º de Educación Primaria · Ciencias de la Naturaleza · 3 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Distinguir hábitos saludables y no saludables en la vida diaria y explicar al menos una razón de salud para cada caso (ODS 3).</li><li>Identificar una decisión como un «if-else» cotidiano (si como fruta, gano; si abuso de la comida basura, pierdo) y describir una rutina con repetición condicionada.</li><li>Usar el juego con autonomía, cumplir las normas y cooperar en una propuesta de mejora de hábitos para el aula.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivacional → Experimentación → Creación, reflexión y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivacional) Sesión 1 – Activación: clasificación en la pizarra de tarjetas de hábitos en dos columnas («suma salud» / «resta salud») y presentación del reto «Misión salud» con las reglas del juego.</li><li>(Fase STEAM: Experimentación) Sesión 2 – Juego por parejas: turnos de 5 minutos. Cada pareja anota en una tabla los hábitos que atraparon, los que esquivaron y su salud final. Después comparan resultados y explican por qué el juego empieza en 5 y no en 0.</li><li>(Fase STEAM: Creación, reflexión y difusión) Sesión 3 – Propuesta cooperativa: cada equipo diseña un «menú de recreo saludable» o un «reto de 24 horas» con tres decisiones que suman; se pega en el mural del aula y se contrasta con la pantalla final del juego.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en STEM (ciencias y pensamiento computacional), Competencia personal, social y de aprender a aprender (autocuidado), Competencia digital. DigCompEdu: 3 (práctica educativa) y 5 (empoderamiento del alumnado).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Proyecto Scratch interactivo para trabajar el ODS 3: Salud y Bienestar</td><td>Juego «Misión salud» con heroína controlable, hábitos que caen, marcador de Salud y pantallas de inicio, victoria y derrota; textos alineados con el ODS 3.</td><td class="num">01_inicio.png, 02_juego.png</td></tr><tr><td>Incluir al menos un condicional if-else</td><td>Doble uso: (1) al crear el clon, «si tipo &lt; 4 entonces es_sano = 1, si no es_sano = 0»; (2) al atrapar, «si es_sano = 1 entonces +1, si no −1».</td><td class="num">02_juego.png, codigo_ifelse.png</td></tr><tr><td>Incluir al menos un bucle while</td><td>El escenario espera en «repetir hasta que &lt;no (Salud &gt; 0) o no (Salud &lt; 10)&gt;»; el clon se mueve en «repetir hasta que &lt;atrapado = 1 o Jugando = 0&gt;». Se explica como bucle mientras en el documento.</td><td class="num">02_juego.png, codigo_while.png</td></tr><tr><td>Incluir al menos una variable</td><td>Variables globales Salud (empieza en 5), Meta (10) y Jugando (0/1); locales del clon tipo, es_sano y atrapado. Monitor de Salud visible.</td><td class="num">01_inicio.png, 02_juego.png, 03_final_win.png</td></tr><tr><td>Documento de máximo 2 páginas con la explicación y la contextualización</td><td>documento-entrega.docx: página 1 con la explicación para alumnado sin programación (variables, if-else y while) y página 2 con objetivos, nivel y actividad.</td><td class="num">documento-entrega.docx</td></tr><tr><td>Enlace al proyecto de Scratch</td><td>enlace.txt y página pública con el proyecto jugable (TurboWarp / GitHub Pages).</td><td class="num">enlace.txt, sitio web</td></tr><tr><td>Explicación comprensible para alumnado que no sabe programar</td><td>Lenguaje cotidiano con analogías («la variable es un marcador», «el if-else es un semáforo que decide», «el while es repetir mientras no se cumpla la meta»), sin jerga innecesaria.</td><td class="num">documento-entrega.docx, explicacion-programacion.md</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«Bucle while»: Scratch no tiene un bloque con ese nombre; el bucle while se implementa con «repetir hasta que &lt;condición de parada&gt;». En el escenario se repite mientras Salud esté entre 1 y 9, y en el clon mientras no esté atrapado y el juego siga activo. El documento lo explica así de forma explícita.</li><li>«Condicional if-else»: se usa el bloque «si ... entonces ... si no ...» en dos lugares (clasificar el hábito y resolver la captura) para que el alumnado vea que una misma estructura sirve para decidir y para actuar.</li><li>«Una variable»: se usan varias (Salud, Meta, Jugando y locales del clon) porque el juego necesita salud, meta y estado; el requisito de mínimo una variable se cumple con holgura.</li><li>Empezar con 5 puntos y ganar/perder a 10/0 es una decisión de diseño para dar margen de error y trabajar la tolerancia a la frustración; el enunciado no fija valores numéricos.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Proyecto Scratch interactivo para trabajar el ODS 3: Salud y Bienestar</td><td class="num">—</td><td>01_inicio.png, 02_juego.png</td><td>Sí</td></tr><tr><td>2</td><td>Incluir al menos un condicional if-else</td><td class="num">—</td><td>02_juego.png, codigo_ifelse.png</td><td>Sí</td></tr><tr><td>3</td><td>Incluir al menos un bucle while</td><td class="num">—</td><td>02_juego.png, codigo_while.png</td><td>Sí</td></tr><tr><td>4</td><td>Incluir al menos una variable</td><td class="num">—</td><td>01_inicio.png, 02_juego.png, 03_final_win.png</td><td>Sí</td></tr><tr><td>5</td><td>Documento de máximo 2 páginas con la explicación y la contextualización</td><td class="num">—</td><td>documento-entrega.docx</td><td>Sí</td></tr><tr><td>6</td><td>Enlace al proyecto de Scratch</td><td class="num">—</td><td>enlace.txt, sitio web</td><td>Sí</td></tr><tr><td>7</td><td>Explicación comprensible para alumnado que no sabe programar</td><td class="num">—</td><td>documento-entrega.docx, explicacion-programacion.md</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Distingue hábitos saludables y no saludables (40 %)</td><td>Clasifica los seis hábitos, añade otro de cada tipo y explica su efecto en la salud.</td><td>Clasifica al menos 5 de los 6 hábitos del juego y justifica dos de ellos.</td><td>Clasifica algunos hábitos, con confusiones.</td><td>No distingue todavía unos hábitos de otros.</td></tr><tr><td>C2. Explica con sus palabras el if-else y el bucle while (35 %)</td><td>Explica el if-else y el while con dos ejemplos propios y predice qué pasaría si cambia una condición.</td><td>Explica con sus palabras el if-else y el while usando un ejemplo del juego o de su vida cotidiana.</td><td>Explica una de las dos ideas o lo hace con ayuda.</td><td>No explica todavía qué hace cada estructura.</td></tr><tr><td>C3. Se compromete con hábitos saludables en el aula (25 %)</td><td>Propone tres decisiones saludables, las argumenta y se compromete a llevarlas a cabo.</td><td>Participa por parejas, respeta los turnos y propone al menos dos decisiones saludables.</td><td>Participa con ayuda y propone una decisión.</td><td>No participa en el reto o no propone decisiones.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E5_01_inicio.png" alt="Portada: título, ODS 3, reglas, Doctora Salud y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Portada: título, ODS 3, reglas, Doctora Salud y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E5_02_juego.png" alt="Juego: hábitos cayendo, heroína, marcador Salud = 5." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 juego</span>Juego: hábitos cayendo, heroína, marcador Salud = 5.</figcaption></figure><figure class="shot"><img src="capturas/E5_03_final_win.png" alt="Victoria: «¡Misión salud cumplida!», Salud = 10 y botón OTRA VEZ." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 final win</span>Victoria: «¡Misión salud cumplida!», Salud = 10 y botón OTRA VEZ.</figcaption></figure><figure class="shot"><img src="capturas/E5_04_final_lose.png" alt="Derrota: «¡A reponer fuerzas!», Salud = 0 y consejo de salud." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 final lose</span>Derrota: «¡A reponer fuerzas!», Salud = 0 y consejo de salud.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_ifelse.png" target="_blank" rel="noopener"><img src="capturas/codigo_ifelse.png" alt="«Objeto» · if-else al crear el clon (es_sano)" loading="lazy"></a><figcaption>«Objeto» · if-else al crear el clon (es_sano)</figcaption></figure><figure class="code"><a href="capturas/codigo_captura.png" target="_blank" rel="noopener"><img src="capturas/codigo_captura.png" alt="«Objeto» · Captura: if-else que suma o resta Salud" loading="lazy"></a><figcaption>«Objeto» · Captura: if-else que suma o resta Salud</figcaption></figure><figure class="code"><a href="capturas/codigo_while.png" target="_blank" rel="noopener"><img src="capturas/codigo_while.png" alt="«Escenario» · Bucle while: «repetir hasta que…»" loading="lazy"></a><figcaption>«Escenario» · Bucle while: «repetir hasta que…»</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: clasifica al menos 5 de los 6 hábitos del juego como saludables o no saludables y justifica dos de ellos (tabla de registro de la sesión 2).</li><li>Criterio 2: explica con sus palabras el if-else y el bucle while usando un ejemplo del juego o de su vida cotidiana (pregunta oral o ficha breve).</li><li>Criterio 3: participa por parejas, respeta los turnos y propone al menos dos decisiones saludables concretas en el menú de recreo (rúbrica 1–3).</li><li>Instrumentos: tabla de registro de hábitos, lista de control del juego en parejas, rúbrica del reto saludable y breve preguntas orales de cierre.</li><li>Concordancia: el juego convierte cada hábito en una decisión (+1/−1) y el marcador Salud en un indicador de bienestar; por eso la tabla de registro permite comprobar directamente el objetivo 1, y la explicación del if-else el objetivo 2.</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Cada hábito combina icono, color y nombre; el feedback añade sonido y texto, no depende solo del color.</li><li>Dos finales explican qué hacer (consejo y botón OTRA VEZ), sin tiempo límite ni vidas que se agoten de golpe.</li><li>Controles de una sola mano (flechas izquierda/derecha); el marcador Salud está siempre visible.</li><li>Texto grande y contraste alto; el documento de entrega explica los bloques con lenguaje cotidiano y analogías.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E5/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE5%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Modelo 2022 · código 10061703 (planteamiento 1: Scratch; se elige entre 2) · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

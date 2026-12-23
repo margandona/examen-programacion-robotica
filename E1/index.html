@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardián del agua · E1 · Programación y Robótica para Docentes</title>
+<meta name="description" content="Videojuego en el que un guardián del agua se mueve con las flechas para recoger objetos que cuidan el agua (gota limpia, agua potable, pez sano: +1) y esquivar los que la">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E1/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#0369A1;--accent2:#0C4A6E">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E1 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      
+      <p class="eyebrow">E1 · Modelo público 2025 · código 873481B7</p>
+      <h1>Guardián del agua</h1>
+      <p class="lead">Videojuego en el que un guardián del agua se mueve con las flechas para recoger objetos que cuidan el agua (gota limpia, agua potable, pez sano: +1) y esquivar los que la contaminan (aceite usado, basura, detergente: −1). Al llegar a 5 puntos se muestra una nueva pantalla con el mensaje final.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 3.º de Educación Primaria (adaptable a 4.º)</li>
+        <li><b>Tema</b> Ciencias de la Naturaleza · cuidado del agua (ODS 6)</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E1_guardian-del-agua_modelo-publico-2025_873481B7.pdf (duplicado: E1_duplicado_guardian-del-agua_modelo-publico-2025_873481B7.pdf)</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE1%2Fproyecto.sb3&amp;fps=30" title="Juego Guardián del agua en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Flechas ← → ↑ ↓ del teclado.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Empieza en 0. Correcto +1; incorrecto −1. Meta: 5 puntos. Sin tiempo límite.</p>
+          <h3>Pantalla final</h3>
+          <p>Fondo «¡Misión cumplida!» con consejo final y botón OTRA VEZ; los clones y el guardián se ocultan.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE1%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E1/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E1.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E1/">https://margandona.github.io/examen-programacion-robotica/E1/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Una misión ecológica: Delfín guía a un guardián que debe atrapar lo que cuida el agua y esquivar lo que la contamina.</p>
+          <p><strong>Guía:</strong> Delfín 🐬 sobre burbuja azul; explica las reglas en la portada y acompaña como icono en el juego.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Pantalla de inicio con título, reglas, guía y botón COMENZAR.</li><li>En pantalla hay 5 fichas a la vez y su tipo se sortea entre 6: 3 correctos (💧 gota limpia, 🚰 agua potable, 🐟 pez sano) y 3 incorrectos (🛢️ aceite usado, 🗑️ basura, 🧴 detergente).</li><li>El guardián se mueve con flechas ← → ↑ ↓ y atrapa tocando con su cuerpo.</li><li>Acierto: +1, sonido positivo y mensaje verde. Error: −1, sonido de error y mensaje rojo.</li><li>Al llegar a 5 puntos se muestra la pantalla final con un consejo para cuidar el agua.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado distingue acciones y residuos que cuidan o contaminan el agua y comprende que una conducta incorrecta resta, mientras que la correcta suma.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Guardianes del agua: pequeñas acciones que protegen nuestro río</strong><br><span class="note">3.º de Educación Primaria · Ciencias de la Naturaleza · 3 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Identificar acciones humanas que cuidan el agua y acciones que la contaminan (verter aceite, detergentes, basura).</li><li>Aplicar el concepto de uso responsable del agua en situaciones cotidianas del entorno cercano.</li><li>Usar el juego de forma autónoma y respetuosa, registrando sus resultados para valorar su progreso.</li><li>Colaborar en pareja para proponer un compromiso de cuidado del agua a partir de lo aprendido en el juego.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivacional → Experimentación → Creación, reflexión y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivacional) Sesión 1 – Activación: observación de una foto del río o de un charco cercano y lluvia de ideas «¿qué cuida el agua / qué la ensucia?». Presentación del reto y de las reglas del juego.</li><li>(Fase STEAM: Experimentación) Sesión 2 – Práctica en parejas: turnos de 5 minutos con el juego (en tablet u ordenador). Quien observa anota en una tabla los aciertos y errores y comprueba la puntuación del marcador. Después comparan estrategias.</li><li>(Fase STEAM: Creación, reflexión y difusión) Sesión 3 – Acción colaborativa: cada pareja propone dos acciones para proteger el agua y elabora un «compromiso de guardián» (cartel o ficha). Se enumeran aciertos y errores del juego y se debaten las consecuencias de cada uno en la vida real.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en STEM, Competencia en conciencia y expresión cultural (educación ambiental), Competencia digital. DigCompEdu: 3 (práctica docente) y 5 (empoderamiento del alumnado).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Pantalla de inicio con personaje que se mueve con las flechas (1 pt)</td><td>El sprite Guardian (guardián) responde a las 4 flechas en la pantalla de juego; la pantalla de inicio muestra reglas, guía Delfín y botón COMENZAR.</td><td class="num">01_inicio.png, 02_juego.png</td></tr><tr><td>Mensaje que explica las reglas del juego (0,5 pt)</td><td>Panel «Cómo se juega» con 4 reglas (icono + texto) y bocadillo de la guía Delfín.</td><td class="num">01_inicio.png</td></tr><tr><td>Botón para comenzar la partida (0,5 pt)</td><td>Sprite Boton: COMENZAR emite «iniciar» y pasa a OTRA VEZ en la pantalla final.</td><td class="num">01_inicio.png, 02_juego.png, 05_final.png</td></tr><tr><td>Aparición aleatoria de objetos correctos e incorrectos que caen desde arriba (1 pt)</td><td>5 clones de Objeto, cada uno en un carril fijo (sin solaparse) y con tipo aleatorio 1–6 en cada ciclo; caen desde y=160 a −1,8 px por fotograma.</td><td class="num">02_juego.png</td></tr><tr><td>Objeto correcto: reaparece o desaparece, sonido positivo y Puntos +1 (1,5 pt)</td><td>Al tocar un objeto correcto: Puntos +1, sonido positivo, feedback «¡Correcto! +1» y el objeto reaparece arriba (nuevo tipo aleatorio).</td><td class="num">04_acierto.png</td></tr><tr><td>Objeto incorrecto: vuelve arriba, sonido de error y Puntos −1 (1,5 pt)</td><td>Al tocar un objeto incorrecto: Puntos −1, sonido de error, feedback «¡Cuidado! −1» y el objeto vuelve a la parte superior.</td><td class="num">03_error.png</td></tr><tr><td>Al alcanzar 5 puntos: nueva pantalla y mensaje final (1 pt)</td><td>Con Puntos ≥ 5 se emite «fin»: fondo final, «¡Misión cumplida!», se borran clones y se oculta el guardián; botón OTRA VEZ.</td><td class="num">05_final.png, 06_reinicio.png</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«Aparición aleatoria»: se fija un carril por clon (5 carriles: x = −192, −96, 0, 96, 192) y se sortea el tipo de objeto (1–6) en cada ciclo; así los objetos no se tapan entre sí y siempre hay 5 objetos en pantalla.</li><li>«El objeto reaparece»: el objeto correcto atrapado se reubica arriba con un nuevo tipo aleatorio (equivale a desaparecer y aparecer otro); el incorrecto vuelve arriba y sigue cayendo.</li><li>Los objetos que llegan al suelo sin tocarse no penalizan: simplemente reaparecen arriba. Solo penaliza tocar un objeto incorrecto.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Pantalla de inicio con personaje que se mueve con las flechas (1 pt)</td><td class="num">1</td><td>01_inicio.png, 02_juego.png</td><td>Sí</td></tr><tr><td>2</td><td>Mensaje que explica las reglas del juego (0,5 pt)</td><td class="num">0,5</td><td>01_inicio.png</td><td>Sí</td></tr><tr><td>3</td><td>Botón para comenzar la partida (0,5 pt)</td><td class="num">0,5</td><td>01_inicio.png, 02_juego.png, 05_final.png</td><td>Sí</td></tr><tr><td>4</td><td>Aparición aleatoria de objetos correctos e incorrectos que caen desde arriba (1 pt)</td><td class="num">1</td><td>02_juego.png</td><td>Sí</td></tr><tr><td>5</td><td>Objeto correcto: reaparece o desaparece, sonido positivo y Puntos +1 (1,5 pt)</td><td class="num">1,5</td><td>04_acierto.png</td><td>Sí</td></tr><tr><td>6</td><td>Objeto incorrecto: vuelve arriba, sonido de error y Puntos −1 (1,5 pt)</td><td class="num">1,5</td><td>03_error.png</td><td>Sí</td></tr><tr><td>7</td><td>Al alcanzar 5 puntos: nueva pantalla y mensaje final (1 pt)</td><td class="num">1</td><td>05_final.png, 06_reinicio.png</td><td>Sí</td></tr><tr><td>8</td><td>Explicación de la situación de aprendizaje (1,5 pt): título, objetivos, contenidos, dinámicas y evaluación · se redacta en el aplicativo del examen</td><td class="num">1,5</td><td>situacion-aprendizaje.md (contenido listo para copiar en el aplicativo; el modelo no permite incluir la parte didáctica en el documento Word)</td><td>Sí</td></tr><tr><td>9</td><td>Explicación de los elementos de programación (1,5 pt): variables, bucles/condicionales y capturas del código</td><td class="num">1,5</td><td>explicacion-programacion.md, documento-entrega.docx y presentación interactiva (web)</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">Total repartido por el modelo: <strong>10,0 pt</strong> (sobre 10). El resto hasta 10 corresponde a la SdA y a la explicación de programación. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Clasifica acciones que cuidan o contaminan el agua (40 %)</td><td>Clasifica las seis fichas, justifica cada una con una razón y propone otro ejemplo propio.</td><td>Identifica al menos tres acciones que cuidan el agua y tres que la contaminan a partir de las fichas del juego.</td><td>Identifica algunas acciones correctas, pero confunde varias o no las justifica.</td><td>No distingue todavía acciones que cuidan el agua de las que la contaminan.</td></tr><tr><td>C2. Explica el marcador y el efecto de sus decisiones (35 %)</td><td>Explica el marcador y predice cómo cambiará según sus decisiones antes de jugar.</td><td>Participa en los turnos, respeta las reglas y explica qué significa el marcador.</td><td>Juega con ayuda y explica el marcador de forma incompleta.</td><td>No participa en los turnos o no relaciona el marcador con sus decisiones.</td></tr><tr><td>C3. Propone compromisos para cuidar el agua (25 %)</td><td>Propone dos compromisos concretos, viables y originales, y anima a otros a cumplirlos.</td><td>Propone dos compromisos concretos y viables para cuidar el agua.</td><td>Propone un compromiso o lo formula de forma poco concreta.</td><td>No propone compromisos o no se relacionan con el agua.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E1_01_inicio.png" alt="Pantalla de inicio: reglas, guía Delfín y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Pantalla de inicio: reglas, guía Delfín y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E1_02_juego.png" alt="Juego: 5 fichas en sus carriles, guardián y marcador." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 juego</span>Juego: 5 fichas en sus carriles, guardián y marcador.</figcaption></figure><figure class="shot"><img src="capturas/E1_03_error.png" alt="Error: tocar un objeto incorrecto resta 1 y muestra feedback." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 error</span>Error: tocar un objeto incorrecto resta 1 y muestra feedback.</figcaption></figure><figure class="shot"><img src="capturas/E1_04_acierto.png" alt="Acierto: objeto correcto, +1 y feedback positivo." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 acierto</span>Acierto: objeto correcto, +1 y feedback positivo.</figcaption></figure><figure class="shot"><img src="capturas/E1_05_final.png" alt="Final: «¡Misión cumplida!» y botón OTRA VEZ." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 final</span>Final: «¡Misión cumplida!» y botón OTRA VEZ.</figcaption></figure><figure class="shot"><img src="capturas/E1_06_reinicio.png" alt="Reinicio verificado: vuelve al juego con Puntos = 0." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 reinicio</span>Reinicio verificado: vuelve al juego con Puntos = 0.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_movimiento.png" target="_blank" rel="noopener"><img src="capturas/codigo_movimiento.png" alt="«Guardian» · Movimiento con las cuatro flechas" loading="lazy"></a><figcaption>«Guardian» · Movimiento con las cuatro flechas</figcaption></figure><figure class="code"><a href="capturas/codigo_clon.png" target="_blank" rel="noopener"><img src="capturas/codigo_clon.png" alt="«Objeto» · Clon: carril, caída, captura y reaparición" loading="lazy"></a><figcaption>«Objeto» · Clon: carril, caída, captura y reaparición</figcaption></figure><figure class="code"><a href="capturas/codigo_fin.png" target="_blank" rel="noopener"><img src="capturas/codigo_fin.png" alt="«Escenario» · Detectar la meta y «Boton» · OTRA VEZ" loading="lazy"></a><figcaption>«Escenario» · Detectar la meta y «Boton» · OTRA VEZ</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: identifica al menos tres acciones que cuidan el agua y tres que la contaminan a partir de las fichas del juego (tabla de observación).</li><li>Criterio 2: participa en los turnos, respeta las reglas y explica qué significa el marcador (lista de control).</li><li>Criterio 3: propone dos compromisos concretos y viables para cuidar el agua (rúbrica de la ficha de compromiso, 1–3).</li><li>Instrumentos: tabla de aciertos/errores por pareja, lista de control de observación y ficha de compromiso de guardián.</li><li>Concordancia: la dinámica del juego trabajando acierto↔acción correcta y error↔acción incorrecta permite evaluar de forma directa la comprensión de los contenidos.</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Reglas y fichas con icono + texto; el acierto y el error no dependen solo del color (sonido, icono y mensaje escrito).</li><li>Contraste alto y tipografía grande en los paneles; marcador siempre visible.</li><li>Sin tiempo máximo: el juego no mete prisa y permite repetir las partidas.</li><li>Controles con teclado estándar (flechas); no exige ratón.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E1/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE1%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Modelo público 2025 · código 873481B7 · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

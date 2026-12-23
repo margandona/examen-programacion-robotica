@@ -1,0 +1,55 @@
+# E7 · Dos contenedores — rúbrica y checklist
+
+
+> **Qué rúbrica se ha seguido.** Para el examen manda la **rúbrica del modelo** (los criterios con los que se puntúa el enunciado; en E1 con puntos por apartado y en el resto con 10 puntos al conjunto). Además, cada situación de aprendizaje incluye una **rúbrica de 4 niveles** para evaluar al alumnado. Al final hay una checklist para comprobar la entrega en dos minutos. Las rúbricas de las Actividades 1–3 del máster son otra cosa: están explicadas en ../00_RUBRICA.md.
+
+## 1. Rúbrica del modelo de examen (la que puntúa el examen)
+
+| # | Criterio del modelo | Peso (pt) | Evidencia (archivos y capturas de `entrega/`) | ¿Cumple? |
+|---|---|---|---|---|
+| 1 | Juego Scratch para clasificar objetos en dos categorías | — | 01_inicio.png, 02_juego.png | Sí |
+| 2 | Los objetos caen aleatoriamente desde arriba | — | 02_juego.png | Sí |
+| 3 | El alumno arrastra el objeto a la categoría correspondiente | — | 02_juego.png, 03_acierto.png, 04_error.png | Sí |
+| 4 | Puntos visibles: +1 si acierta | — | 02_juego.png, 03_acierto.png | Sí |
+| 5 | −1 si falla en la clasificación | — | 04_error.png | Sí |
+| 6 | El juego termina cuando el alumno obtiene 10 puntos | — | 05_final.png, 06_reinicio.png | Sí |
+| 7 | Explicación de la programación y contextualización didáctica (2 páginas) | — | documento-entrega.docx, presentación interactiva (web) | Sí |
+| 8 | Enlace al proyecto y archivo .sb3 | — | enlace.txt, entrega/ | Sí |
+
+El modelo asigna **10 puntos al conjunto** y no reparte puntos por apartado (a diferencia del modelo público de E1, que sí lo hace): por eso la columna Peso figura como «—». Se enumeran todos los criterios que menciona el enunciado y la evidencia que los cubre.
+
+## 2. Rúbrica de evaluación de la situación de aprendizaje (4 niveles)
+
+Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.
+
+| Criterio (peso) | 4 · Avanzado | 3 · Logrado | 2 · En desarrollo | 1 · Inicial |
+|---|---|---|---|---|
+| C1. Clasifica residuos en orgánicos e inorgánicos (40 %) | Clasifica los seis residuos, añade dos ejemplos propios y explica su destino. | Clasifica correctamente al menos 5 de los 6 residuos del juego. | Clasifica algunos residuos, con confusiones. | No asigna todavía los residuos a su contenedor. |
+| C2. Asocia cada categoría a su contenedor y a su tratamiento (35 %) | Explica compost y reciclaje con ejemplos y ventajas para el entorno. | Asocia cada categoría a su contenedor (marrón/azul) y a su tratamiento (compost o reciclaje) con un ejemplo. | Asocia los contenedores, pero no explica su tratamiento. | No relaciona la categoría con un contenedor. |
+| C3. Aplica la separación en el aula y registra (25 %) | Cumple el registro semanal, propone una mejora y la comparte. | Participa en la separación del aula y en el registro diario con constancia y respeto. | Participa de forma irregular. | No participa en la separación ni en el registro. |
+
+Ponderación propuesta sobre 100: 40 / 35 / 25. El nivel 3 coincide con los criterios que aparecen en `situacion-aprendizaje.md`; el 4 exige ampliar o transferir. Se usa para heteroevaluación y coevaluación. Texto completo y contexto en situacion-aprendizaje.md.
+
+## 3. Checklist de la entrega
+
+- [x] `entrega/proyecto.sb3` abre en Scratch 3 / TurboWarp y se jugó de verdad en el QA (ver qa.md).
+- [x] `entrega/proyecto.zip` contiene `proyecto.sb3`.
+- [x] Enlace público verificado sin sesión: el reproductor de TurboWarp carga el proyecto y responde a la bandera y a COMENZAR (ver qa.md).
+- [x] `entrega/documento-entrega.docx` con 2 páginas, validado con `validate.py` y exportado con Word real.
+- [x] Presentación interactiva publicada en la web (`presentacion/`) y comprobada: carga sin errores, es interactiva y el enlace está al comienzo del `.docx`.
+- [x] 6 capturas reales del juego y 6 figuras de bloques generadas desde el `.sb3`.
+- [x] Rúbrica de 4 niveles de la SdA incluida en `situacion-aprendizaje.md`, en el `.docx` y en la presentación.
+- [x] Función (bloque propio) `reaparecer`: `definir reaparecer` + 3 llamadas (nacer, salir por abajo, fallar).
+- [x] Nota sobre el temario: los modelos dicen «tema 2», pero los elementos de programación están en el Tema 3 de los materiales 26/27 (explicada en `explicacion-programacion.md`).
+
+## 4. Cómo comprobarlo tú mismo
+
+1. Abre la página pública o el `.sb3` y juega una partida completa hasta el final y el reinicio.
+2. Contrasta cada fila de la tabla 1 con el archivo de la columna «Evidencia».
+3. Abre `entrega/documento-entrega.docx` y comprueba las páginas (2), la programación, la contextualización y las capturas.
+4. Revisa que la rúbrica de la tabla 2 no cambia de nivel sin cambiar la evidencia (nivel 3 = criterio logrado).
+
+## Ver también
+
+- ficha-enunciado.md · situacion-aprendizaje.md · explicacion-programacion.md · qa.md
+- Rúbrica de los 8 ejemplos

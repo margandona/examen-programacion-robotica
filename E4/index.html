@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta del patrimonio · E4 · Programación y Robótica para Docentes</title>
+<meta name="description" content="El búho guía al protagonista por tres escenarios (museo arqueológico, plaza medieval y palacio de las artes). Con las flechas se avanza y con arriba o espacio se salta: l">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E4/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#9A3412;--accent2:#431407">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E4 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      
+      <p class="eyebrow">E4 · Examen 2 · código 10182142 (Pregunta 1; incluye propuesta de Pregunta 2)</p>
+      <h1>Ruta del patrimonio</h1>
+      <p class="lead">El búho guía al protagonista por tres escenarios (museo arqueológico, plaza medieval y palacio de las artes). Con las flechas se avanza y con arriba o espacio se salta: los objetos del patrimonio flotan y se recogen saltando (+2) y los que no son patrimonio están en el suelo (−1 y desaparecen). La puntuación tiene tope en 6 y la ruta termina tras completar el tercer escenario.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 5.º–6.º de Educación Primaria</li>
+        <li><b>Tema</b> Ciencias Sociales · educación patrimonial y patrimonio cultural local</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E4_ruta-del-patrimonio_examen-2_10182142.pdf</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE4%2Fproyecto.sb3&amp;fps=30" title="Juego Ruta del patrimonio en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Flechas ← → para moverse; ↑ o barra espaciadora para saltar.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Empieza en 0. Patrimonio +2; no patrimonio −1 (y desaparece). Tope y máximo: 6 puntos.</p>
+          <h3>Pantalla final</h3>
+          <p>Fondo «¡Fin de la ruta!» con mensaje sobre conservar y compartir el patrimonio y botón OTRA VEZ.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE4%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E4/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/pregunta-2-appinventor.md" download>Propuesta de la Pregunta 2: App Inventor (.md)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E4.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E4/">https://margandona.github.io/examen-programacion-robotica/E4/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Una ruta por el patrimonio local: el búho Búho guía a un explorador que saltando recupera piezas del patrimonio y esquiva lo que no forma parte de nuestra historia.</p>
+          <p><strong>Guía:</strong> Búho 🦉 sobre óvalo oscuro; explica reglas en la portada y queda como icono en la barra superior del juego.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Portada con reglas, guía y botón COMENZAR.</li><li>Escena 1 (Museo arqueológico): Vasija romana 🏺 +2, Escultura íbera 🗿 +2; Refresco 🥤 −1.</li><li>Escena 2 (Plaza medieval): Escudo medieval 🛡️ +2, Códice medieval 📜 +2; Videojuego 🎮 −1.</li><li>Escena 3 (Palacio de las artes): Pintura mural 🖼️ +2, Violín antiguo 🎻 +2; Comida basura 🍔 −1.</li><li>Al recoger los dos objetos patrimoniales de la escena se avanza a la siguiente; tras la tercera se muestra la pantalla final.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado identifica bienes del patrimonio cultural (arqueológico, medieval y artístico) y distingue lo que pertenece al pasado y merece conservación de objetos de consumo actual.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Ruta del patrimonio: un videojuego para conocer y cuidar nuestra historia</strong><br><span class="note">5.º–6.º de Educación Primaria · Ciencias Sociales · 4 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Identificar en el entorno y en el juego bienes del patrimonio cultural y clasificarlos por su época o tipo (arqueológico, medieval, artístico).</li><li>Explicar la importancia de conservar y difundir el patrimonio local frente a lo que no es patrimonio.</li><li>Usar las coordenadas, el movimiento y el salto para resolver una ruta con obstáculos y objetos de valor.</li><li>Colaborar en una investigación sobre un bien patrimonial cercano y presentarlo al grupo.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivacional → Experimentación → Creación → Reflexión, autoevaluación y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivacional) Sesión 1 – Activación: paseo virtual por imágenes del patrimonio local; lluvia de ideas «¿qué es patrimonio?» y clasificación inicial con tarjetas. Presentación del juego y de las reglas.</li><li>(Fase STEAM: Experimentación) Sesión 2 – Juego por parejas: partidas a «Ruta del patrimonio» anotando aciertos, errores y por qué cada objeto pertenece o no al patrimonio. Puesta en común de los objetos que más dudan.</li><li>(Fase STEAM: Creación) Sesión 3 – Investigación cooperativa: cada equipo elige un bien patrimonial cercano (o de la escena) y elabora una ficha con foto/dibujo, época, materiales, estado de conservación y una propuesta de mejora.</li><li>(Fase STEAM: Reflexión, autoevaluación y difusión) Sesión 4 – Ruta física y digital: se exponen las fichas y se organiza un pequeño «museo del aula» o recorrido por el centro; se vuelve a jugar para comprobar el avance en aciertos.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en conciencia y expresión cultural, Competencia en STEM, Competencia personal, social y de aprender a aprender y Competencia digital. DigCompEdu: 3, 4 y 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Al menos un personaje principal y elementos que enseñen sobre el patrimonio cultural</td><td>Protagonista (Heroe) acompañado por el búho Guia; 6 objetos patrimoniales con etiqueta y nombre (vasija romana, escultura íbera, escudo medieval, códice medieval, pintura mural, violín antiguo).</td><td class="num">01_inicio.png, 02_escena1.png, 05_escena2.png, 06_escena3.png</td></tr><tr><td>El personaje recolecta objetos del patrimonio que otorgan puntos</td><td>Los objetos de patrimonio flotan a y = −40 y se recogen al tocarlos saltando: +2 puntos, sonido positivo y mensaje «¡Patrimonio! +2».</td><td class="num">02_escena1.png, 05_escena2.png</td></tr><tr><td>Movimiento con flechas izquierda-derecha y arriba/espacio para saltar</td><td>Heroe cambia x ±6,5 con ←/→ y salta con ↑ o espacio; un contador VelY simula la gravedad y solo se puede saltar desde el suelo.</td><td class="num">04_escena1_error.png, 05_escena2.png</td></tr><tr><td>Avanzar por al menos 3 escenarios hasta llegar a uno final con mensaje de fin de juego</td><td>Fondos escena1 (Museo arqueológico), escena2 (Plaza medieval), escena3 (Palacio de las artes) y final («¡Fin de la ruta!»). El escenario lleva Escena 1→2→3 y emite «fin» al completar la tercera.</td><td class="num">02_escena1.png, 05_escena2.png, 06_escena3.png, 07_final.png</td></tr><tr><td>En cada escenario, un mínimo de 2 objetos vinculados con el patrimonio cultural (+2 cada uno)</td><td>Escena 1: Vasija romana y Escultura íbera; escena 2: Escudo medieval y Códice medieval; escena 3: Pintura mural y Violín antiguo. Cada uno suma +2.</td><td class="num">02_escena1.png, 05_escena2.png, 06_escena3.png</td></tr><tr><td>En cada escenario, 1 objeto no relacionado con el patrimonio (−1 y desaparece)</td><td>Escena 1: Refresco; escena 2: Videojuego; escena 3: Comida basura. Al tocarlos: Puntos −1, sonido de error y desaparecen.</td><td class="num">04_escena1_error.png</td></tr><tr><td>El juego termina cuando llega a un máximo de 6 puntos</td><td>La variable Puntos nunca supera 6 (tope tras cada +2). El final se muestra al completar los dos objetos de patrimonio del tercer escenario; si se alcanzó el tope, termina con 6.</td><td class="num">07_final.png</td></tr><tr><td>Explicación escrita: programación, contextualización didáctica y capturas</td><td>explicacion-programacion.md (3 secciones), situacion-aprendizaje.md y documento-entrega.docx de 3 páginas (programación / contextualización / capturas).</td><td class="num">documento-entrega.docx, presentación interactiva (web)</td></tr><tr><td>Enlace al proyecto de Scratch compartido y archivo .sb3</td><td>enlace.txt, entrega/proyecto.sb3 y entrega/proyecto.zip</td><td class="num">entrega/</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«+2 por objeto patrimonial, −1 por no patrimonial, máximo de 6 puntos»: se implementa un tope real en 6 (si al sumar 2 se supera 6, se ajusta a 6). Cada escenario ofrece 2 objetos patrimoniales (+4 como máximo) y 1 ajeno (−1); la ruta recorre los tres escenarios y termina al completar los dos objetos patrimoniales del tercero, con la puntuación que se tenga (hasta 6).</li><li>«Saltar con flecha arriba o espacio»: se detecta el borde de la pulsación (variable was_jump) y solo se impulsa si el héroe está en el suelo (y ≤ −104), para evitar saltos infinitos manteniendo la tecla.</li><li>Los objetos de patrimonio están a y = −40 (hay que saltar para tocarlos) y los no patrimoniales a y = −116 (se esquivan saltando por encima o se tocan y desaparecen).</li><li>Al cambiar de escenario el héroe vuelve a la posición inicial en el suelo y VelY = 0; los objetos de la escena nueva aparecen tras 0,8 s para evitar recogerlos en el aire.</li><li>Se incluye una propuesta completa de la Pregunta 2 (App Inventor) en pregunta-2-appinventor.md; no se generan .aia/.apk porque requieren el entorno MIT App Inventor.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Al menos un personaje principal y elementos que enseñen sobre el patrimonio cultural</td><td class="num">—</td><td>01_inicio.png, 02_escena1.png, 05_escena2.png, 06_escena3.png</td><td>Sí</td></tr><tr><td>2</td><td>El personaje recolecta objetos del patrimonio que otorgan puntos</td><td class="num">—</td><td>02_escena1.png, 05_escena2.png</td><td>Sí</td></tr><tr><td>3</td><td>Movimiento con flechas izquierda-derecha y arriba/espacio para saltar</td><td class="num">—</td><td>04_escena1_error.png, 05_escena2.png</td><td>Sí</td></tr><tr><td>4</td><td>Avanzar por al menos 3 escenarios hasta llegar a uno final con mensaje de fin de juego</td><td class="num">—</td><td>02_escena1.png, 05_escena2.png, 06_escena3.png, 07_final.png</td><td>Sí</td></tr><tr><td>5</td><td>En cada escenario, un mínimo de 2 objetos vinculados con el patrimonio cultural (+2 cada uno)</td><td class="num">—</td><td>02_escena1.png, 05_escena2.png, 06_escena3.png</td><td>Sí</td></tr><tr><td>6</td><td>En cada escenario, 1 objeto no relacionado con el patrimonio (−1 y desaparece)</td><td class="num">—</td><td>04_escena1_error.png</td><td>Sí</td></tr><tr><td>7</td><td>El juego termina cuando llega a un máximo de 6 puntos</td><td class="num">—</td><td>07_final.png</td><td>Sí</td></tr><tr><td>8</td><td>Explicación escrita: programación, contextualización didáctica y capturas</td><td class="num">—</td><td>documento-entrega.docx, presentación interactiva (web)</td><td>Sí</td></tr><tr><td>9</td><td>Enlace al proyecto de Scratch compartido y archivo .sb3</td><td class="num">—</td><td>entrega/</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Identifica el patrimonio cultural y lo distingue de lo que no lo es (40 %)</td><td>Identifica los seis bienes, los clasifica por época o tipo y aporta un ejemplo cercano.</td><td>Identifica en el juego al menos cuatro bienes del patrimonio y explica por qué los otros tres no lo son.</td><td>Reconoce algunos bienes, pero confunde objetos no patrimoniales.</td><td>No distingue todavía el patrimonio de los objetos de consumo.</td></tr><tr><td>C2. Explica la importancia de conservar y difundir el patrimonio (30 %)</td><td>Argumenta con dos razones y propone una acción de conservación o difusión.</td><td>Explica con una razón por qué hay que conservar el patrimonio local.</td><td>Menciona el patrimonio sin justificar su conservación.</td><td>No explica por qué importa conservarlo.</td></tr><tr><td>C3. Participa en la investigación y la ruta patrimonial (30 %)</td><td>Aporta un bien patrimonial, hace una ficha completa (época, material, importancia) y la presenta.</td><td>Participa en el equipo, elabora su ficha y la presenta al grupo.</td><td>Participa de forma parcial o la ficha está incompleta.</td><td>No participa en la investigación ni en la presentación.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E4_01_inicio.png" alt="Portada: reglas, búho guía y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Portada: reglas, búho guía y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E4_02_escena1.png" alt="Escena 1 (Museo arqueológico) con héroe, objetos y marcador." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 escena1</span>Escena 1 (Museo arqueológico) con héroe, objetos y marcador.</figcaption></figure><figure class="shot"><img src="capturas/E4_03_escena1_vasija.png" alt="Acierto: recoger la Vasija romana suma +2." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 escena1 vasija</span>Acierto: recoger la Vasija romana suma +2.</figcaption></figure><figure class="shot"><img src="capturas/E4_04_escena1_error.png" alt="Error: tocar el Refresco resta 1 y desaparece." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 escena1 error</span>Error: tocar el Refresco resta 1 y desaparece.</figcaption></figure><figure class="shot"><img src="capturas/E4_05_escena2.png" alt="Escena 2 (Plaza medieval) con los tres objetos." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 escena2</span>Escena 2 (Plaza medieval) con los tres objetos.</figcaption></figure><figure class="shot"><img src="capturas/E4_06_escena3.png" alt="Escena 3 (Palacio de las artes) con los tres objetos." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 escena3</span>Escena 3 (Palacio de las artes) con los tres objetos.</figcaption></figure><figure class="shot"><img src="capturas/E4_07_final.png" alt="Final: «¡Fin de la ruta!» con Puntos = 6 y botón OTRA VEZ." loading="lazy" width="480" height="360"><figcaption><span class="bn">07 final</span>Final: «¡Fin de la ruta!» con Puntos = 6 y botón OTRA VEZ.</figcaption></figure><figure class="shot"><img src="capturas/E4_08_reinicio.png" alt="Reinicio verificado: vuelve a la escena 1 con Puntos = 0." loading="lazy" width="480" height="360"><figcaption><span class="bn">08 reinicio</span>Reinicio verificado: vuelve a la escena 1 con Puntos = 0.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_salto.png" target="_blank" rel="noopener"><img src="capturas/codigo_salto.png" alt="«Heroe» · Movimiento, salto y gravedad" loading="lazy"></a><figcaption>«Heroe» · Movimiento, salto y gravedad</figcaption></figure><figure class="code"><a href="capturas/codigo_patrimonio.png" target="_blank" rel="noopener"><img src="capturas/codigo_patrimonio.png" alt="«Objeto» · Objetos del patrimonio (+2)" loading="lazy"></a><figcaption>«Objeto» · Objetos del patrimonio (+2)</figcaption></figure><figure class="code"><a href="capturas/codigo_no_patrimonio.png" target="_blank" rel="noopener"><img src="capturas/codigo_no_patrimonio.png" alt="«Objeto» · Objetos ajenos (−1 y desaparecen)" loading="lazy"></a><figcaption>«Objeto» · Objetos ajenos (−1 y desaparecen)</figcaption></figure><figure class="code"><a href="capturas/codigo_escena.png" target="_blank" rel="noopener"><img src="capturas/codigo_escena.png" alt="«Escenario» · Avanzar de escena y final" loading="lazy"></a><figcaption>«Escenario» · Avanzar de escena y final</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: reconoce al menos cuatro de los seis objetos patrimoniales y explica por qué los tres objetos no patrimoniales no lo son (tabla de registro del juego).</li><li>Criterio 2: la ficha del bien patrimonial incluye época, materiales, importancia y una acción de conservación (rúbrica 1–3).</li><li>Criterio 3: participa en el trabajo en equipo y presenta su aportación al grupo (lista de control y coevaluación).</li><li>Criterio 4: utiliza el juego con autonomía y respeta las reglas (observación directa).</li><li>Instrumentos: ficha de registro de partidas, rúbrica de investigación, lista de control y ficha de coevaluación.</li><li>Concordancia: la recogida de bienes patrimoniales (+2) frente a objetos ajenos (−1) trabaja de forma directa la discriminación de lo que pertenece al patrimonio del entorno.</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Cada objeto lleva nombre e icono; el patrimonio y lo ajeno se distinguen por icono, sonido y mensaje, no solo por color.</li><li>Pistas escritas en la barra inferior de cada escena («coge el escudo y el códice; esquiva lo que no es del pasado»).</li><li>Dos teclas para saltar (↑ o espacio) y sin tiempo límite; reinicio inmediato.</li><li>Contraste alto, texto grande y pantalla final con síntesis del mensaje educativo.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E4/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE4%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/pregunta-2-appinventor.md" download>pregunta-2-appinventor.md</a></td><td>Propuesta de la Pregunta 2: App Inventor (.md)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Examen 2 · código 10182142 (Pregunta 1; incluye propuesta de Pregunta 2) · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

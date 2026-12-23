@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safari de los reinos · E3 · Programación y Robótica para Docentes</title>
+<meta name="description" content="La exploradora da la bienvenida y presenta los tres reinos; los animales caen desde arriba y el alumnado los arrastra hasta Mamíferos, Aves o Reptiles. Cada acierto suma ">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E3/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#B45309;--accent2:#78350F">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E3 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      
+      <p class="eyebrow">E3 · Examen final 02610 · código 10219163 (planteamiento 1; fuente Studocu)</p>
+      <h1>Safari de los reinos</h1>
+      <p class="lead">La exploradora da la bienvenida y presenta los tres reinos; los animales caen desde arriba y el alumnado los arrastra hasta Mamíferos, Aves o Reptiles. Cada acierto suma +1 con sonido y cada error resta −1 con un sonido distinto; la puntuación se ve siempre y el juego termina automáticamente al acumular 10 puntos.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 3.º de Educación Primaria</li>
+        <li><b>Tema</b> Ciencias de la Naturaleza · clasificación de animales en Mamíferos, Aves y Reptiles</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E3_safari-de-los-reinos_examen-final-02610_10219163_studocu.pdf</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE3%2Fproyecto.sb3&amp;fps=30" title="Juego Safari de los reinos en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Ratón o dedo: pulsar y arrastrar la ficha hasta su reino.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Empieza en 0. Acierto +1; error −1. Meta: 10 puntos. Sin tiempo límite.</p>
+          <h3>Pantalla final</h3>
+          <p>Fondo «¡Safari completado!» con las características de mamíferos, aves y reptiles; botón OTRA VEZ.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE3%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E3/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E3.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E3/">https://margandona.github.io/examen-programacion-robotica/E3/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Un safari de clasificación: la exploradora recibe al alumnado y le reta a devolver cada animal al reino al que pertenece antes de sumar 10 aciertos.</p>
+          <p><strong>Guía:</strong> Exploradora 🤠 en la portada con bocadillo de bienvenida; icono 🤠 en la esquina superior izquierda durante el juego.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Bienvenida con reglas, guía y botón COMENZAR.</li><li>Caen 6 animales distintos (Elefante 🐘, Perro 🐕, Águila 🦅, Pingüino 🐧, Lagarto 🦎, Serpiente 🐍) en carriles aleatorios.</li><li>Se arrastra cada ficha a Mamíferos 🐾, Aves 🪶 o Reptiles 🐍.</li><li>Acierto: +1, suena bien y la ficha desaparece. Error: −1, suena mal y la ficha vuelve arriba.</li><li>Con 10 puntos: pantalla final «¡Safari completado!» con las claves de cada reino y botón OTRA VEZ.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado clasifica vertebrados por sus cubiertas corporales y rasgos observables (pelo, plumas, escamas) y aprende a justificar la categoría.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Safari de los reinos: clasificamos la fauna del planeta</strong><br><span class="note">3.º de Educación Primaria · Ciencias de la Naturaleza · 3 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Clasificar animales vertebrados en mamíferos, aves y reptiles usando rasgos observables (pelo, plumas, escamas).</li><li>Justificar la clasificación con al menos una característica y un ejemplo.</li><li>Usar el juego como herramienta de repaso y autorregulación, anotando aciertos y errores.</li><li>Colaborar en un mural colectivo de los tres reinos.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivacional → Experimentación → Creación, reflexión y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivacional) Sesión 1 – Activación: observación de imágenes de los seis animales del juego; tarjetas «pelo / plumas / escamas» y primera hipótesis de clasificación en grupo.</li><li>(Fase STEAM: Experimentación) Sesión 2 – Juego y registro: por parejas, juegan a «Safari de los reinos» y anotan en una tabla cada animal con su reino y la pista que lo justifica. Puesta en común de los errores más frecuentes (pingüino).</li><li>(Fase STEAM: Creación, reflexión y difusión) Sesión 3 – Mural colectivo: cada equipo recibe un reino y elabora una columna del mural «Safari de los reinos» con tres animales, sus características y un dibujo; se presenta y cruza con las categorías del juego.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en STEM, Competencia en comunicación lingüística, Competencia digital y Competencia personal, social y de aprender a aprender. DigCompEdu: 3 y 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Personaje principal que guía + varios objetos para clasificar + tres elementos que representen las categorías</td><td>Guía «Exploradora» 🤠; 6 animales en fichas; tres zonas: Zona_Mamiferos 🐾, Zona_Aves 🪶 y Zona_Reptiles 🐍.</td><td class="num">01_inicio.png, 02_juego.png</td></tr><tr><td>Escenario de bienvenida y escenario de juego</td><td>Fondo «inicio» con bienvenida/reglas y fondo «juego» con la barra de instrucciones y las zonas; se añade fondo «final» al completar la meta.</td><td class="num">01_inicio.png, 02_juego.png, 05_final.png</td></tr><tr><td>Sonidos distintos de acierto y error y puntuación acumulada visible</td><td>Sonido positivo y sonido de error; monitor de Puntos siempre visible arriba a la derecha.</td><td class="num">02_juego.png, 03_acierto.png, 04_error.png</td></tr><tr><td>La guía da la bienvenida y explica la dinámica y las tres categorías</td><td>Bocadillo de bienvenida en la portada: «Arrastra cada animal a su reino: Mamíferos (pelo), Aves (plumas) y Reptiles (escamas)».</td><td class="num">01_inicio.png</td></tr><tr><td>Los objetos comienzan a moverse o caer desde diferentes lugares</td><td>Los clones aparecen en 4 carriles aleatorios sin repetir el anterior; el tipo es aleatorio entre 6 animales.</td><td class="num">02_juego.png</td></tr><tr><td>Categorías ubicadas en una fila en la parte inferior</td><td>Zona_Mamiferos, Zona_Aves y Zona_Reptiles alineadas a y = −133 en la parte inferior del escenario.</td><td class="num">02_juego.png</td></tr><tr><td>Arrastrar a la categoría; acierto +1, suena y el objeto desaparece para volver a aparecer; error suena distinto y −1</td><td>Arrastre con ratón/dedo; si el tipo corresponde a la zona: Puntos +1, sonido positivo, mensaje y «borrar este clon» (el flujo de clones hace aparecer otro); si no, Puntos −1, sonido de error y la ficha vuelve arriba.</td><td class="num">03_acierto.png, 04_error.png</td></tr><tr><td>El juego concluye automáticamente al acumularse 10 puntos</td><td>El escenario comprueba Puntos ≥ 10, emite «fin» y muestra la pantalla final con OTRA VEZ.</td><td class="num">05_final.png, 06_reinicio.png</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«Varios objetos para clasificar»: 6 animales, dos por reino (Elefante y Perro; Águila y Pingüino; Lagarto y Serpiente); los pingüinos son aves aunque no vuelen, lo que da pie a debate en clase.</li><li>«El objeto desaparece para volver a aparecer»: el clon atrapado se borra y el flujo de creación sigue generando nuevas fichas; nunca se agota el juego.</li><li>Se añade una pantalla final (no exigida de forma explícita en este modelo) porque el resto del catálogo y la buena práctica de juego la incluyen; el modelo pide «escenario de bienvenida y otro de juego», y el final actúa como cierre de la dinámica.</li><li>«Práctica: examen final 02610 (fuente Studocu)»: se resuelve el planteamiento 1 (Scratch); el planteamiento 2 de App Inventor no se desarrolla aquí.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Personaje principal que guía + varios objetos para clasificar + tres elementos que representen las categorías</td><td class="num">—</td><td>01_inicio.png, 02_juego.png</td><td>Sí</td></tr><tr><td>2</td><td>Escenario de bienvenida y escenario de juego</td><td class="num">—</td><td>01_inicio.png, 02_juego.png, 05_final.png</td><td>Sí</td></tr><tr><td>3</td><td>Sonidos distintos de acierto y error y puntuación acumulada visible</td><td class="num">—</td><td>02_juego.png, 03_acierto.png, 04_error.png</td><td>Sí</td></tr><tr><td>4</td><td>La guía da la bienvenida y explica la dinámica y las tres categorías</td><td class="num">—</td><td>01_inicio.png</td><td>Sí</td></tr><tr><td>5</td><td>Los objetos comienzan a moverse o caer desde diferentes lugares</td><td class="num">—</td><td>02_juego.png</td><td>Sí</td></tr><tr><td>6</td><td>Categorías ubicadas en una fila en la parte inferior</td><td class="num">—</td><td>02_juego.png</td><td>Sí</td></tr><tr><td>7</td><td>Arrastrar a la categoría; acierto +1, suena y el objeto desaparece para volver a aparecer; error suena distinto y −1</td><td class="num">—</td><td>03_acierto.png, 04_error.png</td><td>Sí</td></tr><tr><td>8</td><td>El juego concluye automáticamente al acumularse 10 puntos</td><td class="num">—</td><td>05_final.png, 06_reinicio.png</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Clasifica animales en mamíferos, aves y reptiles (40 %)</td><td>Clasifica los seis animales, añade otro de cada reino y justifica con dos características.</td><td>Clasifica correctamente al menos 5 de los 6 animales y justifica dos de ellos.</td><td>Clasifica algunos animales, con confusiones en las características.</td><td>No asigna todavía los animales a su reino.</td></tr><tr><td>C2. Justifica con características observables (35 %)</td><td>Explica las características con precisión y las relaciona con otros animales conocidos.</td><td>Justifica la clasificación con al menos una característica y un ejemplo.</td><td>Menciona características sin relacionarlas con el reino.</td><td>No aporta características para justificar.</td></tr><tr><td>C3. Colabora en el mural y usa el juego con autonomía (25 %)</td><td>Ayuda a organizar el mural, aporta tres animales y anima a participar.</td><td>Colabora en el mural de su reino, aporta un máximo de tres animales y los presenta al grupo.</td><td>Participa de forma irregular en el mural o presenta con ayuda.</td><td>No participa en el trabajo colaborativo.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E3_01_inicio.png" alt="Bienvenida de la exploradora con reglas y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Bienvenida de la exploradora con reglas y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E3_02_juego.png" alt="Juego: tres zonas, fichas cayendo y marcador." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 juego</span>Juego: tres zonas, fichas cayendo y marcador.</figcaption></figure><figure class="shot"><img src="capturas/E3_03_acierto.png" alt="Acierto: +1, sonido positivo y feedback." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 acierto</span>Acierto: +1, sonido positivo y feedback.</figcaption></figure><figure class="shot"><img src="capturas/E3_04_error.png" alt="Error: −1 sobre el reino equivocado y feedback de error." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 error</span>Error: −1 sobre el reino equivocado y feedback de error.</figcaption></figure><figure class="shot"><img src="capturas/E3_05_final.png" alt="Final: «¡Safari completado!» con las claves de los tres reinos." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 final</span>Final: «¡Safari completado!» con las claves de los tres reinos.</figcaption></figure><figure class="shot"><img src="capturas/E3_06_reinicio.png" alt="Reinicio verificado con Puntos = 0." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 reinicio</span>Reinicio verificado con Puntos = 0.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_funcion.png" target="_blank" rel="noopener"><img src="capturas/codigo_funcion.png" alt="«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba" loading="lazy"></a><figcaption>«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba</figcaption></figure><figure class="code"><a href="capturas/codigo_crear_clon.png" target="_blank" rel="noopener"><img src="capturas/codigo_crear_clon.png" alt="«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_caer.png" target="_blank" rel="noopener"><img src="capturas/codigo_caer.png" alt="«Objeto» · Bucle de caída y llamada a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Bucle de caída y llamada a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_arrastre.png" target="_blank" rel="noopener"><img src="capturas/codigo_arrastre.png" alt="«Objeto» · Agarrar y arrastrar con el puntero" loading="lazy"></a><figcaption>«Objeto» · Agarrar y arrastrar con el puntero</figcaption></figure><figure class="code"><a href="capturas/codigo_comprobar.png" target="_blank" rel="noopener"><img src="capturas/codigo_comprobar.png" alt="«Objeto» · Comprobar la zona al soltar" loading="lazy"></a><figcaption>«Objeto» · Comprobar la zona al soltar</figcaption></figure><figure class="code"><a href="capturas/codigo_fin.png" target="_blank" rel="noopener"><img src="capturas/codigo_fin.png" alt="«Escenario» · Detectar la meta y «Boton» · OTRA VEZ" loading="lazy"></a><figcaption>«Escenario» · Detectar la meta y «Boton» · OTRA VEZ</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: clasifica los seis animales del juego en su reino con al menos 5 aciertos (tabla de registro).</li><li>Criterio 2: justifica dos animales con una característica observable (cuaderno y mural).</li><li>Criterio 3: participa en los turnos y respeta las reglas del juego (lista de control).</li><li>Instrumentos: tabla de registro de partidas, rúbrica de la columna del mural (1–3) y preguntas orales de cierre.</li><li>Concordancia: la mecánica de arrastre y el feedback inmediato convierten cada error en una oportunidad de revisar la característica diferencial del reino.</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Etiquetas de texto + icono en zonas y fichas; el color no es el único indicador.</li><li>Feedback con sonido, mensaje e icono; marcador permanente.</li><li>Sin tiempo límite; se puede repetir el juego y usar turnos por parejas.</li><li>Contraste alto y tipografía grande en las pantallas de inicio y final.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E3/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE3%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Examen final 02610 · código 10219163 (planteamiento 1; fuente Studocu) · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

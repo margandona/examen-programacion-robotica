@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de estados · E2 · Programación y Robótica para Docentes</title>
+<meta name="description" content="La científica del laboratorio explica el objetivo y las tres categorías. Los objetos caen desde arriba en posiciones aleatorias y el alumnado los arrastra hasta Sólido, L">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E2/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#3730A3;--accent2:#1E1B4B">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E2 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      
+      <p class="eyebrow">E2 · Modelo 2025 · código 10224123</p>
+      <h1>Laboratorio de estados</h1>
+      <p class="lead">La científica del laboratorio explica el objetivo y las tres categorías. Los objetos caen desde arriba en posiciones aleatorias y el alumnado los arrastra hasta Sólido, Líquido o Gas; cada acierto suma +1 y cada error resta −1, con sonidos y marcador visible. El juego termina al alcanzar 10 puntos.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 4.º de Educación Primaria</li>
+        <li><b>Tema</b> Ciencias de la Naturaleza · estados de la materia (Sólido, Líquido, Gas)</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E2_laboratorio-de-estados_modelo-2025_10224123.pdf</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE2%2Fproyecto.sb3&amp;fps=30" title="Juego Laboratorio de estados en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Ratón o dedo: pulsar y arrastrar cada objeto hasta su categoría.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Empieza en 0. Acierto +1; error −1. Meta: 10 puntos. Sin tiempo límite.</p>
+          <h3>Pantalla final</h3>
+          <p>Fondo «¡Laboratorio completado!» con definiciones de sólido, líquido y gas; botón OTRA VEZ.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE2%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E2/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E2.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E2/">https://margandona.github.io/examen-programacion-robotica/E2/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Un laboratorio donde los materiales caen del techo y cada aprendiz de científico debe devolverlos a su estado: sólido, líquido o gas.</p>
+          <p><strong>Guía:</strong> Científica 🥼: explica el objetivo y las tres categorías en la portada; en el juego queda como icono junto a la barra de instrucciones.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Portada con objetivo, reglas, las tres categorías explicadas por la científica y botón COMENZAR.</li><li>Caen fichas con 6 objetos: Hielo y Roca (sólidos), Agua y Leche (líquidos), Vapor y Aire (gases).</li><li>El alumnado mantiene pulsado el objeto, lo arrastra hasta una de las tres zonas de la parte inferior y lo suelta.</li><li>Acierto: +1, sonido positivo, mensaje «¡Correcto! +1» y el objeto desaparece. Error: −1, sonido de error y mensaje «Revisa: −1».</li><li>Al llegar a 10 puntos se muestra la pantalla final con la síntesis de los tres estados.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado clasifica materiales por su estado y justifica la categoría con sus propiedades (forma, volumen, fluidez).</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Científicos del aula: investigamos los estados de la materia</strong><br><span class="note">4.º de Educación Primaria · Ciencias de la Naturaleza · 3 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Clasificar materiales cotidianos en sólidos, líquidos y gases a partir de sus propiedades observables.</li><li>Describir con vocabulario científico los cambios de estado sencillos (hielo→agua, agua→vapor).</li><li>Utilizar el juego para comprobar hipótesis y explicar por qué un objeto pertenece a cada categoría.</li><li>Trabajar en equipo asumiendo roles en una práctica de laboratorio escolar.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivacional → Experimentación → Creación, reflexión y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivacional) Sesión 1 – Experimento inicial: con hielo, agua y un vaso de agua caliente se observan los tres estados. El alumnado anota propiedades en una tabla y anticipa cómo clasificará los objetos del juego.</li><li>(Fase STEAM: Experimentación) Sesión 2 – Juego y registro: parejas juegan a «Laboratorio de estados»; cada estudiante anota tres aciertos y tres errores y explica en su cuaderno por qué el objeto iba en esa categoría. Puesta en común de dudas.</li><li>(Fase STEAM: Creación, reflexión y difusión) Sesión 3 – Laboratorio colaborativo: por equipos, construyen una «ficha de material» con un objeto real o dibujado, su estado y una justificación; presentan la ficha al resto y comparan con la pantalla final del juego.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en STEM, Competencia en comunicación lingüística, Competencia digital. DigCompEdu: 3 (práctica docente) y 5 (empoderamiento del alumnado).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Escenario de introducción: un científico explica el objetivo y las categorías</td><td>Guía «Científica» 🥼 en el fondo de inicio (bocadillo con objetivo) y panel de reglas; leyenda de los tres estados en la pantalla final.</td><td class="num">01_inicio.png</td></tr><tr><td>Los objetos caen aleatoriamente desde la parte superior</td><td>Objeto crea clones cada 1,4 s; cada clon elige tipo 1–6 al azar y un carril aleatorio sin repetir el anterior, y cae desde y = 160.</td><td class="num">02_juego.png</td></tr><tr><td>Arrastrar los objetos a la categoría correspondiente en la parte inferior</td><td>Tres zonas separadas (Zona_Solido, Zona_Liquido, Zona_Gas) con etiqueta e icono. Se arrastra con «ratón pulsado» + «tocando el puntero» y se suelta para comprobar la zona.</td><td class="num">02_juego.png, 03_acierto.png, 04_error.png</td></tr><tr><td>Acierto +1 punto y error −1 punto</td><td>Al soltar: si el tipo corresponde a la zona, Puntos +1; si se suelta sobre otra zona, Puntos −1. Si se suelta fuera, no penaliza.</td><td class="num">03_acierto.png, 04_error.png</td></tr><tr><td>El juego finaliza al alcanzar 10 puntos</td><td>El escenario comprueba Puntos ≥ Meta (10) y emite «fin»: fondo final, sin clones y botón OTRA VEZ.</td><td class="num">05_final.png</td></tr><tr><td>Sonidos para aciertos y errores</td><td>Sonido positivo en el acierto y sonido de error en el fallo, sincronizados con el feedback visual.</td><td class="num">03_acierto.png, 04_error.png</td></tr><tr><td>Marcador con la puntuación visible en todo momento</td><td>Monitor de la variable Puntos en la esquina superior derecha, presente en inicio, juego y final.</td><td class="num">01_inicio.png, 02_juego.png, 05_final.png</td></tr><tr><td>Documento de 3 páginas, enlace al proyecto y .sb3 comprimido</td><td>documento-entrega.docx (3 páginas), enlace.txt, proyecto.sb3 y proyecto.zip.</td><td class="num">entrega/</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«El científico» es un personaje guía: aparece a tamaño grande en la portada con el objetivo y las categorías, y como icono 🥼 en la esquina superior izquierda durante el juego.</li><li>Para que «caigan aleatoriamente» sin taparse, cada objeto elige un carril al azar entre 4 (x = −180, −60, 60, 180) sin repetir el del objeto anterior; el tipo de objeto (1–6) también es aleatorio.</li><li>Soltar un objeto fuera de las zonas no resta (solo se penaliza una clasificación incorrecta en una zona equivocada) para evitar frustración en Educación Primaria.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Escenario de introducción: un científico explica el objetivo y las categorías</td><td class="num">—</td><td>01_inicio.png</td><td>Sí</td></tr><tr><td>2</td><td>Los objetos caen aleatoriamente desde la parte superior</td><td class="num">—</td><td>02_juego.png</td><td>Sí</td></tr><tr><td>3</td><td>Arrastrar los objetos a la categoría correspondiente en la parte inferior</td><td class="num">—</td><td>02_juego.png, 03_acierto.png, 04_error.png</td><td>Sí</td></tr><tr><td>4</td><td>Acierto +1 punto y error −1 punto</td><td class="num">—</td><td>03_acierto.png, 04_error.png</td><td>Sí</td></tr><tr><td>5</td><td>El juego finaliza al alcanzar 10 puntos</td><td class="num">—</td><td>05_final.png</td><td>Sí</td></tr><tr><td>6</td><td>Sonidos para aciertos y errores</td><td class="num">—</td><td>03_acierto.png, 04_error.png</td><td>Sí</td></tr><tr><td>7</td><td>Marcador con la puntuación visible en todo momento</td><td class="num">—</td><td>01_inicio.png, 02_juego.png, 05_final.png</td><td>Sí</td></tr><tr><td>8</td><td>Documento de 3 páginas, enlace al proyecto y .sb3 comprimido</td><td class="num">—</td><td>entrega/</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Clasifica materiales en sólido, líquido y gas (40 %)</td><td>Clasifica los seis objetos y justifica con dos propiedades cada estado.</td><td>Clasifica correctamente al menos 5 de los 6 objetos del juego y justifica dos de ellos.</td><td>Clasifica correctamente algunos objetos, con errores en los cambios de estado.</td><td>No asocia todavía los objetos con su estado.</td></tr><tr><td>C2. Explica los cambios de estado con vocabulario científico (35 %)</td><td>Explica dos cambios de estado con ejemplos nuevos y usa el vocabulario científico con precisión.</td><td>Describe con vocabulario científico los cambios de estado (sólido→líquido, líquido→gas) y da un ejemplo.</td><td>Nombra los estados, pero describe los cambios de forma incompleta.</td><td>No describe los cambios de estado.</td></tr><tr><td>C3. Usa el juego para comprobar hipótesis (25 %)</td><td>Formula una hipótesis, la comprueba con varias partidas y explica la estrategia que mejor funciona.</td><td>Utiliza el juego para comprobar hipótesis y explica por qué el material es sólido, líquido o gaseoso.</td><td>Juega con ayuda y explica sus decisiones de forma parcial.</td><td>No relaciona las acciones del juego con la clasificación.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E2_01_inicio.png" alt="Portada: objetivo, reglas, científica y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Portada: objetivo, reglas, científica y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E2_02_juego.png" alt="Juego: fichas cayendo en carriles, tres zonas y marcador." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 juego</span>Juego: fichas cayendo en carriles, tres zonas y marcador.</figcaption></figure><figure class="shot"><img src="capturas/E2_03_acierto.png" alt="Acierto: +1, feedback positivo y sonido." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 acierto</span>Acierto: +1, feedback positivo y sonido.</figcaption></figure><figure class="shot"><img src="capturas/E2_04_error.png" alt="Error: −1 sobre la zona equivocada y feedback de error." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 error</span>Error: −1 sobre la zona equivocada y feedback de error.</figcaption></figure><figure class="shot"><img src="capturas/E2_05_final.png" alt="Final: «¡Laboratorio completado!» con definiciones y OTRA VEZ." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 final</span>Final: «¡Laboratorio completado!» con definiciones y OTRA VEZ.</figcaption></figure><figure class="shot"><img src="capturas/E2_06_reinicio.png" alt="Reinicio verificado con Puntos = 0." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 reinicio</span>Reinicio verificado con Puntos = 0.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_funcion.png" target="_blank" rel="noopener"><img src="capturas/codigo_funcion.png" alt="«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba" loading="lazy"></a><figcaption>«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba</figcaption></figure><figure class="code"><a href="capturas/codigo_crear_clon.png" target="_blank" rel="noopener"><img src="capturas/codigo_crear_clon.png" alt="«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_caer.png" target="_blank" rel="noopener"><img src="capturas/codigo_caer.png" alt="«Objeto» · Bucle de caída y llamada a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Bucle de caída y llamada a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_arrastre.png" target="_blank" rel="noopener"><img src="capturas/codigo_arrastre.png" alt="«Objeto» · Agarrar y arrastrar con el puntero" loading="lazy"></a><figcaption>«Objeto» · Agarrar y arrastrar con el puntero</figcaption></figure><figure class="code"><a href="capturas/codigo_comprobar.png" target="_blank" rel="noopener"><img src="capturas/codigo_comprobar.png" alt="«Objeto» · Comprobar la zona al soltar" loading="lazy"></a><figcaption>«Objeto» · Comprobar la zona al soltar</figcaption></figure><figure class="code"><a href="capturas/codigo_fin.png" target="_blank" rel="noopener"><img src="capturas/codigo_fin.png" alt="«Escenario» · Detectar la meta y «Boton» · OTRA VEZ" loading="lazy"></a><figcaption>«Escenario» · Detectar la meta y «Boton» · OTRA VEZ</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: clasifica correctamente al menos 5 de los 6 objetos del juego y justifica dos de ellos con propiedades (tabla de observación).</li><li>Criterio 2: identifica un cambio de estado en el experimento y usa el término adecuado (cuaderno de laboratorio).</li><li>Criterio 3: usa el juego con autonomía y respeta los turnos (lista de control).</li><li>Instrumentos: cuaderno de laboratorio, rúbrica de la ficha de material (1–3) y registro de la partida (puntos y errores).</li><li>Concordancia: el juego exige asignar cada material a su estado y el registro de errores permite detectar concepciones erróneas (por ejemplo, considerar el vapor como «aire»).</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Zonas y fichas con icono + etiqueta; no dependen solo del color.</li><li>Feedback multimodal: sonido, texto e icono; el marcador permanece visible.</li><li>Arrastre sencillo sin tiempo límite y sin penalizar cuando se suelta fuera de las zonas.</li><li>Tipografía grande y contraste alto en fondos y carteles.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E2/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE2%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Modelo 2025 · código 10224123 · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

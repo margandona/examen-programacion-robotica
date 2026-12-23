@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clasifica y recicla · E8 · Programación y Robótica para Docentes</title>
+<meta name="description" content="Práctica de examen basada en un simulacro no oficial de Studocu. La Parte 1 pide diseñar un juego Scratch de tres contenedores (Papel/Cartón, Vidrio y Plástico): explicar">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E8/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#0F766E;--accent2:#134E4A">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E8 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      <p class="badge">SIMULACRO NO OFICIAL · fuente Studocu · práctica de examen</p>
+      <p class="eyebrow">E8 · Simulacro de examen (Studocu) · fuente no oficial</p>
+      <h1>Clasifica y recicla</h1>
+      <p class="lead">Práctica de examen basada en un simulacro no oficial de Studocu. La Parte 1 pide diseñar un juego Scratch de tres contenedores (Papel/Cartón, Vidrio y Plástico): explicar la lógica de caída y clasificación, diseñar una situación de aprendizaje y proponer la evaluación. La Parte 2 plantea cinco preguntas técnicas breves sobre Scratch. Se resuelven ambas partes por escrito y se acompaña un proyecto jugable coherente con la respuesta.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 4.º de Educación Primaria</li>
+        <li><b>Tema</b> Ciencias de la Naturaleza · Clasificación de residuos en tres contenedores (Papel/Cartón, Vidrio, Plástico)</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E8_clasifica-y-recicla_simulacro-studocu-no-oficial.pdf</li>
+      </ul>
+    </header>
+
+    <div class="warning"><strong>SIMULACRO NO OFICIAL · fuente Studocu.</strong> Esta página resuelve un simulacro de examen publicado en Studocu como práctica: no es un examen oficial de UNIR ni reproduce preguntas de convocatorias oficiales. Las respuestas escritas (Pregunta 1 A–C y Pregunta 2 A–E) están disponibles en los documentos descargables.</div>
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE8%2Fproyecto.sb3&amp;fps=30" title="Juego Clasifica y recicla en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Ratón o dedo: pulsar y arrastrar la ficha hasta el contenedor.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Empieza en 0. Acierto +1; error −1. Meta: 10 puntos. Sin tiempo límite.</p>
+          <h3>Pantalla final</h3>
+          <p>Fondo «¡Reciclaje completado!» con las claves de Papel/Cartón, Vidrio y Plástico; botón OTRA VEZ.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE8%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E8/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/respuestas-simulacro.md" download>Respuestas escritas del simulacro (.md)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E8.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E8/">https://margandona.github.io/examen-programacion-robotica/E8/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Un simulacro de examen convertido en proyecto real: tres contenedores, seis residuos y una guía científica para practicar la clasificación en Papel/Cartón, Vidrio y Plástico.</p>
+          <p><strong>Guía:</strong> Científica 🥼 (del reciclaje): explica reglas y contenedores en la portada; queda como icono en la esquina superior izquierda durante el juego.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Portada con reglas, guía y botón COMENZAR.</li><li>Caen 6 residuos: Periódico 📰, Caja de cartón 📦, Botella de vidrio 🍾, Tarro de vidrio 🫙, Botella de plástico 🧴 y Bolsa de plástico 🛍️.</li><li>Se arrastra cada residuo al contenedor Papel/Cartón, Vidrio o Plástico.</li><li>Acierto: +1, suena bien y la ficha desaparece. Error sobre otro contenedor: −1, suena mal y la ficha vuelve arriba.</li><li>Al llegar a 10 puntos: pantalla final con las claves de los tres contenedores y botón OTRA VEZ.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado clasifica residuos cotidianos en tres flujos de reciclaje, justifica su decisión y reconoce la importancia de reducir, reutilizar y reciclar.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Clasifica y recicla: científicos del reciclaje en marcha</strong><br><span class="note">4.º de Educación Primaria · Ciencias de la Naturaleza · 4 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Clasificar residuos cotidianos en Papel/Cartón, Vidrio y Plástico y justificar la categoría a partir de sus propiedades y del ciclo de reciclaje (área de Ciencias de la Naturaleza).</li><li>Usar el juego y sus registros digitales para comprobar hipótesis, comunicar resultados y crear una infografía digital sencilla sobre el reciclaje (competencia digital).</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivacional → Experimentación → Creación y reflexión (fuera de pantalla) → Difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivacional) Sesión 1 – Activación: exploración de residuos reales del aula; lluvia de ideas sobre qué material es cada uno y a qué contenedor iría. Presentación del reto digital y de las reglas del juego.</li><li>(Fase STEAM: Experimentación) Sesión 2 – Juego y registro: parejas juegan a «Clasifica y recicla» en tablet u ordenador y anotan aciertos y errores en una tabla. El docente registra las dificultades para trabajarlas.</li><li>(Fase STEAM: Creación y reflexión (fuera de pantalla)) Sesión 3 – Actividad colaborativa fuera de la pantalla: «La patrulla del reciclaje». En equipos de 4, el grupo diseña y monta en el aula o en el patio tres cajas/estaciones de reciclaje con carteles y un pequeño protocolo; durante una semana registra en papel lo recogido y lo compara con el juego.</li><li>(Fase STEAM: Difusión) Sesión 4 – Comunicación digital: cada equipo elabora una infografía digital muy sencilla (Canva, PowerPoint o dibujo digital) con las tres categorías y un consejo de reducción; se comparte en la web o blog del centro.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en STEM, Competencia digital, Competencia personal, social y de aprender a aprender y Competencia en comunicación lingüística. DigCompEdu: 3, 4 y 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Q1.A: describir la lógica de caída, posiciones aleatorias y condición de categoría</td><td>respuestas-simulacro.md (Q1.A), prog y figuras de código (caída, arrastre y comprobación).</td><td class="num">02_juego.png, codigo_crear_clon.png, codigo_comprobar.png</td></tr><tr><td>Q1.B: diseñar una SdA con título, 2 objetivos (competencia digital y Ciencias), contenidos y actividad colaborativa fuera de pantalla</td><td>situacion-aprendizaje.md y documento-entrega.docx (Q1.B).</td><td class="num">documento-entrega.docx</td></tr><tr><td>Q1.C: criterios e instrumentos para evaluar producto y proceso, y cómo evaluar la lógica más allá de la ejecución</td><td>respuestas-simulacro.md (Q1.C) y apartado de evaluación del documento.</td><td class="num">documento-entrega.docx</td></tr><tr><td>Q2.A–E: responder las cinco preguntas técnicas breves</td><td>respuestas-simulacro.md (Q2) y documento-entrega.docx.</td><td class="num">documento-entrega.docx</td></tr><tr><td>Proyecto Scratch coherente con la respuesta: introducción con guía, objetos que caen, tres zonas, +1/−1 y fin a 10 puntos</td><td>Proyecto «Clasifica y recicla»: guía científica, 3 zonas (Papel/Cartón, Vidrio, Plástico), 6 residuos, +1/−1, meta 10 y monitor visible.</td><td class="num">01_inicio.png, 02_juego.png, 05_final.png</td></tr><tr><td>Etiquetar la práctica como simulacro no oficial</td><td>Todos los entregables y la web llevan la etiqueta SIMULACRO NO OFICIAL · fuente Studocu; no se presenta como examen oficial de UNIR.</td><td class="num">README.md, documento-entrega.docx, presentación interactiva (web)</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>El simulacro de Studocu no es un examen oficial de UNIR: se usa como práctica y así se etiqueta en todos los archivos.</li><li>El enunciado original muestra las fórmulas de posición entre paréntesis que no se ven en la extracción de texto; se asume el sistema de coordenadas estándar de Scratch (x de −240 a 240, y de −180 a 180). El proyecto usa carriles fijos con carril aleatorio sin repetir el anterior para que la caída sea aleatoria en horizontal y las fichas no se solapen.</li><li>Q2.C pregunta por el rango de la coordenada x para que un objeto aparezca siempre en la parte derecha: se responde 0 &lt; x &lt; 240 (valores positivos), recomendando descontar el ancho del objeto (p. ej. 20–220).</li><li>Para Q1.B se piden exactamente dos objetivos, uno vinculado a la competencia digital y otro al área de Ciencias, tal como dice el enunciado; la SdA amplía después con contenidos y evaluación.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Q1.A: describir la lógica de caída, posiciones aleatorias y condición de categoría</td><td class="num">—</td><td>02_juego.png, codigo_crear_clon.png, codigo_comprobar.png</td><td>Sí</td></tr><tr><td>2</td><td>Q1.B: diseñar una SdA con título, 2 objetivos (competencia digital y Ciencias), contenidos y actividad colaborativa fuera de pantalla</td><td class="num">—</td><td>documento-entrega.docx</td><td>Sí</td></tr><tr><td>3</td><td>Q1.C: criterios e instrumentos para evaluar producto y proceso, y cómo evaluar la lógica más allá de la ejecución</td><td class="num">—</td><td>documento-entrega.docx</td><td>Sí</td></tr><tr><td>4</td><td>Q2.A–E: responder las cinco preguntas técnicas breves</td><td class="num">—</td><td>documento-entrega.docx</td><td>Sí</td></tr><tr><td>5</td><td>Proyecto Scratch coherente con la respuesta: introducción con guía, objetos que caen, tres zonas, +1/−1 y fin a 10 puntos</td><td class="num">—</td><td>01_inicio.png, 02_juego.png, 05_final.png</td><td>Sí</td></tr><tr><td>6</td><td>Etiquetar la práctica como simulacro no oficial</td><td class="num">—</td><td>README.md, documento-entrega.docx, presentación interactiva (web)</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Clasifica residuos en papel/cartón, vidrio y plástico (40 %)</td><td>Clasifica los seis residuos, justifica dos por sus propiedades o ciclo de reciclaje y añade un ejemplo propio.</td><td>Clasifica correctamente al menos 5 de los 6 residuos del juego y justifica dos de ellos.</td><td>Clasifica algunos residuos, con confusiones entre materiales.</td><td>No asigna todavía los residuos a su contenedor.</td></tr><tr><td>C2. Participa en la patrulla del reciclaje y registra (30 %)</td><td>Coordina el registro, anima al equipo y explica una acción de reducción o reutilización.</td><td>Participa en el montaje y registro de la patrulla del reciclaje y explica una acción de reducción o reutilización.</td><td>Participa con ayuda o el registro está incompleto.</td><td>No participa en la patrulla.</td></tr><tr><td>C3. Elabora la infografía digital y comunica (30 %)</td><td>La infografía incluye las tres categorías, un ejemplo y un consejo, con formato cuidado, y la presenta al grupo.</td><td>La infografía digital incluye las tres categorías, un ejemplo por categoría y un consejo, con ortografía y formato legibles.</td><td>La infografía está incompleta o tiene errores de formato.</td><td>No elabora la infografía.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E8_01_inicio.png" alt="Portada: reglas, guía científica y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Portada: reglas, guía científica y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E8_02_juego.png" alt="Juego: tres contenedores, residuos cayendo y marcador." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 juego</span>Juego: tres contenedores, residuos cayendo y marcador.</figcaption></figure><figure class="shot"><img src="capturas/E8_03_acierto.png" alt="Acierto: +1, feedback positivo y sonido." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 acierto</span>Acierto: +1, feedback positivo y sonido.</figcaption></figure><figure class="shot"><img src="capturas/E8_04_error.png" alt="Error: −1 sobre el contenedor equivocado y feedback de error." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 error</span>Error: −1 sobre el contenedor equivocado y feedback de error.</figcaption></figure><figure class="shot"><img src="capturas/E8_05_final.png" alt="Final: «¡Reciclaje completado!» con las claves de los tres contenedores." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 final</span>Final: «¡Reciclaje completado!» con las claves de los tres contenedores.</figcaption></figure><figure class="shot"><img src="capturas/E8_06_reinicio.png" alt="Reinicio verificado: vuelve al juego con Puntos = 0." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 reinicio</span>Reinicio verificado: vuelve al juego con Puntos = 0.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_funcion.png" target="_blank" rel="noopener"><img src="capturas/codigo_funcion.png" alt="«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba" loading="lazy"></a><figcaption>«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba</figcaption></figure><figure class="code"><a href="capturas/codigo_crear_clon.png" target="_blank" rel="noopener"><img src="capturas/codigo_crear_clon.png" alt="«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_caer.png" target="_blank" rel="noopener"><img src="capturas/codigo_caer.png" alt="«Objeto» · Bucle de caída y llamada a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Bucle de caída y llamada a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_arrastre.png" target="_blank" rel="noopener"><img src="capturas/codigo_arrastre.png" alt="«Objeto» · Agarrar y arrastrar con el puntero" loading="lazy"></a><figcaption>«Objeto» · Agarrar y arrastrar con el puntero</figcaption></figure><figure class="code"><a href="capturas/codigo_comprobar.png" target="_blank" rel="noopener"><img src="capturas/codigo_comprobar.png" alt="«Objeto» · Comprobar la zona al soltar" loading="lazy"></a><figcaption>«Objeto» · Comprobar la zona al soltar</figcaption></figure><figure class="code"><a href="capturas/codigo_fin.png" target="_blank" rel="noopener"><img src="capturas/codigo_fin.png" alt="«Escenario» · Detectar la meta y «Boton» · OTRA VEZ" loading="lazy"></a><figcaption>«Escenario» · Detectar la meta y «Boton» · OTRA VEZ</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: clasifica correctamente al menos 5 de los 6 residuos del juego y justifica dos de ellos con sus propiedades o su ciclo de reciclaje.</li><li>Criterio 2: participa en el montaje y registro de la patrulla del reciclaje y explica una acción de reducción o reutilización (rúbrica de equipo).</li><li>Criterio 3: la infografía digital incluye las tres categorías, un ejemplo por categoría y un consejo, con ortografía y formato legibles.</li><li>Instrumentos: tabla de registro de partidas, rúbrica de la patrulla (trabajo cooperativo y exactitud del registro), rúbrica de la infografía (contenido, claridad y uso digital) y breve cuestionario final.</li><li>Concordancia: el juego trabaja la clasificación (criterio 1); la patrulla traslada la clasificación al entorno real (criterio 2); la infografía digital exige comunicar lo aprendido con la competencia digital (criterio 3).</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Tres contenedores y fichas con icono, nombre y color; feedback por sonido, texto e icono.</li><li>Sin tiempo límite, sin penalización fuera de las zonas y con reinicio inmediato.</li><li>Actividad colaborativa con roles y opción de infografía con plantilla, pictogramas o audio.</li><li>Documento y presentación con texto grande y contraste alto; el simulacro se etiqueta como práctica no oficial.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E8/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE8%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/respuestas-simulacro.md" download>respuestas-simulacro.md</a></td><td>Respuestas escritas del simulacro (.md)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Simulacro de examen (Studocu) · fuente no oficial · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

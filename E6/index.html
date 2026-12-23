@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No estás solo/a · E6 · Programación y Robótica para Docentes</title>
+<meta name="description" content="Animación interactiva en tres escenarios (patio, aula y cierre) sobre una situación ficticia de ciberacoso. El personaje principal se mueve con las flechas o arrastrando ">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E6/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#0F766E;--accent2:#042F2E">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E6 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      
+      <p class="eyebrow">E6 · Modelo F 2025 · código 10221000</p>
+      <h1>No estás solo/a</h1>
+      <p class="lead">Animación interactiva en tres escenarios (patio, aula y cierre) sobre una situación ficticia de ciberacoso. El personaje principal se mueve con las flechas o arrastrando el ratón; tres secundarios (quien se ríe, una amiga y la profesora) se desplazan e interactúan con él mostrando diálogos. Un temporizador real decreciente de 60 segundos marca el ritmo; al agotarse aparece un sobre clicable que abre la escena de cierre con tres herramientas: pedir ayuda, guardar pruebas y no difundir.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 5.º–6.º de Educación Primaria (adaptable a ESO con mediación)</li>
+        <li><b>Tema</b> Educación para la convivencia · Prevención del ciberacoso (Tutoría / Educación en Valores)</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E6_no-estas-solo-a_modelo-f-2025_10221000.pdf</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE6%2Fproyecto.sb3&amp;fps=30" title="Juego No estás solo/a en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Flechas ← → ↑ ↓ o mantener pulsado sobre el protagonista y arrastrar. Clic en mochila, puerta y sobre.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Sin puntuación numérica. La progresión la marca el temporizador de 60 s y las escenas. El cierre invita a leer y recordar las tres herramientas.</p>
+          <h3>Pantalla final</h3>
+          <p>Escena 3 (Cierre): «¿Qué podemos hacer?» con tres tarjetas (contárselo a un adulto de confianza, guardar pruebas, no reír ni compartir) y «Nadie debería vivirlo en soledad». No hay botón de reinicio: se reinicia con la bandera verde para favorecer la conversación en clase.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE6%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E6/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E6.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E6/">https://margandona.github.io/examen-programacion-robotica/E6/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Una animación interactiva en primera persona: acompañas a un estudiante que sufre ciberacoso en el patio y en el aula, escuchas a quienes minimizan o ayudan y descubres, al agotarse el tiempo, tres herramientas para salir de esa situación.</p>
+          <p><strong>Guía:</strong> Los propios personajes son la guía: el protagonista plantea el problema; la amiga y la profesora modelan respuestas adecuadas. No hay un personaje narrador externo.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Escena 1 (Patio): el protagonista se mueve con flechas o arrastrando; aparecen tres secundarios con frases; la mochila 🎒 abre el aula.</li><li>Escena 2 (Aula): el protagonista vive otra situación; la puerta 🚪 vuelve al patio para poder escuchar de nuevo a los personajes.</li><li>El temporizador de 60 s baja en tiempo real y se ve siempre arriba a la derecha.</li><li>Al llegar a 0 aparece el sobre «ABRIR SOBRE»; al tocarlo se abre la Escena 3 (Cierre) con las tres herramientas y el mensaje «Nadie debería vivirlo en soledad».</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado identifica qué es el ciberacoso (no es una broma), reconoce el papel de quien observa y de quien apoya, y aprende tres actuaciones seguras: pedir ayuda a un adulto, conservar pruebas y no difundir.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>No estás solo/a: frente al ciberacoso, actuamos</strong><br><span class="note">5.º–6.º de Educación Primaria · Tutoría y Educación en Valores · 3 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Identificar situaciones de ciberacoso frente a conflictos o bromas, reconociendo el daño que causan y rompiendo el silencio.</li><li>Conocer y aplicar al menos tres herramientas de actuación: hablar con un adulto de confianza, guardar pruebas sin difundirlas y apoyar a la persona afectada.</li><li>Reconocer el papel de quien mira y practicar respuestas asertivas y de apoyo mediante el análisis de una situación ficticia.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivación y encuadre → Experimentación → Creación, reflexión y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivación y encuadre) Sesión 1 – Encuadre y vocabulario: normas de cuidado de la sesión (no contar casos reales ni nombrar a personas del centro). Visionado de la animación en gran grupo y clasificación de frases en «broma / conflicto / ciberacoso» con tarjetas.</li><li>(Fase STEAM: Experimentación) Sesión 2 – Exploración por tríos: cada trío juega con el proyecto, prueba las dos formas de mover al protagonista y espera a cada secundario. Registra en una ficha qué dice cada personaje y qué decisión toma. Puesta en común sobre el papel de la amiga y de la profesora.</li><li>(Fase STEAM: Creación, reflexión y difusión) Sesión 3 – Cierre y compromiso: el grupo completa el «Decálogo de convivencia digital» con las tres herramientas y una acción de apoyo. Se ensayan frases de ayuda mediante juego de roles. El docente recuerda los cauces reales y acompaña cualquier caso que surja.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia personal, social y de aprender a aprender, Competencia en comunicación lingüística, Competencia digital y Competencia ciudadana. DigCompEdu: 3, 4 (evaluación) y 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Personaje principal que se mueve con teclado o ratón</td><td>Principal 🧒: flechas ← → ↑ ↓ (4,5 px) y, además, arrastre manteniendo pulsado sobre el personaje y moviendo el ratón.</td><td class="num">01_escena1_patio.png, 02_escena2_aula.png</td></tr><tr><td>3 personajes secundarios que se muevan o desplacen e interactúen con el principal</td><td>Compa_risa 😠, Amiga 👧 y Profe 👩: cada uno ejecuta «glide 1,6 s a (pick −170..170, pick −70..105)» en bucle y, si toca a Principal con Jugando = 1, dice su frase 2,8 s.</td><td class="num">01_escena1_patio.png, 06_dialogo_secundario.png</td></tr><tr><td>Varios diálogos que muestren la situación de ciberacoso</td><td>Principal: «Hoy en el patio se ríen de mí y lo escriben en el grupo…». Compa_risa: «Se ríen de ti en el grupo... ¡qué gracioso!». Amiga: «Eso no es una broma: es acoso. Cuéntaselo a la profe.». Profe: «Lo que hacen es ciberacoso. Guarda las capturas y pide ayuda.».</td><td class="num">01_escena1_patio.png, 02_escena2_aula.png, 06_dialogo_secundario.png</td></tr><tr><td>3 escenarios diferentes</td><td>Fondos escena1_patio (patio del colegio), escena2_aula (aula con pizarra) y escena3_cierre (cierre con herramientas).</td><td class="num">01_escena1_patio.png, 02_escena2_aula.png, 05_cierre.png</td></tr><tr><td>Pasar de un escenario a otro mediante la interacción con un objeto</td><td>Mochila 🎒 visible en el patio: al tocarla → Escena = 2 y fondo aula. Puerta 🚪 visible en el aula: al tocarla → Escena = 1 y vuelta al patio. Sobre ✉️: aparece al agotarse el tiempo; al tocarlo → Escena = 3, Jugando = 0 y fondo cierre.</td><td class="num">01_escena1_patio.png, 02_escena2_aula.png, 04_sobre.png, 05_cierre.png</td></tr><tr><td>Tiempo mínimo de 60 segundos, visible y decreciente</td><td>Tiempo global con monitor visible: empieza en 60 y baja 1 cada segundo real con «repetir hasta que &lt;no (Tiempo &gt; 0)&gt;: esperar 1, cambiar Tiempo por −1». QA midió 59→57 en 2,25 s reales.</td><td class="num">01_escena1_patio.png, 04_sobre.png</td></tr><tr><td>Explicación de la programación y contextualización didáctica (3 páginas)</td><td>documento-entrega.docx: pág. 1 programación, pág. 2 contextualización (objetivos, contenidos, cómo trabaja los objetivos, actividades complementarias y evaluación), pág. 3 capturas.</td><td class="num">documento-entrega.docx</td></tr><tr><td>Enlace al proyecto y .sb3</td><td>enlace.txt, proyecto.sb3 y proyecto.zip; además presentación interactiva (web).</td><td class="num">enlace.txt, entrega/</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«Se mueva utilizando el teclado o el ratón»: se ofrecen las dos alternativas (flechas o arrastre con el botón pulsado), no una sola; así el requisito se cumple en ambos sentidos.</li><li>«3 escenarios diferentes»: patio → aula → cierre. El cierre se activa al tocar el sobre cuando el temporizador llega a 0, de modo que la animación dura como mínimo 60 s reales.</li><li>«Interacción con un objeto»: cada transición usa un objeto clicable distinto (mochila, puerta, sobre); el sobre no aparece antes de tiempo y la mochila/puerta solo responden en su escena.</li><li>«Entre los personajes hay varios diálogos»: el guion es ficticio y breve; se evita victimizar o ridiculizar a nadie y se ofrecen tres soluciones concretas. No se usan capturas reales de redes ni datos personales.</li><li>Enfoque sensible: la animación se presenta como caso simulado para tutoría; el docente debe encuadrar la actividad, recordar los protocolos del centro y no pedir al alumnado que cuente experiencias reales delante de la clase.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Personaje principal que se mueve con teclado o ratón</td><td class="num">—</td><td>01_escena1_patio.png, 02_escena2_aula.png</td><td>Sí</td></tr><tr><td>2</td><td>3 personajes secundarios que se muevan o desplacen e interactúen con el principal</td><td class="num">—</td><td>01_escena1_patio.png, 06_dialogo_secundario.png</td><td>Sí</td></tr><tr><td>3</td><td>Varios diálogos que muestren la situación de ciberacoso</td><td class="num">—</td><td>01_escena1_patio.png, 02_escena2_aula.png, 06_dialogo_secundario.png</td><td>Sí</td></tr><tr><td>4</td><td>3 escenarios diferentes</td><td class="num">—</td><td>01_escena1_patio.png, 02_escena2_aula.png, 05_cierre.png</td><td>Sí</td></tr><tr><td>5</td><td>Pasar de un escenario a otro mediante la interacción con un objeto</td><td class="num">—</td><td>01_escena1_patio.png, 02_escena2_aula.png, 04_sobre.png, 05_cierre.png</td><td>Sí</td></tr><tr><td>6</td><td>Tiempo mínimo de 60 segundos, visible y decreciente</td><td class="num">—</td><td>01_escena1_patio.png, 04_sobre.png</td><td>Sí</td></tr><tr><td>7</td><td>Explicación de la programación y contextualización didáctica (3 páginas)</td><td class="num">—</td><td>documento-entrega.docx</td><td>Sí</td></tr><tr><td>8</td><td>Enlace al proyecto y .sb3</td><td class="num">—</td><td>enlace.txt, entrega/</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Distingue ciberacoso de broma o conflicto (40 %)</td><td>Distingue los tres casos con dos indicios, aporta un ejemplo sin datos personales y explica por qué.</td><td>Distingue ciberacoso de broma o conflicto con al menos dos indicios.</td><td>Reconoce el ciberacoso en casos evidentes, pero duda en los límites.</td><td>No diferencia todavía broma, conflicto y ciberacoso.</td></tr><tr><td>C2. Identifica las tres herramientas de actuación (35 %)</td><td>Explica las tres herramientas con sus palabras y propone cuándo usar cada una.</td><td>Identifica las tres herramientas de la escena de cierre y explica por qué guardar pruebas y no reenviar es importante.</td><td>Identifica una o dos herramientas.</td><td>No reconoce las herramientas.</td></tr><tr><td>C3. Practica una respuesta de apoyo con respeto (25 %)</td><td>Coordina el juego de roles, propone una respuesta asertiva y valora la de los demás.</td><td>Propone una respuesta de apoyo en el juego de roles y participa con respeto sin exponer experiencias personales.</td><td>Participa con ayuda del grupo.</td><td>No participa o no respeta las normas de cuidado.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E6_01_inicio.png" alt="Portada: título, reglas, guía y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Portada: título, reglas, guía y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E6_01_escena1_patio.png" alt="Escena 1 (Patio): protagonista, secundarios, mochila y temporizador." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 escena1 patio</span>Escena 1 (Patio): protagonista, secundarios, mochila y temporizador.</figcaption></figure><figure class="shot"><img src="capturas/E6_02_escena2_aula.png" alt="Escena 2 (Aula): pizarra, protagonista y puerta de vuelta." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 escena2 aula</span>Escena 2 (Aula): pizarra, protagonista y puerta de vuelta.</figcaption></figure><figure class="shot"><img src="capturas/E6_03_vuelta_patio.png" alt="Vuelta al patio desde el aula: mochila de nuevo visible." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 vuelta patio</span>Vuelta al patio desde el aula: mochila de nuevo visible.</figcaption></figure><figure class="shot"><img src="capturas/E6_04_sobre.png" alt="Tiempo agotado: aparece el sobre «ABRIR SOBRE» en el centro." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 sobre</span>Tiempo agotado: aparece el sobre «ABRIR SOBRE» en el centro.</figcaption></figure><figure class="shot"><img src="capturas/E6_05_cierre.png" alt="Escena 3 (Cierre): las tres herramientas y el mensaje final." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 cierre</span>Escena 3 (Cierre): las tres herramientas y el mensaje final.</figcaption></figure><figure class="shot"><img src="capturas/E6_06_dialogo_secundario.png" alt="Interacción: la Profe habla al tocar al protagonista." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 dialogo secundario</span>Interacción: la Profe habla al tocar al protagonista.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_temporizador.png" target="_blank" rel="noopener"><img src="capturas/codigo_temporizador.png" alt="«Escenario» · Temporizador real de 60 s" loading="lazy"></a><figcaption>«Escenario» · Temporizador real de 60 s</figcaption></figure><figure class="code"><a href="capturas/codigo_movimiento.png" target="_blank" rel="noopener"><img src="capturas/codigo_movimiento.png" alt="«Principal» · Teclado y arrastre" loading="lazy"></a><figcaption>«Principal» · Teclado y arrastre</figcaption></figure><figure class="code"><a href="capturas/codigo_secundarios.png" target="_blank" rel="noopener"><img src="capturas/codigo_secundarios.png" alt="«Compa_risa / Amiga / Profe» · Deslizamiento y diálogo" loading="lazy"></a><figcaption>«Compa_risa / Amiga / Profe» · Deslizamiento y diálogo</figcaption></figure><figure class="code"><a href="capturas/codigo_transiciones.png" target="_blank" rel="noopener"><img src="capturas/codigo_transiciones.png" alt="«Mochila» y «Puerta» · Cambiar de escena" loading="lazy"></a><figcaption>«Mochila» y «Puerta» · Cambiar de escena</figcaption></figure><figure class="code"><a href="capturas/codigo_sobre.png" target="_blank" rel="noopener"><img src="capturas/codigo_sobre.png" alt="«Sobre» · Aparecer a los 60 s y abrir el cierre" loading="lazy"></a><figcaption>«Sobre» · Aparecer a los 60 s y abrir el cierre</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: distingue ciberacoso de broma o conflicto con al menos dos indicios (ficha de clasificación de la sesión 1).</li><li>Criterio 2: identifica las tres herramientas de la escena de cierre y explica con sus palabras por qué guardar pruebas y no reenviar es importante (ficha de exploración).</li><li>Criterio 3: propone una respuesta de apoyo en el juego de roles y participa con respeto sin exponer experiencias personales (rúbrica 1–3 y coevaluación del trío).</li><li>Instrumentos: ficha de clasificación, ficha de exploración de la animación, rúbrica del decálogo y observación del juego de roles. La evaluación no pide relatar vivencias personales.</li><li>Concordancia: la animación funciona como caso práctico compartido; los diálogos de los secundarios son el andamiaje para el criterio 1 y 2, y la escena de cierre aporta las herramientas del criterio 2 y 3.</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Dos formas de mover al protagonista: flechas o arrastre con el ratón (alternativa para quien no usa teclado con precisión).</li><li>Contraste alto en los fondos, barra superior con icono y texto, y frases escritas en bocadillos (no solo audio).</li><li>Temporizador visible con 60 s; no hay penalización ni fracaso: la escena de cierre es informativa y se puede repetir con la bandera.</li><li>Contenido sensible con enfoque preventivo: caso ficticio, sin datos reales, opción de observar y mensaje final con adultos de confianza.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E6/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE6%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Modelo F 2025 · código 10221000 · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

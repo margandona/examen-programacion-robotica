@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dos contenedores · E7 · Programación y Robótica para Docentes</title>
+<meta name="description" content="Juego de clasificación con dos categorías: restos orgánicos (contenedor marrón) y residuos inorgánicos (contenedor azul). Los residuos caen desde arriba en carriles aleat">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E7/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#4D7C0F;--accent2:#1A2E05">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E7 de 8</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      
+      <p class="eyebrow">E7 · Modelo 2024 · código 10103518 (planteamiento 1: Scratch; se elige entre 2)</p>
+      <h1>Dos contenedores</h1>
+      <p class="lead">Juego de clasificación con dos categorías: restos orgánicos (contenedor marrón) y residuos inorgánicos (contenedor azul). Los residuos caen desde arriba en carriles aleatorios y el alumnado los arrastra a su contenedor. Acierto +1 con sonido positivo; error −1 con sonido de error; la puntuación siempre visible y el juego termina al llegar a 10 puntos.</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 3.º–4.º de Educación Primaria</li>
+        <li><b>Tema</b> Educación ambiental · Separación de residuos orgánicos e inorgánicos</li>
+        <li><b>Fuente</b> Programacion/Exámenes ejemplos/E7_dos-contenedores_modelo-2024_10103518.pdf</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE7%2Fproyecto.sb3&amp;fps=30" title="Juego Dos contenedores en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Ratón o dedo: pulsar y arrastrar la ficha hasta el contenedor.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Empieza en 0. Acierto +1; error −1. Meta: 10 puntos. Sin tiempo límite.</p>
+          <h3>Pantalla final</h3>
+          <p>Fondo «¡Residuos bien separados!» con la explicación de orgánico (contenedor marrón, compost) e inorgánico (contenedor azul, reciclaje); botón OTRA VEZ.</p>
+          <div class="actions">
+            <a class="btn primary" href="presentacion/">Presentación interactiva (infografía)</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE7%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E7/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E7.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E7/">https://margandona.github.io/examen-programacion-robotica/E7/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Un reto ecológico de dos contenedores: cada residuo que cae debe ir al contenedor marrón (orgánico) o al azul (inorgánico) antes de que la pantalla se llene.</p>
+          <p><strong>Guía:</strong> Tierra 🌍 como guía: explica qué es orgánico y qué es inorgánico en la portada y queda como icono en la esquina superior izquierda.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Portada con reglas, guía y botón COMENZAR.</li><li>Caen 6 residuos: Plátano 🍌, Cáscara de huevo 🥚 y Lechuga 🥬 (orgánicos); Botella de plástico 🧴, Lata 🥫 y Caja de cartón 📦 (inorgánicos).</li><li>Se arrastra cada ficha al contenedor Orgánico o Inorgánico de la parte inferior.</li><li>Acierto: +1, suena bien y la ficha desaparece. Error sobre el contenedor equivocado: −1, suena mal y la ficha vuelve arriba.</li><li>Al llegar a 10 puntos: pantalla final con la diferencia entre orgánico e inorgánico y botón OTRA VEZ.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado clasifica residuos cotidianos según su origen y su destino (compost o reciclaje), y comprende el efecto de sus decisiones de separación en el entorno.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Dos contenedores, un planeta: aprendemos a separar residuos</strong><br><span class="note">3.º–4.º de Educación Primaria · Ciencias de la Naturaleza · 3 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Clasificar residuos cotidianos en orgánicos e inorgánicos y asociarlos a su contenedor (marrón/azul) y a su tratamiento (compost/reciclaje).</li><li>Explicar con un ejemplo cómo la separación en origen reduce la contaminación y ahorra recursos.</li><li>Usar el juego y el registro de resultados para mejorar su propia clasificación y colaborar en la separación de residuos del aula.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivacional → Experimentación → Creación, reflexión y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivacional) Sesión 1 – Activación: se muestran residuos reales o tarjetas y el grupo los coloca en dos aros (marrón/azul). Se presentan las reglas del juego y se anticipa qué residuo puede generar duda (por ejemplo, la cáscara de huevo o el cartón).</li><li>(Fase STEAM: Experimentación) Sesión 2 – Juego y registro: en parejas juegan a «Dos contenedores» y anotan en una tabla de doble entrada cada residuo, su categoría y su contenedor. Después comparan errores y explican por qué fallaron.</li><li>(Fase STEAM: Creación, reflexión y difusión) Sesión 3 – Acción colaborativa: se instalan en el aula dos cajas etiquetadas (marrón/azul) y se organiza durante una semana la separación de residuos; cada equipo lleva un registro diario que se expone en un mural.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en STEM, Competencia personal, social y de aprender a aprender (responsabilidad ambiental), Competencia digital. DigCompEdu: 3 y 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Juego Scratch para clasificar objetos en dos categorías</td><td>«Dos contenedores»: Zona_Organico (marrón, 🍎) y Zona_Inorganico (azul, ♻️), en la parte inferior.</td><td class="num">01_inicio.png, 02_juego.png</td></tr><tr><td>Los objetos caen aleatoriamente desde arriba</td><td>Objeto crea clones cada 1,4 s; cada clon elige tipo 1–6 al azar y un carril aleatorio entre 4 sin repetir el anterior; cae 1,35 px por fotograma desde y = 160.</td><td class="num">02_juego.png</td></tr><tr><td>El alumno arrastra el objeto a la categoría correspondiente</td><td>Arrastre con ratón/dedo: pulsar sobre la ficha y mover hasta el contenedor; al soltar se comprueba la zona.</td><td class="num">02_juego.png, 03_acierto.png, 04_error.png</td></tr><tr><td>Puntos visibles: +1 si acierta</td><td>Monitor Puntos siempre visible. Si el tipo corresponde a la zona: Puntos +1, sonido positivo, feedback «¡Correcto! +1» y la ficha desaparece.</td><td class="num">02_juego.png, 03_acierto.png</td></tr><tr><td>−1 si falla en la clasificación</td><td>Si se suelta sobre una zona equivocada: Puntos −1, sonido de error, feedback «Revisa: −1» y la ficha vuelve arriba. Si se suelta fuera de las zonas, no penaliza.</td><td class="num">04_error.png</td></tr><tr><td>El juego termina cuando el alumno obtiene 10 puntos</td><td>El escenario comprueba Puntos ≥ Meta (10) y emite «fin»: fondo final, clones eliminados y botón OTRA VEZ.</td><td class="num">05_final.png, 06_reinicio.png</td></tr><tr><td>Explicación de la programación y contextualización didáctica (2 páginas)</td><td>documento-entrega.docx: pág. 1 programación (variables, clones, caída, arrastre y comprobación) y pág. 2 contextualización didáctica (objetivos, contenidos, cómo trabaja los objetivos, actividades complementarias y evaluación).</td><td class="num">documento-entrega.docx, presentación interactiva (web)</td></tr><tr><td>Enlace al proyecto y archivo .sb3</td><td>enlace.txt, proyecto.sb3 y proyecto.zip.</td><td class="num">enlace.txt, entrega/</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«Dos categorías»: se elige la separación orgánico/inorgánico por su claridad para 3.º–4.º de Primaria y su relación con el compost y el reciclaje; el enunciado deja libres las categorías.</li><li>«Caen aleatoriamente»: para que no se solapen, cada clon sortea un carril entre 4 y evita repetir el carril del clon anterior; el tipo de residuo también es aleatorio. El resultado se percibe como aparición aleatoria en horizontal.</li><li>«Falla en la clasificación»: se penaliza solo soltar sobre el contenedor equivocado; soltar fuera se considera «lo intento de nuevo» y no resta. Se documenta como decisión pedagógica.</li><li>«10 puntos»: se usa Meta = 10; como se empieza en 0 y cada acierto suma 1, se necesitan 10 aciertos netos. El juego no tiene tope superior.</li><li>«Documento de dos páginas»: el modelo 2024 pide una página de programación y otra de contextualización didáctica; las capturas del juego y de los bloques se incluyen en la presentación y en la página pública para no ampliar el documento.</li><li>Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Juego Scratch para clasificar objetos en dos categorías</td><td class="num">—</td><td>01_inicio.png, 02_juego.png</td><td>Sí</td></tr><tr><td>2</td><td>Los objetos caen aleatoriamente desde arriba</td><td class="num">—</td><td>02_juego.png</td><td>Sí</td></tr><tr><td>3</td><td>El alumno arrastra el objeto a la categoría correspondiente</td><td class="num">—</td><td>02_juego.png, 03_acierto.png, 04_error.png</td><td>Sí</td></tr><tr><td>4</td><td>Puntos visibles: +1 si acierta</td><td class="num">—</td><td>02_juego.png, 03_acierto.png</td><td>Sí</td></tr><tr><td>5</td><td>−1 si falla en la clasificación</td><td class="num">—</td><td>04_error.png</td><td>Sí</td></tr><tr><td>6</td><td>El juego termina cuando el alumno obtiene 10 puntos</td><td class="num">—</td><td>05_final.png, 06_reinicio.png</td><td>Sí</td></tr><tr><td>7</td><td>Explicación de la programación y contextualización didáctica (2 páginas)</td><td class="num">—</td><td>documento-entrega.docx, presentación interactiva (web)</td><td>Sí</td></tr><tr><td>8</td><td>Enlace al proyecto y archivo .sb3</td><td class="num">—</td><td>enlace.txt, entrega/</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los 8 ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Clasifica residuos en orgánicos e inorgánicos (40 %)</td><td>Clasifica los seis residuos, añade dos ejemplos propios y explica su destino.</td><td>Clasifica correctamente al menos 5 de los 6 residuos del juego.</td><td>Clasifica algunos residuos, con confusiones.</td><td>No asigna todavía los residuos a su contenedor.</td></tr><tr><td>C2. Asocia cada categoría a su contenedor y a su tratamiento (35 %)</td><td>Explica compost y reciclaje con ejemplos y ventajas para el entorno.</td><td>Asocia cada categoría a su contenedor (marrón/azul) y a su tratamiento (compost o reciclaje) con un ejemplo.</td><td>Asocia los contenedores, pero no explica su tratamiento.</td><td>No relaciona la categoría con un contenedor.</td></tr><tr><td>C3. Aplica la separación en el aula y registra (25 %)</td><td>Cumple el registro semanal, propone una mejora y la comparte.</td><td>Participa en la separación del aula y en el registro diario con constancia y respeto.</td><td>Participa de forma irregular.</td><td>No participa en la separación ni en el registro.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E7_01_inicio.png" alt="Portada: reglas, guía Tierra y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Portada: reglas, guía Tierra y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E7_02_juego.png" alt="Juego: residuos cayendo, dos contenedores y marcador." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 juego</span>Juego: residuos cayendo, dos contenedores y marcador.</figcaption></figure><figure class="shot"><img src="capturas/E7_03_acierto.png" alt="Acierto: +1, feedback positivo y sonido." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 acierto</span>Acierto: +1, feedback positivo y sonido.</figcaption></figure><figure class="shot"><img src="capturas/E7_04_error.png" alt="Error: −1 sobre el contenedor equivocado y feedback de error." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 error</span>Error: −1 sobre el contenedor equivocado y feedback de error.</figcaption></figure><figure class="shot"><img src="capturas/E7_05_final.png" alt="Final: «¡Residuos bien separados!» con la explicación de ambos contenedores." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 final</span>Final: «¡Residuos bien separados!» con la explicación de ambos contenedores.</figcaption></figure><figure class="shot"><img src="capturas/E7_06_reinicio.png" alt="Reinicio verificado: vuelve al juego con Puntos = 0." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 reinicio</span>Reinicio verificado: vuelve al juego con Puntos = 0.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_funcion.png" target="_blank" rel="noopener"><img src="capturas/codigo_funcion.png" alt="«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba" loading="lazy"></a><figcaption>«Objeto» · Mi bloque «reaparecer» (función): carril aleatorio y volver arriba</figcaption></figure><figure class="code"><a href="capturas/codigo_crear_clon.png" target="_blank" rel="noopener"><img src="capturas/codigo_crear_clon.png" alt="«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Crear clones, elegir tipo y llamar a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_caer.png" target="_blank" rel="noopener"><img src="capturas/codigo_caer.png" alt="«Objeto» · Bucle de caída y llamada a «reaparecer»" loading="lazy"></a><figcaption>«Objeto» · Bucle de caída y llamada a «reaparecer»</figcaption></figure><figure class="code"><a href="capturas/codigo_arrastre.png" target="_blank" rel="noopener"><img src="capturas/codigo_arrastre.png" alt="«Objeto» · Agarrar y arrastrar con el puntero" loading="lazy"></a><figcaption>«Objeto» · Agarrar y arrastrar con el puntero</figcaption></figure><figure class="code"><a href="capturas/codigo_comprobar.png" target="_blank" rel="noopener"><img src="capturas/codigo_comprobar.png" alt="«Objeto» · Comprobar la zona al soltar" loading="lazy"></a><figcaption>«Objeto» · Comprobar la zona al soltar</figcaption></figure><figure class="code"><a href="capturas/codigo_fin.png" target="_blank" rel="noopener"><img src="capturas/codigo_fin.png" alt="«Escenario» · Detectar la meta y «Boton» · OTRA VEZ" loading="lazy"></a><figcaption>«Escenario» · Detectar la meta y «Boton» · OTRA VEZ</figcaption></figure></div></section>
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: clasifica correctamente al menos 5 de los 6 residuos del juego en orgánico/inorgánico (tabla de registro).</li><li>Criterio 2: asocia cada categoría a su contenedor y a su tratamiento (compost o reciclaje) con un ejemplo (mural y preguntas orales).</li><li>Criterio 3: participa en la separación del aula y en el registro diario con constancia y respeto (lista de control y coevaluación del equipo).</li><li>Instrumentos: tabla de registro de partidas, lista de control semanal del punto limpio del aula, rúbrica del mural (1–3) y diana de autoevaluación.</li><li>Concordancia: el juego convierte la clasificación en una decisión con dos consecuencias (compost o reciclaje); el registro permite comprobar el objetivo 1 y el punto limpio del aula evalúa la transferencia a la vida real (objetivo 2 y 3).</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Solo dos contenedores grandes y bien diferenciados por color, icono y etiqueta; no se depende solo del color.</li><li>Feedback triple (sonido, texto e icono) y marcador siempre visible; sin tiempo límite.</li><li>Arrastre tolerante: solo penaliza el contenedor equivocado; soltar fuera no resta y la ficha se puede volver a intentar.</li><li>Fichas de 92 px con nombre e icono; se puede aumentar el tamaño en Scratch si el alumnado lo necesita.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="presentacion/">Presentación interactiva</a></td><td>Infografía/presentación web del ejemplo (se abre en el navegador; sustituye al PPT).</td></tr>
+          <tr><td><a href="../juegos/E7/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE7%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Modelo 2024 · código 10103518 (planteamiento 1: Scratch; se elige entre 2) · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a los 8 ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

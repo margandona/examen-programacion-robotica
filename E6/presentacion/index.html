@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No estás solo/a · presentación interactiva · E6</title>
+<meta name="description" content="Presentación interactiva del ejemplo E6: No estás solo/a. Animación interactiva en tres escenarios (patio, aula y cierre) sobre una situación ficticia de ciberacoso. El personaje principal se mueve con las fl">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E6/presentacion/">
+<style>
+:root{--accent:#0F766E;--accent2:#042F2E;--soft:#E7F1F0;--soft2:#ADD0CE;--ink:#17211F;--muted:#58625F;--line:#DDD9CE;--bg:#F4F2EC;--surface:#FFFDF9;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:var(--accent2);text-underline-offset:3px}
+:focus-visible{outline:3px solid #F59E0B;outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:10px;top:10px}
+#bar{position:fixed;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:60}
+nav.top{position:sticky;top:0;z-index:50;background:rgba(244,242,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:10px 18px;overflow-x:auto;scrollbar-width:none}
+nav.top .in::-webkit-scrollbar{display:none}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px}
+nav.top a:hover{background:var(--soft)}
+nav.top a[aria-current="true"]{background:var(--accent);color:#fff}
+nav.top .brand{margin-right:auto;display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;padding-left:0}
+nav.top .brand i{font-style:normal;display:inline-grid;place-items:center;height:28px;padding:0 8px;border-radius:9px;background:var(--ink);color:#fff;font-family:var(--serif);font-size:13px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--accent2) 0%,var(--accent) 100%);color:#fff;border-radius:0 0 36px 36px}
+.hero .wrap{padding-top:58px;padding-bottom:52px;position:relative;z-index:1}
+.hero::before{content:"";position:absolute;right:-120px;top:-120px;width:440px;height:440px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero::after{content:"";position:absolute;left:-90px;bottom:-160px;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.06)}
+.kicker{text-transform:uppercase;letter-spacing:.13em;font-size:12.5px;font-weight:800;margin:0 0 10px}
+.hero .kicker{color:#fff;opacity:.88}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(38px,6vw,72px);line-height:1.02;letter-spacing:-.025em;margin:0 0 16px;max-width:15ch}
+.hero .lead{font-size:clamp(17px,2vw,20px);max-width:62ch;margin:0 0 22px;opacity:.96}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid rgba(255,255,255,.38);border-radius:999px;padding:6px 13px;font-size:13.5px}
+.chips b{opacity:.75;font-weight:700;margin-right:4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.07em}
+.hero .emoji{position:absolute;right:clamp(10px,5vw,90px);top:50%;transform:translateY(-50%);width:clamp(150px,24vw,250px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:clamp(84px,13vw,140px);background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);z-index:0}
+@media(max-width:820px){.hero .emoji{display:none}}
+.sim{display:inline-block;background:#FDE68A;color:#431407;border-radius:999px;padding:5px 13px;font-size:13px;font-weight:800;margin:0 0 12px}
+.warn{background:#FFF7E0;border:1px solid #F2C94C;border-radius:14px;padding:12px 16px;margin-top:16px;color:#431407;font-size:15px}
+.hero .warn{background:rgba(253,230,138,.95);border:0;color:#431407}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:-26px auto 0;max-width:1120px;padding:0 22px;position:relative;z-index:2}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 10px 24px -20px rgba(0,0,0,.35)}
+.stat b{display:block;font-family:var(--serif);font-size:30px;line-height:1;color:var(--accent2)}
+.stat span{font-size:13px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;border:1.5px solid var(--accent);font-weight:700;font-size:15.5px;text-decoration:none;color:var(--accent2);background:var(--surface);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--soft)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent2);color:#fff}
+.hero .btn{border-color:rgba(255,255,255,.7);background:transparent;color:#fff}
+.hero .btn.primary{background:#fff;color:var(--accent2);border-color:#fff}
+.hero .btn:hover{background:rgba(255,255,255,.14)}
+.hero .btn.primary:hover{background:#F4F2EC}
+.sec{padding:58px 0 12px}
+.sec h2{font-family:var(--serif);font-size:clamp(27px,3.4vw,40px);line-height:1.08;letter-spacing:-.015em;margin:0 0 6px}
+.sec .sub{color:var(--muted);max-width:70ch;margin:0 0 22px}
+.sec .kicker{color:var(--accent)}
+.grid2{display:grid;grid-template-columns:1.25fr .95fr;gap:20px;align-items:start}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
+.card h3{margin:0 0 8px;font-size:18px}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.2vw,25px);line-height:1.32;background:var(--soft);border-left:5px solid var(--accent);border-radius:14px;padding:18px 22px;margin:0 0 20px;color:var(--accent2)}
+ol.mech{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ol.mech li{display:flex;gap:12px;align-items:flex-start}
+ol.mech .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:13.5px;display:grid;place-items:center;margin-top:2px}
+.kv{display:grid;gap:12px}
+.kv div{border-top:1px solid var(--line);padding-top:10px}
+.kv div:first-child{border-top:0;padding-top:0}
+.kv b{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin-bottom:2px}
+.kv p{margin:0}
+.player{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,1fr);gap:20px;align-items:start}
+@media(max-width:900px){.player{grid-template-columns:1fr}}
+.stage{position:relative;width:100%;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:#0b1220}
+.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.stage .cover{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,var(--accent),#0b1220 80%);color:#fff;text-align:center;padding:22px}
+.stage .cover p{max-width:38ch;margin:0 0 14px;font-size:15px;opacity:.92}
+.qr{display:flex;gap:14px;align-items:center;margin-top:14px}
+.qr img{width:92px;height:92px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.qr p{font-size:13px;color:var(--muted);margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 16px}
+.tab{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 15px;font:600 14.5px var(--sans);color:var(--ink);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tabpanel h3{margin:0 0 6px}
+ul.clean{margin:0;padding-left:1.15em}
+ul.clean li{margin:0 0 6px}
+ol.steam{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+ol.steam li{display:grid;gap:3px}
+.phase{display:inline-block;width:fit-content;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:var(--soft);color:var(--accent2);border:1px solid var(--soft2);border-radius:999px;padding:3px 11px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#EEF0EA;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#3D4744}
+tr:last-child td{border-bottom:0}
+td.num{white-space:nowrap;font-weight:700;color:var(--accent2)}
+td.ok{color:#15803D;font-weight:800;text-align:center}
+td.ev{color:var(--muted);font-size:13.5px}
+.levels{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 14px}
+.levels span{font-size:13px;color:var(--muted);font-weight:600;margin-right:2px}
+.lvbtn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font:700 14px var(--sans);cursor:pointer;color:var(--ink)}
+.lvbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.rcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.rcard h4{margin:0 0 10px;font-size:16px;line-height:1.3}
+.rlevel{margin:0 0 4px;font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.lvtag{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12.5px}
+.rdesc{margin:0;font-size:15px}
+.note{font-size:13.5px;color:var(--muted)}
+.accordion{display:grid;gap:10px;margin:16px 0 0}
+details.acc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 18px}
+details.acc summary{cursor:pointer;padding:14px 2px;font-weight:700;font-family:var(--serif);font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary::after{content:"+";font-family:var(--sans);font-weight:700;color:var(--accent);font-size:22px;line-height:1}
+details.acc[open] summary::after{content:"–"}
+details.acc .body{padding:0 2px 14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:16px 0 0}
+.thumb{display:flex;flex-direction:column;gap:8px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;cursor:zoom-in;font:inherit;color:var(--ink)}
+.thumb img{width:100%;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.thumb span{font-size:13px;font-weight:600;line-height:1.35}
+.thumb:hover,.shot button:hover{border-color:var(--accent)}
+figure.shot{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure.shot button{display:block;width:100%;padding:0;border:0;background:#0b1220;cursor:zoom-in}
+figure.shot img{width:100%}
+figure.shot figcaption{padding:10px 13px;font-size:13.5px;color:#3D4744}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(96vw,1240px);width:auto}
+dialog#lb::backdrop{background:rgba(10,14,20,.86)}
+.lbin{background:#0b1220;border-radius:16px;overflow:hidden;color:#fff}
+.lbin img{max-height:78vh;width:auto;max-width:100%;margin:0 auto}
+.lbcap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;font-size:14px;background:#111827}
+.lbcap p{margin:0;flex:1}
+.lbbtn{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:10px;padding:7px 11px;font:600 14px var(--sans);cursor:pointer}
+.lbbtn:hover{background:rgba(255,255,255,.12)}
+.linkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0 0}
+.linkcard{display:flex;flex-direction:column;gap:3px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;text-decoration:none;color:var(--ink)}
+.linkcard b{font-size:15.5px}
+.linkcard span{font-size:13px;color:var(--muted)}
+.linkcard:hover{border-color:var(--accent);transform:translateY(-2px)}
+.linkcard .arrow{color:var(--accent2);font-weight:800;margin-top:4px}
+footer.meta{margin-top:52px;border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);font-size:13.5px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+@media(max-width:640px){body{font-size:16px}.sec{padding-top:42px}.card{padding:18px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div id="bar" aria-hidden="true"></div>
+<nav class="top" aria-label="Secciones de la presentación">
+  <div class="in"><a class="brand" href="../"><i>E6</i> No estás solo/a</a><a href="#idea" data-nav="idea">Idea</a><a href="#jugar" data-nav="jugar">Juega</a><a href="#sda" data-nav="sda">SdA</a><a href="#rubrica" data-nav="rubrica">Rúbrica</a><a href="#codigo" data-nav="codigo">Código</a><a href="#capturas" data-nav="capturas">Capturas</a><a href="#enlaces" data-nav="enlaces">Enlaces</a></div>
+</nav>
+<main id="main">
+<header class="hero">
+  <div class="emoji" aria-hidden="true">🧒</div>
+  <div class="wrap">
+    
+    <p class="kicker">Ejemplo E6 · Modelo F 2025 · código 10221000</p>
+    <h1>No estás solo/a</h1>
+    <p class="lead">Una animación interactiva en primera persona: acompañas a un estudiante que sufre ciberacoso en el patio y en el aula, escuchas a quienes minimizan o ayudan y descubres, al agotarse el tiempo, tres herramientas para salir de esa situación.</p>
+    <ul class="chips">
+      <li><b>Nivel</b> 5.º–6.º de Educación Primaria (adaptable a ESO con mediación)</li>
+      <li><b>Tema</b> Educación para la convivencia · Prevención del ciberacoso (Tutoría / Educación en Valores)</li>
+    </ul>
+    <div class="btns">
+      <a class="btn primary" href="#jugar">Juega ahora ↓</a>
+      <a class="btn" href="../">Ver ficha completa</a>
+    </div>
+  </div>
+</header>
+<div class="stats" aria-label="Resumen en cifras"><div class="stat"><b>8</b><span>requisitos del modelo</span></div><div class="stat"><b>4</b><span>pasos de mecánica</span></div><div class="stat"><b>3</b><span>sesiones con fases STEAM</span></div><div class="stat"><b>5</b><span>figuras de bloques</span></div><div class="stat"><b>7</b><span>capturas reales</span></div></div>
+
+<section class="sec" id="idea">
+  <div class="wrap">
+    <p class="kicker">01 · La idea</p>
+    <h2>De qué va y cómo se juega</h2>
+    <p class="quote reveal">«Una animación interactiva en primera persona: acompañas a un estudiante que sufre ciberacoso en el patio y en el aula, escuchas a quienes minimizan o ayudan y descubres, al agotarse el tiempo, tres herramientas para salir de esa situación.»</p>
+    <div class="grid2">
+      <div class="card reveal">
+        <h3>Mecánica paso a paso</h3>
+        <ol class="mech"><li><span class="n">1</span><span>Escena 1 (Patio): el protagonista se mueve con flechas o arrastrando; aparecen tres secundarios con frases; la mochila 🎒 abre el aula.</span></li><li><span class="n">2</span><span>Escena 2 (Aula): el protagonista vive otra situación; la puerta 🚪 vuelve al patio para poder escuchar de nuevo a los personajes.</span></li><li><span class="n">3</span><span>El temporizador de 60 s baja en tiempo real y se ve siempre arriba a la derecha.</span></li><li><span class="n">4</span><span>Al llegar a 0 aparece el sobre «ABRIR SOBRE»; al tocarlo se abre la Escena 3 (Cierre) con las tres herramientas y el mensaje «Nadie debería vivirlo en soledad».</span></li></ol>
+      </div>
+      <div class="card reveal">
+        <div class="kv">
+          <div><b>Personaje guía</b><p>Los propios personajes son la guía: el protagonista plantea el problema; la amiga y la profesora modelan respuestas adecuadas. No hay un personaje narrador externo.</p></div>
+          <div><b>Controles</b><p>Flechas ← → ↑ ↓ o mantener pulsado sobre el protagonista y arrastrar. Clic en mochila, puerta y sobre.</p></div>
+          <div><b>Puntuación</b><p>Sin puntuación numérica. La progresión la marca el temporizador de 60 s y las escenas. El cierre invita a leer y recordar las tres herramientas.</p></div>
+          <div><b>Final</b><p>Escena 3 (Cierre): «¿Qué podemos hacer?» con tres tarjetas (contárselo a un adulto de confianza, guardar pruebas, no reír ni compartir) y «Nadie debería vivirlo en soledad». No hay botón de reinicio: se reinicia con la bandera verde para favorecer la conversación en clase.</p></div>
+          <div><b>Qué aprende el alumnado</b><p>El alumnado identifica qué es el ciberacoso (no es una broma), reconoce el papel de quien observa y de quien apoya, y aprende tres actuaciones seguras: pedir ayuda a un adulto, conservar pruebas y no difundir.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="jugar">
+  <div class="wrap">
+    <p class="kicker">02 · El juego</p>
+    <h2>Juega aquí mismo</h2>
+    <p class="sub">El proyecto real (<code>proyecto.sb3</code>) se ejecuta con TurboWarp. Pulsa «Cargar el juego» para arrancarlo sin salir de esta página; si lo prefieres, ábrelo a pantalla completa.</p>
+    <div class="player">
+      <div class="stage">
+        <div class="cover" id="cover"><div><p>TurboWarp se carga bajo demanda para que la presentación vaya ligera.</p><button class="btn primary" id="loadgame" type="button">▶ Cargar el juego</button></div></div>
+      </div>
+      <div class="card">
+        <h3>Controles</h3><p>Flechas ← → ↑ ↓ o mantener pulsado sobre el protagonista y arrastrar. Clic en mochila, puerta y sobre.</p>
+        <h3>Cómo se puntúa</h3><p>Sin puntuación numérica. La progresión la marca el temporizador de 60 s y las escenas. El cierre invita a leer y recordar las tres herramientas.</p>
+        <h3>Pantalla final</h3><p>Escena 3 (Cierre): «¿Qué podemos hacer?» con tres tarjetas (contárselo a un adulto de confianza, guardar pruebas, no reír ni compartir) y «Nadie debería vivirlo en soledad». No hay botón de reinicio: se reinicia con la bandera verde para favorecer la conversación en clase.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE6%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir en TurboWarp</a>
+          <a class="btn" href="../../juegos/E6/proyecto.sb3" download>Descargar .sb3</a>
+        </div>
+        <div class="qr"><img src="../../qr/E6.png" alt="Código QR de la página del ejemplo" width="92" height="92"><p>Escanea para abrir la ficha del ejemplo en el móvil o la tableta. Enlace: <a href="https://margandona.github.io/examen-programacion-robotica/E6/">https://margandona.github.io/examen-programacion-robotica/E6/</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sda">
+  <div class="wrap">
+    <p class="kicker">03 · Situación de aprendizaje</p>
+    <h2>No estás solo/a: frente al ciberacoso, actuamos</h2>
+    <p class="sub">5.º–6.º de Educación Primaria · Tutoría y Educación en Valores · 3 sesiones de 45 minutos. Fases STEAM (Tema 2): cada sesión se etiqueta con la fase del proyecto STEAM: motivacional, creación, experimentación, reflexión y autoevaluación, difusión. La secuencia completa recorre las cinco fases (en algunos ejemplos se agrupan en tres o cuatro sesiones).</p>
+    <div class="grid2">
+      <div class="card reveal" data-tabs>
+        <div class="tabs" role="tablist" aria-label="Situación de aprendizaje">
+          <button class="tab" role="tab" aria-selected="true" data-tab="0">Objetivos</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="1">Contenidos</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="2">Evaluación</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="3">Atención a la diversidad</button>
+        </div>
+        <div class="tabpanel" data-panel="0"><h3>Objetivos de aprendizaje</h3><ul class="clean"><li>Identificar situaciones de ciberacoso frente a conflictos o bromas, reconociendo el daño que causan y rompiendo el silencio.</li><li>Conocer y aplicar al menos tres herramientas de actuación: hablar con un adulto de confianza, guardar pruebas sin difundirlas y apoyar a la persona afectada.</li><li>Reconocer el papel de quien mira y practicar respuestas asertivas y de apoyo mediante el análisis de una situación ficticia.</li></ul></div>
+        <div class="tabpanel" data-panel="1" hidden><h3>Contenidos</h3><ul class="clean"><li>El ciberacoso: definición, características (repetición, intención de dañar, público) y diferencia con una broma o un conflicto puntual.</li><li>Roles: víctima, agresor, espectadores y defensores; la responsabilidad de quien observa.</li><li>Redes sociales y mensajería: huella digital, capturas, grupos y difusión de imágenes.</li><li>Herramientas de actuación: adulto de confianza, tutor/a, protocolo de convivencia del centro; guardar pruebas y no reenviar.</li><li>Lenguaje de programación Scratch: variables, temporizador, eventos, condicionales, bucles, clones y movimiento.</li></ul></div>
+        <div class="tabpanel" data-panel="2" hidden><h3>Evaluación</h3><ul class="clean"><li>Criterio 1: distingue ciberacoso de broma o conflicto con al menos dos indicios (ficha de clasificación de la sesión 1).</li><li>Criterio 2: identifica las tres herramientas de la escena de cierre y explica con sus palabras por qué guardar pruebas y no reenviar es importante (ficha de exploración).</li><li>Criterio 3: propone una respuesta de apoyo en el juego de roles y participa con respeto sin exponer experiencias personales (rúbrica 1–3 y coevaluación del trío).</li><li>Instrumentos: ficha de clasificación, ficha de exploración de la animación, rúbrica del decálogo y observación del juego de roles. La evaluación no pide relatar vivencias personales.</li><li>Concordancia: la animación funciona como caso práctico compartido; los diálogos de los secundarios son el andamiaje para el criterio 1 y 2, y la escena de cierre aporta las herramientas del criterio 2 y 3.</li></ul></div>
+        <div class="tabpanel" data-panel="3" hidden><h3>Atención a la diversidad (DUA)</h3><ul class="clean"><li>Dos formas de mover al protagonista: flechas o arrastre con el ratón (alternativa para quien no usa teclado con precisión).</li><li>Contraste alto en los fondos, barra superior con icono y texto, y frases escritas en bocadillos (no solo audio).</li><li>Temporizador visible con 60 s; no hay penalización ni fracaso: la escena de cierre es informativa y se puede repetir con la bandera.</li><li>Contenido sensible con enfoque preventivo: caso ficticio, sin datos reales, opción de observar y mensaje final con adultos de confianza.</li></ul></div>
+        <p class="note" style="margin-top:14px"><b>Competencias:</b> Competencia personal, social y de aprender a aprender, Competencia en comunicación lingüística, Competencia digital y Competencia ciudadana. DigCompEdu: 3, 4 (evaluación) y 5.</p>
+      </div>
+      <div class="card reveal">
+        <h3>Fases STEAM y sesiones</h3>
+        <ol class="steam"><li><span class="phase">Motivación y encuadre</span><span>Sesión 1 – Encuadre y vocabulario: normas de cuidado de la sesión (no contar casos reales ni nombrar a personas del centro). Visionado de la animación en gran grupo y clasificación de frases en «broma / conflicto / ciberacoso» con tarjetas.</span></li><li><span class="phase">Experimentación</span><span>Sesión 2 – Exploración por tríos: cada trío juega con el proyecto, prueba las dos formas de mover al protagonista y espera a cada secundario. Registra en una ficha qué dice cada personaje y qué decisión toma. Puesta en común sobre el papel de la amiga y de la profesora.</span></li><li><span class="phase">Creación, reflexión y difusión</span><span>Sesión 3 – Cierre y compromiso: el grupo completa el «Decálogo de convivencia digital» con las tres herramientas y una acción de apoyo. Se ensayan frases de ayuda mediante juego de roles. El docente recuerda los cauces reales y acompaña cualquier caso que surja.</span></li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="rubrica">
+  <div class="wrap">
+    <p class="kicker">04 · Rúbrica</p>
+    <h2>Qué se evalúa y con qué niveles</h2>
+    <p class="sub">Arriba, la <b>rúbrica del modelo de examen</b> (la que puntúa). Debajo, la <b>rúbrica de 4 niveles</b> de la situación de aprendizaje: pulsa un nivel para ver los descriptores.</p>
+    <div class="tablewrap reveal">
+      <table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td class="num">1</td><td><b>Personaje principal que se mueve con teclado o ratón</b></td><td class="num">—</td><td class="ev">01_escena1_patio.png, 02_escena2_aula.png</td><td class="ok" aria-label="Cumple">✓</td></tr><tr><td class="num">2</td><td><b>3 personajes secundarios que se muevan o desplacen e interactúen con el principal</b></td><td class="num">—</td><td class="ev">01_escena1_patio.png, 06_dialogo_secundario.png</td><td class="ok" aria-label="Cumple">✓</td></tr><tr><td class="num">3</td><td><b>Varios diálogos que muestren la situación de ciberacoso</b></td><td class="num">—</td><td class="ev">01_escena1_patio.png, 02_escena2_aula.png, 06_dialogo_secundario.png</td><td class="ok" aria-label="Cumple">✓</td></tr><tr><td class="num">4</td><td><b>3 escenarios diferentes</b></td><td class="num">—</td><td class="ev">01_escena1_patio.png, 02_escena2_aula.png, 05_cierre.png</td><td class="ok" aria-label="Cumple">✓</td></tr><tr><td class="num">5</td><td><b>Pasar de un escenario a otro mediante la interacción con un objeto</b></td><td class="num">—</td><td class="ev">01_escena1_patio.png, 02_escena2_aula.png, 04_sobre.png, 05_cierre.png</td><td class="ok" aria-label="Cumple">✓</td></tr><tr><td class="num">6</td><td><b>Tiempo mínimo de 60 segundos, visible y decreciente</b></td><td class="num">—</td><td class="ev">01_escena1_patio.png, 04_sobre.png</td><td class="ok" aria-label="Cumple">✓</td></tr><tr><td class="num">7</td><td><b>Explicación de la programación y contextualización didáctica (3 páginas)</b></td><td class="num">—</td><td class="ev">documento-entrega.docx</td><td class="ok" aria-label="Cumple">✓</td></tr><tr><td class="num">8</td><td><b>Enlace al proyecto y .sb3</b></td><td class="num">—</td><td class="ev">enlace.txt, entrega/</td><td class="ok" aria-label="Cumple">✓</td></tr></tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:8px">El modelo asigna <b>10 pt al conjunto</b> y no reparte puntos por apartado: se cubren todos los criterios enumerados.</p>
+    <div class="levels" role="group" aria-label="Nivel de la rúbrica de la SdA">
+      <span>Nivel:</span>
+      <button class="lvbtn" type="button" data-level="4" aria-pressed="false">4 · Avanzado</button>
+      <button class="lvbtn" type="button" data-level="3" aria-pressed="true">3 · Logrado</button>
+      <button class="lvbtn" type="button" data-level="2" aria-pressed="false">2 · En desarrollo</button>
+      <button class="lvbtn" type="button" data-level="1" aria-pressed="false">1 · Inicial</button>
+    </div>
+    <div class="rgrid" id="rgrid"><article class="rcard" data-l4="Distingue los tres casos con dos indicios, aporta un ejemplo sin datos personales y explica por qué." data-l3="Distingue ciberacoso de broma o conflicto con al menos dos indicios." data-l2="Reconoce el ciberacoso en casos evidentes, pero duda en los límites." data-l1="No diferencia todavía broma, conflicto y ciberacoso."><h4>C1. Distingue ciberacoso de broma o conflicto (40 %)</h4><p class="rlevel"><span class="lvtag">3</span> <span class="lvname">Logrado</span></p><p class="rdesc" aria-live="polite">Distingue ciberacoso de broma o conflicto con al menos dos indicios.</p></article><article class="rcard" data-l4="Explica las tres herramientas con sus palabras y propone cuándo usar cada una." data-l3="Identifica las tres herramientas de la escena de cierre y explica por qué guardar pruebas y no reenviar es importante." data-l2="Identifica una o dos herramientas." data-l1="No reconoce las herramientas."><h4>C2. Identifica las tres herramientas de actuación (35 %)</h4><p class="rlevel"><span class="lvtag">3</span> <span class="lvname">Logrado</span></p><p class="rdesc" aria-live="polite">Identifica las tres herramientas de la escena de cierre y explica por qué guardar pruebas y no reenviar es importante.</p></article><article class="rcard" data-l4="Coordina el juego de roles, propone una respuesta asertiva y valora la de los demás." data-l3="Propone una respuesta de apoyo en el juego de roles y participa con respeto sin exponer experiencias personales." data-l2="Participa con ayuda del grupo." data-l1="No participa o no respeta las normas de cuidado."><h4>C3. Practica una respuesta de apoyo con respeto (25 %)</h4><p class="rlevel"><span class="lvtag">3</span> <span class="lvname">Logrado</span></p><p class="rdesc" aria-live="polite">Propone una respuesta de apoyo en el juego de roles y participa con respeto sin exponer experiencias personales.</p></article></div>
+    <p class="note" style="margin-top:12px">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje. Ponderación propuesta: 40 / 35 / 25.</p>
+  </div>
+</section>
+
+
+
+<section class="sec" id="codigo">
+  <div class="wrap">
+    <p class="kicker">05 · Programación</p>
+    <h2>Cómo está programado</h2>
+    <p class="sub">Proyecto con 8 sprites: Stage, Principal, Compa_risa, Amiga, Profe, Mochila, Puerta y Sobre. Variables globales: Tiempo (60), Escena (1–3) y Jugando (0/1). El escenario controla fondos, temporizador y cambio de escena; los personajes se mueven con bucles «por siempre», condicionales y eventos; los objetos de transición usan «al hacer clic en este objeto».</p>
+    <p class="note" style="margin-top:-10px"><b>Nota sobre el temario.</b> Los modelos de examen piden explicar los elementos de programación «vistos en el tema 2». En los materiales del curso 2026-27 el Tema 2 es el enfoque STEAM y los elementos de programación están en el Tema 3: Parte 1, pensamiento computacional desenchufado (algoritmos, pseudocódigo, diagramas de flujo); Parte 2, variables y funciones; Parte 3, condicionales (IF, IF-ELSE, SWITCH-CASE) y bucles (FOR, WHILE e indefinido). Esta explicación usa la terminología del Tema 3. «Repetir hasta que» equivale al WHILE del temario («repetir hasta que» repite mientras la condición de salida no se cumple) y «por siempre» es el bucle indefinido; el bloque «repetir N veces» es el FOR.</p>
+    <div class="card reveal" data-tabs style="margin-top:14px">
+      <div class="tabs" role="tablist" aria-label="Bloques del programa"><button class="tab" role="tab" aria-selected="true" data-tab="0">Variables: Tiempo, Escena y Jugando</button><button class="tab" role="tab" aria-selected="false" data-tab="1">Temporizador de 60 s con bucle condicional</button><button class="tab" role="tab" aria-selected="false" data-tab="2">Movimiento del personaje principal</button><button class="tab" role="tab" aria-selected="false" data-tab="3">Personajes secundarios: desplazamiento e interacción</button><button class="tab" role="tab" aria-selected="false" data-tab="4">Transiciones con objetos y cierre</button></div>
+      <div class="tabpanel" data-panel="0" ><h3>Variables: Tiempo, Escena y Jugando</h3><ul class="clean"><li>Tiempo: variable global que empieza en 60 y se muestra en un monitor. Decrece 1 por segundo real; no depende de fotogramas.</li><li>Escena: 1 = patio, 2 = aula, 3 = cierre. Permite que los objetos y personajes sepan dónde actuar.</li><li>Jugando: 0/1. Al llegar a 0 (tras abrir el sobre) los secundarios dejan de hablar y el protagonista se oculta.</li></ul></div><div class="tabpanel" data-panel="1" hidden><h3>Temporizador de 60 s con bucle condicional</h3><ul class="clean"><li>Al recibir la bandera: Tiempo = 60, Escena = 1, Jugando = 1 y fondo escena1_patio.</li><li>Bucle «repetir hasta que &lt;no (Tiempo &gt; 0)&gt;»: esperar 1 s y cambiar Tiempo por −1. Al salir, emitir «mostrar_sobre».</li><li>El monitor del escenario hace visible Tiempo en todo momento. La espera de 1 s usa el reloj real, no el número de fotogramas.</li></ul></div><div class="tabpanel" data-panel="2" hidden><h3>Movimiento del personaje principal</h3><ul class="clean"><li>Un bucle «por siempre» comprueba si Jugando = 1: si está pulsada → cambiar x 4,5; ← restar 4,5; ↑ cambiar y 4,5; ↓ restar 4,5; límites x ±214, y −128..130.</li><li>Arrastre: si el botón del ratón está pulsado y la distancia al puntero es menor que 75, «ir al puntero del ratón». Mantener pulsado fuera del personaje no lo arrastra.</li><li>Al cambiar de escena se reposiciona al protagonista y dice una frase breve con «decir ... durante 3,5 s».</li></ul></div><div class="tabpanel" data-panel="3" hidden><h3>Personajes secundarios: desplazamiento e interacción</h3><ul class="clean"><li>Cada secundario inicia en su posición y repite: «deslizar 1,6 s a (pick −170..170, pick −70..105)» y, al terminar, «si toca Principal y Jugando = 1 entonces decir su frase durante 2,8 s». La condición se evalúa al final de cada deslizamiento y los tres personajes recorren el escenario.</li><li>Compa_risa minimiza («¡qué gracioso!»), Amiga nombra el acoso y orienta a pedir ayuda, Profe identifica el ciberacoso y recomienda capturas y ayuda. Son tres puntos de vista del mismo caso.</li><li>Al recibir «abrir_cierre» se ocultan y dejan de hablar.</li></ul></div><div class="tabpanel" data-panel="4" hidden><h3>Transiciones con objetos y cierre</h3><ul class="clean"><li>Mochila (visible en Escena 1): «al hacer clic en Mochila, si Escena = 1 y Jugando = 1 → Escena = 2 y emitir ir_a_aula»; el escenario cambia al fondo del aula.</li><li>Puerta (visible en Escena 2): si Escena = 2 y Jugando = 1 → Escena = 1 y emitir volver_patio.</li><li>Sobre: oculto hasta recibir «mostrar_sobre» (cuando Tiempo llega a 0); va al frente. Al pulsarlo, si Jugando = 1 → Escena = 3, Jugando = 0 y emitir «abrir_cierre»: fondo escena3_cierre, se ocultan todos los personajes y el sobre.</li></ul></div>
+    </div>
+    <details class="acc reveal" style="margin-top:14px"><summary>Correspondencia con el temario (Tema 3)</summary><div class="body tablewrap"><table><thead><tr><th>Elemento del temario</th><th>Dónde está en este ejemplo</th></tr></thead><tbody><tr><td><b>Variables (globales)</b></td><td>`Tiempo` (60), `Escena` (1–3) y `Jugando` (0/1); sin variables locales.</td></tr><tr><td><b>Condicionales (IF)</b></td><td>`si … entonces` para teclas, arrastre, contacto de los secundarios y clic en Mochila, Puerta y Sobre.</td></tr><tr><td><b>Bucles (WHILE, indefinido)</b></td><td>`repetir hasta que &lt;no (Tiempo &gt; 0)&gt;` para el temporizador real (espera 1 s y resta 1); `por siempre` en protagonista y secundarios.</td></tr><tr><td><b>Funciones (Mi bloque)</b></td><td>No se usa bloque propio.</td></tr><tr><td><b>Eventos y mensajes</b></td><td>Bandera, `al hacer clic en este objeto`, `ir_a_aula`, `volver_patio`, `mostrar_sobre`, `abrir_cierre`.</td></tr><tr><td><b>Operadores y sensores</b></td><td>Espera 1 s, azar en `pick`, distancia al puntero, teclas, límites de x/y y `tocando Principal`.</td></tr></tbody></table></div></details>
+    <details class="acc reveal"><summary>Sprites y escenario</summary><div class="body tablewrap"><table><thead><tr><th>Sprite</th><th>Responsabilidad</th></tr></thead><tbody><tr><td><b>Stage</b></td><td>3 fondos, variables Tiempo/Escena/Jugando, monitor de Tiempo, temporizador real y cambio de fondo por eventos.</td></tr><tr><td><b>Principal</b></td><td>Protagonista 🧒: teclado, arrastre, límites, frases de apertura y ocultación al cerrar.</td></tr><tr><td><b>Compa_risa / Amiga / Profe</b></td><td>Tres secundarios con desplazamiento aleatorio, detección de contacto con Principal y frase propia.</td></tr><tr><td><b>Mochila / Puerta</b></td><td>Objetos de transición: visibles solo en su escena, cambian Escena y emiten el evento de fondo.</td></tr><tr><td><b>Sobre</b></td><td>Botón clicable que aparece a los 60 s y abre la escena de cierre.</td></tr></tbody></table></div></details>
+    <h3 style="margin:26px 0 4px;font-family:var(--serif);font-size:24px">Bloques reales del proyecto</h3>
+    <p class="note">Pulsa una figura para ampliarla. Generadas desde los scripts del <code>.sb3</code>.</p>
+    <div class="gallery"><button class="thumb" data-lb data-src="../capturas/codigo_temporizador.png" data-cap="«Escenario» · Temporizador real de 60 s" aria-label="Ampliar: «Escenario» · Temporizador real de 60 s"><img src="../capturas/codigo_temporizador.png" alt="«Escenario» · Temporizador real de 60 s" loading="lazy"><span>«Escenario» · Temporizador real de 60 s</span></button><button class="thumb" data-lb data-src="../capturas/codigo_movimiento.png" data-cap="«Principal» · Teclado y arrastre" aria-label="Ampliar: «Principal» · Teclado y arrastre"><img src="../capturas/codigo_movimiento.png" alt="«Principal» · Teclado y arrastre" loading="lazy"><span>«Principal» · Teclado y arrastre</span></button><button class="thumb" data-lb data-src="../capturas/codigo_secundarios.png" data-cap="«Compa_risa / Amiga / Profe» · Deslizamiento y diálogo" aria-label="Ampliar: «Compa_risa / Amiga / Profe» · Deslizamiento y diálogo"><img src="../capturas/codigo_secundarios.png" alt="«Compa_risa / Amiga / Profe» · Deslizamiento y diálogo" loading="lazy"><span>«Compa_risa / Amiga / Profe» · Deslizamiento y diálogo</span></button><button class="thumb" data-lb data-src="../capturas/codigo_transiciones.png" data-cap="«Mochila» y «Puerta» · Cambiar de escena" aria-label="Ampliar: «Mochila» y «Puerta» · Cambiar de escena"><img src="../capturas/codigo_transiciones.png" alt="«Mochila» y «Puerta» · Cambiar de escena" loading="lazy"><span>«Mochila» y «Puerta» · Cambiar de escena</span></button><button class="thumb" data-lb data-src="../capturas/codigo_sobre.png" data-cap="«Sobre» · Aparecer a los 60 s y abrir el cierre" aria-label="Ampliar: «Sobre» · Aparecer a los 60 s y abrir el cierre"><img src="../capturas/codigo_sobre.png" alt="«Sobre» · Aparecer a los 60 s y abrir el cierre" loading="lazy"><span>«Sobre» · Aparecer a los 60 s y abrir el cierre</span></button></div>
+  </div>
+</section>
+
+<section class="sec" id="capturas">
+  <div class="wrap">
+    <p class="kicker">06 · Capturas</p>
+    <h2>El juego en marcha</h2>
+    <p class="sub">Capturas reales tomadas durante la verificación funcional con TurboWarp.</p>
+    <div class="gallery"><figure class="shot"><button data-lb data-src="../capturas/E6_01_inicio.png" data-cap="Portada: título, reglas, guía y botón COMENZAR." aria-label="Ampliar captura: Portada: título, reglas, guía y botón COMENZAR."><img src="../capturas/E6_01_inicio.png" alt="Portada: título, reglas, guía y botón COMENZAR." loading="lazy"></button><figcaption>Portada: título, reglas, guía y botón COMENZAR.</figcaption></figure><figure class="shot"><button data-lb data-src="../capturas/E6_01_escena1_patio.png" data-cap="Escena 1 (Patio): protagonista, secundarios, mochila y temporizador." aria-label="Ampliar captura: Escena 1 (Patio): protagonista, secundarios, mochila y temporizador."><img src="../capturas/E6_01_escena1_patio.png" alt="Escena 1 (Patio): protagonista, secundarios, mochila y temporizador." loading="lazy"></button><figcaption>Escena 1 (Patio): protagonista, secundarios, mochila y temporizador.</figcaption></figure><figure class="shot"><button data-lb data-src="../capturas/E6_02_escena2_aula.png" data-cap="Escena 2 (Aula): pizarra, protagonista y puerta de vuelta." aria-label="Ampliar captura: Escena 2 (Aula): pizarra, protagonista y puerta de vuelta."><img src="../capturas/E6_02_escena2_aula.png" alt="Escena 2 (Aula): pizarra, protagonista y puerta de vuelta." loading="lazy"></button><figcaption>Escena 2 (Aula): pizarra, protagonista y puerta de vuelta.</figcaption></figure><figure class="shot"><button data-lb data-src="../capturas/E6_03_vuelta_patio.png" data-cap="Vuelta al patio desde el aula: mochila de nuevo visible." aria-label="Ampliar captura: Vuelta al patio desde el aula: mochila de nuevo visible."><img src="../capturas/E6_03_vuelta_patio.png" alt="Vuelta al patio desde el aula: mochila de nuevo visible." loading="lazy"></button><figcaption>Vuelta al patio desde el aula: mochila de nuevo visible.</figcaption></figure><figure class="shot"><button data-lb data-src="../capturas/E6_04_sobre.png" data-cap="Tiempo agotado: aparece el sobre «ABRIR SOBRE» en el centro." aria-label="Ampliar captura: Tiempo agotado: aparece el sobre «ABRIR SOBRE» en el centro."><img src="../capturas/E6_04_sobre.png" alt="Tiempo agotado: aparece el sobre «ABRIR SOBRE» en el centro." loading="lazy"></button><figcaption>Tiempo agotado: aparece el sobre «ABRIR SOBRE» en el centro.</figcaption></figure><figure class="shot"><button data-lb data-src="../capturas/E6_05_cierre.png" data-cap="Escena 3 (Cierre): las tres herramientas y el mensaje final." aria-label="Ampliar captura: Escena 3 (Cierre): las tres herramientas y el mensaje final."><img src="../capturas/E6_05_cierre.png" alt="Escena 3 (Cierre): las tres herramientas y el mensaje final." loading="lazy"></button><figcaption>Escena 3 (Cierre): las tres herramientas y el mensaje final.</figcaption></figure><figure class="shot"><button data-lb data-src="../capturas/E6_06_dialogo_secundario.png" data-cap="Interacción: la Profe habla al tocar al protagonista." aria-label="Ampliar captura: Interacción: la Profe habla al tocar al protagonista."><img src="../capturas/E6_06_dialogo_secundario.png" alt="Interacción: la Profe habla al tocar al protagonista." loading="lazy"></button><figcaption>Interacción: la Profe habla al tocar al protagonista.</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="sec" id="enlaces">
+  <div class="wrap">
+    <p class="kicker">07 · Enlaces</p>
+    <h2>Juega, descarga y comprueba</h2>
+    <div class="linkgrid">
+      <a class="linkcard" href="https://margandona.github.io/examen-programacion-robotica/E6/"><b>Página pública del ejemplo</b><span>Ficha completa, rúbrica, QA y capturas</span><span class="arrow">Abrir →</span></a>
+      <a class="linkcard" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE6%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener"><b>Jugar a pantalla completa</b><span>TurboWarp con el proyecto cargado</span><span class="arrow">Jugar →</span></a>
+      <a class="linkcard" href="../../juegos/E6/proyecto.sb3" download><b>Descargar proyecto.sb3</b><span>Proyecto Scratch 3 listo para abrir</span><span class="arrow">Descargar →</span></a>
+      <a class="linkcard" href="../docs/documento-entrega.docx" download><b>Documento de entrega</b><span>Word de 3 páginas</span><span class="arrow">Descargar →</span></a>
+      <a class="linkcard" href="../docs/rubrica.md" download><b>Rúbrica y checklist</b><span>Criterios, evidencias y comprobación</span><span class="arrow">Leer →</span></a>
+      <a class="linkcard" href="../#jugar"><b>Volver a la ficha</b><span>E6 · No estás solo/a</span><span class="arrow">Volver →</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="meta">
+  <div class="wrap">
+    <p><b>Ejemplo E6 · No estás solo/a</b> · Modelo F 2025 · código 10221000 · presentación interactiva generada para el catálogo de estudio. Material no oficial.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de diseño del catálogo es sintético. </p>
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="Imagen ampliada">
+  <div class="lbin">
+    <img id="lbimg" alt="">
+    <div class="lbcap"><p id="lbcap"></p><div style="display:flex;gap:8px"><button class="lbbtn" id="lbprev" type="button" aria-label="Anterior">←</button><button class="lbbtn" id="lbnext" type="button" aria-label="Siguiente">→</button><button class="lbbtn" id="lbclose" type="button">Cerrar ✕</button></div></div>
+  </div>
+</dialog>
+<script>
+(function(){
+  "use strict";
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  // barra de progreso
+  var bar=$("#bar");
+  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?Math.min(100,Math.max(0,h.scrollTop/max*100)):0)+"%";}
+  document.addEventListener("scroll",prog,{passive:true});prog();
+  // scrollspy
+  var links=$$("nav.top a[data-nav]");
+  if("IntersectionObserver" in window){
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.setAttribute("aria-current",a.getAttribute("data-nav")===e.target.id?"true":"false");});}});},{rootMargin:"-45% 0px -50% 0px"});
+    links.forEach(function(a){var s=document.getElementById(a.getAttribute("data-nav"));if(s)spy.observe(s);});
+    var rev=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");rev.unobserve(e.target);}});},{threshold:.12});
+    $$(".reveal").forEach(function(x){rev.observe(x);});
+  }else{$$(".reveal").forEach(function(x){x.classList.add("in");});}
+  // pestañas
+  $$("[data-tabs]").forEach(function(box){
+    var tabs=$$(".tab",box);
+    tabs.forEach(function(t){t.addEventListener("click",function(){
+      tabs.forEach(function(x){x.setAttribute("aria-selected",x===t?"true":"false");});
+      $$(".tabpanel",box).forEach(function(p){p.hidden=p.getAttribute("data-panel")!==t.getAttribute("data-tab");});
+    });});
+  });
+  // reproductor bajo demanda
+  var load=$("#loadgame");
+  if(load)load.addEventListener("click",function(){
+    var st=$(".stage");st.innerHTML='<iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE6%2Fproyecto.sb3&amp;fps=30" title="Juego No estás solo/a en TurboWarp" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+  });
+  // rúbrica interactiva
+  var lvbtns=$$(".lvbtn");
+  lvbtns.forEach(function(b){b.addEventListener("click",function(){
+    var lv=b.getAttribute("data-level");
+    lvbtns.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+    $$(".rcard").forEach(function(c){
+      var d=c.getAttribute("data-l"+lv);if(!d)return;
+      $(".lvtag",c).textContent=lv;
+      $(".lvname",c).textContent={ "4":"Avanzado","3":"Logrado","2":"En desarrollo","1":"Inicial"}[lv];
+      $(".rdesc",c).textContent=d;
+    });
+  });});
+  // lightbox
+  var lb=$("#lb"),img=$("#lbimg"),cap=$("#lbcap"),cur=0;
+  var items=$$("[data-lb]").map(function(b){return {src:b.getAttribute("data-src"),cap:b.getAttribute("data-cap"),alt:(b.querySelector("img")||{}).alt||b.getAttribute("data-cap")};});
+  function show(i){if(!items.length)return;cur=(i+items.length)%items.length;img.src=items[cur].src;img.alt=items[cur].alt||items[cur].cap;cap.textContent=items[cur].cap;}
+  $$("[data-lb]").forEach(function(b){b.addEventListener("click",function(){show(items.findIndex(function(it){return it.src===b.getAttribute("data-src");}));if(lb.showModal)lb.showModal();else lb.setAttribute("open","");});});
+  $("#lbprev").addEventListener("click",function(){show(cur-1);});
+  $("#lbnext").addEventListener("click",function(){show(cur+1);});
+  $("#lbclose").addEventListener("click",function(){if(lb.close)lb.close();else lb.removeAttribute("open");});
+  lb.addEventListener("click",function(e){if(e.target===lb)lb.close();});
+  lb.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"){e.preventDefault();show(cur-1);}if(e.key==="ArrowRight"){e.preventDefault();show(cur+1);}});
+})();
+</script>
+</body>
+</html>
