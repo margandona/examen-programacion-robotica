@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NE1 · Atención y motivación en el aula</title>
+<meta name="description" content="Línea temporal interactiva que ordena seis estrategias para desarrollar la atención y la motivación en 3.º de ESO y asigna a cada una un recurso digital justificado desde la neurociencia.">
+<style>
+:root{--c:#4F46E5;--c2:#1E1B4B;--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#ffffff;--line:#d7e0ea;--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+img,svg{max-width:100%;height:auto}
+a{color:var(--c2)}
+button{font:inherit;cursor:pointer}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--c2);padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{left:12px}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto}
+.brand .mark{background:var(--c);color:#fff;border-radius:10px;padding:5px 9px;font-size:.82rem;letter-spacing:.04em}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;color:var(--muted);font-size:.86rem;padding:6px 9px;border-radius:999px}
+.nav a:hover,.nav a:focus-visible{background:#eef3f8;color:var(--c2)}
+.top-actions{display:flex;gap:6px}
+.btn{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:7px 12px;font-size:.82rem;font-weight:700}
+.btn:hover{border-color:var(--c)}
+.btn.primary{background:var(--c);color:#fff;border-color:var(--c)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;border-radius:0 0 34px 34px;padding:34px 0 40px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,.12)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(220px,.65fr);gap:28px;align-items:center}
+.badge-model{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.03em;margin:0 0 12px}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,4.5vw,3.45rem);line-height:1.05;margin:0 0 10px}
+.lema{font-size:1.15rem;font-weight:600;margin:0 0 10px;opacity:.95}
+.hero p.resumen{font-size:1rem;opacity:.92;margin:0 0 16px;max-width:680px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none}
+.meta li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 11px;font-size:.8rem}
+.hero-art{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:26px;padding:22px;text-align:center}
+.hero-art .big{font-size:4.8rem;line-height:1;display:block;margin-bottom:8px}
+.hero-art b{display:block;font-size:1.05rem;margin-bottom:4px}
+.hero-art small{opacity:.9;font-size:.83rem}
+.acciones{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.acciones .btn{background:#fff;border-color:transparent;color:var(--c2)}
+.acciones .btn.primary{background:var(--c);color:#fff;border-color:var(--c)}
+.kicker{text-transform:uppercase;letter-spacing:.1em;font-size:.74rem;font-weight:800;color:var(--c);margin:0 0 6px}
+section{padding:26px 0}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.45rem,2.5vw,2.05rem);line-height:1.15;margin:0 0 12px;color:var(--c2)}
+h3{font-size:1.06rem;margin:0 0 8px;color:var(--c2)}
+.lead{font-size:1.02rem;color:var(--muted);margin:0 0 10px}
+.intro-band{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-top:18px}
+.intro-band p{margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;min-height:190px;box-shadow:0 1px 0 rgba(16,24,40,.03)}
+.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.ico{font-size:1.7rem;line-height:1}
+.badge{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c2);border-radius:999px;padding:3px 10px;font-size:.76rem;font-weight:800}
+.res{color:var(--muted);margin:0 0 10px;font-size:.93rem}
+.det{display:none;margin-top:4px}
+.card.open .det{display:block}
+.det ul{margin:0 0 8px;padding-left:18px;font-size:.9rem}
+.more{margin-top:auto;align-self:flex-start;border:1px solid var(--line);background:#fff;color:var(--c2);font-weight:700;border-radius:999px;padding:7px 12px;font-size:.82rem}
+.card.open .more{background:var(--c2);color:#fff;border-color:var(--c2)}
+.nota{background:#f1f6fb;border-left:4px solid var(--c);padding:8px 10px;margin:8px 0 0;border-radius:0 10px 10px 0;font-size:.86rem}
+.visual-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;align-items:start}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.ruta{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0 0}
+.ruta li{flex:1 1 150px}
+.ruta-node{width:100%;text-align:left;background:#f7fafc;border:1px solid var(--line);border-radius:14px;padding:9px 10px;display:flex;gap:8px;align-items:center;color:var(--c2);font-weight:700;font-size:.82rem}
+.ruta-node:hover{border-color:var(--c)}
+.ruta-num{background:var(--c);color:#fff;border-radius:8px;min-width:24px;height:24px;display:grid;place-items:center;font-size:.78rem}
+.ruta-ico{font-size:1.1rem}
+.chart{display:block;width:100%;background:#fff;border-radius:14px}
+.chart-val{font-size:15px;font-weight:800;fill:var(--c2)}
+.chart-lab{font-size:12px;fill:#334155}
+.chart-legend{font-size:.8rem;color:var(--muted);margin:6px 0 0}
+.recursos{background:linear-gradient(180deg,#fff,#eef5fa);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.rec-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.rec{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font:inherit;text-align:left}
+.rec span{font-size:1.4rem;display:block;margin-bottom:4px}
+.rec b{display:block;color:var(--c2);font-size:.92rem}
+.rec small{display:block;color:var(--muted);font-size:.78rem;margin-top:2px}
+.rec:hover{border-color:var(--c)}
+.deck{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:16px;box-shadow:0 14px 34px rgba(16,24,40,.08)}
+.deck-bar{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.progress{flex:1;height:8px;border-radius:999px;background:#e7eef5;overflow:hidden}
+.progress span{display:block;height:100%;width:10%;background:var(--c);transition:width .25s ease}
+.count{font-size:.8rem;font-weight:800;color:var(--muted);min-width:44px;text-align:right}
+.stage{position:relative;min-height:380px;border-radius:20px;background:linear-gradient(135deg,#f8fbff,#edf5fb);border:1px solid var(--line);overflow:hidden}
+.slide{display:none;padding:28px 30px;min-height:380px}
+.slide.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:.2;transform:translateY(4px)}to{opacity:1;transform:none}}
+.slide-cover{min-height:310px;display:flex;flex-direction:column;justify-content:center}
+.slide-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.slide-ico{font-size:2.1rem;line-height:1}
+.slide h2{font-size:clamp(1.4rem,3vw,2.15rem);margin:0 0 10px}
+.slide-pts{margin:12px 0 0;padding-left:20px}
+.slide-pts li{margin:7px 0;font-size:1.02rem}
+.deck-ctrl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;flex-wrap:wrap}
+.deck-ctrl button{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:8px 14px;font-weight:800}
+.deck-ctrl button:hover{border-color:var(--c)}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dot{width:12px;height:12px;border-radius:50%;padding:0;border:1px solid var(--c);background:#fff}
+.dot.active{background:var(--c)}
+.hint{font-size:.8rem;color:var(--muted);margin:8px 2px 0}
+.tl-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:16px;align-items:start}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline:before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--c),var(--c2));border-radius:3px}
+.timeline li{position:relative;padding:0 0 12px 0}
+.tl-node{width:100%;text-align:left;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 12px 10px 8px;color:var(--ink);position:relative}
+.tl-node:hover,.tl-node[aria-pressed="true"]{border-color:var(--c);box-shadow:0 8px 20px rgba(16,24,40,.08)}
+.tl-dot{width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.82rem;flex:0 0 32px;z-index:1;border:3px solid #fff;box-shadow:0 0 0 2px var(--c)}
+.tl-body{display:flex;flex-direction:column;gap:2px}
+.tl-ico{font-size:1.25rem}
+.tl-body b{color:var(--c2);font-size:.95rem}
+.tl-body small{color:var(--muted);font-size:.82rem}
+.tl-detail,.mapa-detail{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:18px;min-height:220px;position:sticky;top:84px}
+.det-head{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.det-head .big{font-size:2rem}
+.det-head h3{margin:0}
+.det-list{margin:8px 0 0;padding-left:19px}
+.det-list li{margin:5px 0;font-size:.94rem}
+.tl-ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px}
+.tl-ctrl button{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:7px 13px;font-weight:800}
+.tl-ctrl span{font-size:.82rem;color:var(--muted);font-weight:700}
+.mapa{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:22px;display:grid;grid-template-columns:minmax(180px,.62fr) minmax(0,1.38fr);gap:20px;align-items:center}
+.hub{background:radial-gradient(circle at 30% 20%,var(--c),var(--c2));color:#fff;border-radius:50%;aspect-ratio:1;max-width:230px;width:100%;margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;box-shadow:0 16px 32px rgba(16,24,40,.16)}
+.hub span{font-size:2.4rem;line-height:1}
+.hub b{font-family:Georgia,serif;font-size:1.05rem;margin:4px 0 2px}
+.hub small{font-size:.73rem;opacity:.9;line-height:1.25}
+.ramas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mapa-node{display:flex;gap:9px;align-items:flex-start;text-align:left;background:#f8fbfe;border:1px solid var(--line);border-radius:16px;padding:10px 11px;color:var(--ink)}
+.mapa-node:hover,.mapa-node[aria-pressed="true"]{border-color:var(--c);background:#fff;box-shadow:0 7px 16px rgba(16,24,40,.08)}
+.mapa-ico{font-size:1.3rem}
+.mapa-node b{display:block;font-size:.86rem;color:var(--c2)}
+.mapa-node small{display:block;font-size:.76rem;color:var(--muted);margin-top:2px}
+.mapa-wrap{display:grid;gap:14px}
+.mapa-wrap .mapa-detail{position:static;min-height:120px}
+.quiz{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.q{border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0}
+.q legend{font-weight:700;font-size:.94rem;padding:0 4px}
+.q-num{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font-size:.75rem;margin-right:4px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{text-align:left;border:1px solid var(--line);background:#f8fbfe;border-radius:12px;padding:8px 10px;font-size:.87rem;color:var(--ink)}
+.opt:hover{border-color:var(--c)}
+.opt.ok{background:#dcfce7;border-color:#16a34a;font-weight:700}
+.opt.bad{background:#fee2e2;border-color:#dc2626}
+.fb{font-size:.83rem;color:var(--muted);margin:8px 0 0}
+.score{font-weight:800;color:var(--c2);margin:12px 0 0}
+footer.pie{border-top:1px solid var(--line);margin-top:18px;padding:20px 0 32px;color:var(--muted);font-size:.82rem}
+footer.pie .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.sim{background:#fef3c7;color:#78350f;border:1px solid #f59e0b;border-radius:999px;padding:3px 10px;font-weight:800;font-size:.75rem;display:inline-block;margin-bottom:8px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-art{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.rec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.visual-grid,.tl-grid,.quiz-grid{grid-template-columns:1fr}.tl-detail{position:static}.mapa{grid-template-columns:1fr}.hub{max-width:190px}}
+@media(max-width:560px){.cards,.ramas{grid-template-columns:1fr}.topin{padding:8px 14px}.nav{display:none}.hero{padding:24px 0 28px}.stage{min-height:0}.slide{padding:18px 16px;min-height:0}.rec-grid{grid-template-columns:1fr}.wrap{padding:0 15px}.card{min-height:0}}
+@media print{
+ .top,.hero-art,.deck-ctrl,.hint,.recursos,.acciones,.skip,.more,.opt{display:none!important}
+ body{background:#fff;color:#000}
+ .hero{background:#fff!important;color:#000;border:2px solid #000;border-radius:0}
+ .hero p,.hero h1{color:#000!important}
+ .slide,.det{display:block!important;page-break-inside:avoid;border:1px solid #999;margin:0 0 10px;border-radius:8px}
+ .card{break-inside:avoid;box-shadow:none}
+ .stage{overflow:visible;border:0;background:#fff}
+ .deck,.panel,.quiz,.card,.mapa,.mapa-detail,.tl-detail{border-color:#999;box-shadow:none}
+ .opt.ok,.opt.bad{background:#fff!important}
+ a{color:#000}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top" id="inicio">
+  <div class="topin">
+    <a class="brand" href="#inicio"><span class="mark">NE1</span><span>Atención y motivación en el aula</span></a>
+    <nav class="nav" aria-label="Secciones"><a href="#inicio">Inicio</a><a href="#visual">Producto</a><a href="#esquema-panel">Esquema</a><a href="#datos">Datos</a><a href="#quiz">Comprobación</a></nav>
+    <div class="top-actions">
+      <button type="button" class="btn" data-print>Imprimir</button>
+      <a class="btn primary" href="#quiz">Comprobar</a>
+    </div>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        
+        <span class="badge-model">Modelo 2024 · código 10182324</span>
+        <h1>Atención y motivación en el aula</h1>
+        <p class="lema">Seis hitos para encender la atención y sostener la motivación con TIC.</p>
+        <p class="resumen">Línea temporal interactiva que ordena seis estrategias para desarrollar la atención y la motivación en 3.º de ESO y asigna a cada una un recurso digital justificado desde la neurociencia.</p>
+        <ul class="meta"><li>Modelo 2024 · código 10182324</li><li>3.º de Educación Secundaria Obligatoria (Biología y Geología)</li><li>Neurociencia en el aula · Atención y motivación con TIC</li></ul>
+        <div class="acciones"><a class="btn primary" href="#visual">Explorar el producto</a><a class="btn" href="#quiz">Comprobación rápida</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span class="big">🧭</span><b>NE1</b><small>3.º de Educación Secundaria Obligatoria (Biología y Geología)</small></div>
+    </div>
+  </section>
+  
+    <section class="wrap" aria-labelledby="idea-h">
+      <div class="intro-band">
+        <p class="kicker">Idea en una frase</p>
+        <h2 id="idea-h">Seis hitos para encender la atención y sostener la motivación con TIC.</h2>
+        <p>Línea temporal interactiva que ordena seis estrategias para desarrollar la atención y la motivación en 3.º de ESO y asigna a cada una un recurso digital justificado desde la neurociencia.</p>
+      </div>
+    </section>
+  
+    <section class="wrap" aria-labelledby="visual-h">
+      <p class="kicker">Producto interactivo · linea temporal</p>
+      <h2 id="visual-h">Explora la propuesta</h2>
+      
+    <section class="tl-wrap" id="visual" aria-label="Línea temporal interactiva">
+      <div class="tl-grid">
+        <ol class="timeline"><li><button type="button" class="tl-node" data-i="0" aria-pressed="false"><span class="tl-dot"><span>1</span></span><span class="tl-body"><span class="tl-ico" aria-hidden="true">🎯</span><b>Hito 1: Diseñar para la atención</b><small>Jerarquizar la información y eliminar distractores antes de enseñar: la atención es la puerta de entrada de la memoria de trabajo.</small></span></button></li><li><button type="button" class="tl-node" data-i="1" aria-pressed="false"><span class="tl-dot"><span>2</span></span><span class="tl-body"><span class="tl-ico" aria-hidden="true">🔗</span><b>Hito 2: Activar lo que ya saben</b><small>Recuperar ideas previas y hacer explícito el sentido de la tarea antes de añadir información nueva.</small></span></button></li><li><button type="button" class="tl-node" data-i="2" aria-pressed="false"><span class="tl-dot"><span>3</span></span><span class="tl-body"><span class="tl-ico" aria-hidden="true">🔁</span><b>Hito 3: Practicar con recuperación activa</b><small>Recordar y aplicar antes de volver a leer: la práctica de recuperación con feedback inmediato consolida la retención.</small></span></button></li><li><button type="button" class="tl-node" data-i="3" aria-pressed="false"><span class="tl-dot"><span>4</span></span><span class="tl-body"><span class="tl-ico" aria-hidden="true">🧩</span><b>Hito 4: Dar autonomía y mostrar el progreso</b><small>Elegir entre alternativas y ver el propio avance alimenta la motivación autónoma y la autorregulación.</small></span></button></li><li><button type="button" class="tl-node" data-i="4" aria-pressed="false"><span class="tl-dot"><span>5</span></span><span class="tl-body"><span class="tl-ico" aria-hidden="true">✨</span><b>Hito 5: Añadir emoción y sentido</b><small>Una experiencia que despierta curiosidad y conecta el contenido con la vida real aumenta la saliencia y la persistencia.</small></span></button></li><li><button type="button" class="tl-node" data-i="5" aria-pressed="false"><span class="tl-dot"><span>6</span></span><span class="tl-body"><span class="tl-ico" aria-hidden="true">⏱️</span><b>Hito 6: Regular el ritmo y el entorno</b><small>Gestionar tiempo, ruido y cansancio con pausas breves evita que la atención sostenida se agote.</small></span></button></li></ol>
+        <aside class="tl-detail" id="detalle" aria-live="polite"></aside>
+      </div>
+      <div class="tl-ctrl"><button type="button" id="tl-prev">← Paso anterior</button><span id="tl-count"></span><button type="button" id="tl-next">Paso siguiente →</button></div>
+    </section>
+    </section>
+  
+  
+  
+        <div class="visual-grid">
+          <div class="panel" id="esquema-panel">
+            <h3>Esquema visual del recorrido</h3>
+            <p class="chart-legend">Pulsa un paso para abrir o resaltar su bloque.</p>
+            <ol class="ruta" aria-label="Recorrido de la propuesta"><li><button type="button" class="ruta-node" data-goto="0" aria-label="Ir a Hito 1: Diseñar para la atención"><span class="ruta-num">1</span><span class="ruta-ico" aria-hidden="true">🎯</span><span class="ruta-txt">Hito 1: Diseñar para la atención</span></button></li><li><button type="button" class="ruta-node" data-goto="1" aria-label="Ir a Hito 2: Activar lo que ya saben"><span class="ruta-num">2</span><span class="ruta-ico" aria-hidden="true">🔗</span><span class="ruta-txt">Hito 2: Activar lo que ya saben</span></button></li><li><button type="button" class="ruta-node" data-goto="2" aria-label="Ir a Hito 3: Practicar con recuperación activa"><span class="ruta-num">3</span><span class="ruta-ico" aria-hidden="true">🔁</span><span class="ruta-txt">Hito 3: Practicar con recuperación activa</span></button></li><li><button type="button" class="ruta-node" data-goto="3" aria-label="Ir a Hito 4: Dar autonomía y mostrar el progreso"><span class="ruta-num">4</span><span class="ruta-ico" aria-hidden="true">🧩</span><span class="ruta-txt">Hito 4: Dar autonomía y mostrar el progreso</span></button></li><li><button type="button" class="ruta-node" data-goto="4" aria-label="Ir a Hito 5: Añadir emoción y sentido"><span class="ruta-num">5</span><span class="ruta-ico" aria-hidden="true">✨</span><span class="ruta-txt">Hito 5: Añadir emoción y sentido</span></button></li><li><button type="button" class="ruta-node" data-goto="5" aria-label="Ir a Hito 6: Regular el ritmo y el entorno"><span class="ruta-num">6</span><span class="ruta-ico" aria-hidden="true">⏱️</span><span class="ruta-txt">Hito 6: Regular el ritmo y el entorno</span></button></li></ol>
+          </div>
+          <div class="panel" id="datos">
+            <h3>Datos clave de la propuesta</h3>
+            <svg class="chart" viewBox="0 0 760 230" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Gráfico de datos clave</title><desc id="chart-desc">Diseño atencional: 30; Activación y práctica: 30; Autonomía y progreso: 20; Emoción y sentido: 20</desc><defs><linearGradient id="gbar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#1E1B4B"/></linearGradient></defs><rect x="58.4" y="24.0" width="120.7" height="154.0" rx="10" fill="url(#gbar)"/><text x="118.8" y="17.0" text-anchor="middle" class="chart-val">30</text><text x="118.8" y="206" text-anchor="middle" class="chart-lab">Diseño atencional</text><rect x="235.9" y="24.0" width="120.7" height="154.0" rx="10" fill="url(#gbar)"/><text x="296.2" y="17.0" text-anchor="middle" class="chart-val">30</text><text x="296.2" y="206" text-anchor="middle" class="chart-lab">Activación y práctica</text><rect x="413.4" y="75.3" width="120.7" height="102.7" rx="10" fill="url(#gbar)"/><text x="473.8" y="68.3" text-anchor="middle" class="chart-val">20</text><text x="473.8" y="206" text-anchor="middle" class="chart-lab">Autonomía y progreso</text><rect x="590.9" y="75.3" width="120.7" height="102.7" rx="10" fill="url(#gbar)"/><text x="651.2" y="68.3" text-anchor="middle" class="chart-val">20</text><text x="651.2" y="206" text-anchor="middle" class="chart-lab">Emoción y sentido</text><line x1="30" y1="178" x2="740" y2="178" stroke="#4F46E5" stroke-opacity=".35" stroke-width="2"/></svg>
+            <p class="chart-legend">Pesos o distribución orientativa de la propuesta (elaboración propia).</p>
+          </div>
+        </div>
+  <section class="wrap">
+    <section class="recursos" id="recursos" aria-labelledby="rec-h">
+      <p class="kicker">Recursos interactivos</p>
+      <h2 id="rec-h">Cuatro formas de explorar este linea temporal</h2>
+      <div class="rec-grid">
+        <a class="rec" href="#visual"><span aria-hidden="true">🧭</span><b>Esquema visual</b><small>Recorrido por los bloques de la propuesta.</small></a>
+        <a class="rec" href="#datos"><span aria-hidden="true">📊</span><b>Gráfico de datos</b><small>Pesos y distribución de la propuesta.</small></a>
+        <button type="button" class="rec" id="btn-audio"><span aria-hidden="true">🔊</span><b>Audio-resumen</b><small>Escucha la idea principal con la voz del navegador.</small></button>
+        <a class="rec" href="#quiz"><span aria-hidden="true">✅</span><b>Comprobación rápida</b><small>Dos preguntas con corrección inmediata.</small></a>
+      </div>
+    </section></section>
+  <section class="wrap">
+    <section class="quiz" id="quiz" aria-labelledby="quiz-h">
+      <p class="kicker">Comprobación rápida</p>
+      <h2 id="quiz-h">¿Lo has entendido? Comprueba tu idea clave</h2>
+      <div class="quiz-grid"><fieldset class="q" data-q="0"><legend><span class="q-num">1</span> ¿Por qué el diseño atencional ocupa el primer hito de la línea temporal?</legend><div class="opts"><button type="button" class="opt" data-q="0" data-o="0">Porque sin filtrar distractores y segmentar la información no llega a la memoria de trabajo.</button><button type="button" class="opt" data-q="0" data-o="1">Porque es la estrategia más entretenida para el alumnado.</button><button type="button" class="opt" data-q="0" data-o="2">Porque sustituye a cualquier forma de evaluación.</button></div><p class="fb" hidden></p></fieldset><fieldset class="q" data-q="1"><legend><span class="q-num">2</span> ¿Qué recurso se elige para que el alumnado vea su progreso y decida entre niveles de reto?</legend><div class="opts"><button type="button" class="opt" data-q="1" data-o="0">Edpuzzle</button><button type="button" class="opt" data-q="1" data-o="1">Trello</button><button type="button" class="opt" data-q="1" data-o="2">Classroomscreen</button></div><p class="fb" hidden></p></fieldset></div>
+      <p class="score" id="score" aria-live="polite">Aciertos: 0 de 2</p>
+    </section></section>
+</main>
+<footer class="pie">
+  <div class="wrap">
+    <span><b>NE1 · Atención y motivación en el aula</b> · Modelo 2024 · código 10182324</span>
+    <span>Fuente: Neuro/Exámenes ejemplos/NE1_modelo-2024_10182324.pdf · Producto de estudio original · Material de estudio no oficial</span>
+  </div>
+</footer>
+<script>
+(function(){
+  const tipo = "linea_temporal";
+  const qs = [{"pregunta": "¿Por qué el diseño atencional ocupa el primer hito de la línea temporal?", "opciones": ["Porque sin filtrar distractores y segmentar la información no llega a la memoria de trabajo.", "Porque es la estrategia más entretenida para el alumnado.", "Porque sustituye a cualquier forma de evaluación."], "correcta": 0, "explicacion": "La atención selectiva limita qué entra en la memoria de trabajo (Baddeley y Hitch, 1974; Posner y Petersen, 1990), por eso se prioriza. El entretenimiento no es un criterio pedagógico y la evaluación sigue siendo necesaria."}, {"pregunta": "¿Qué recurso se elige para que el alumnado vea su progreso y decida entre niveles de reto?", "opciones": ["Edpuzzle", "Trello", "Classroomscreen"], "correcta": 1, "explicacion": "Trello muestra las listas y tarjetas de avance y soporta la autonomía; Edpuzzle segmenta el vídeo y Classroomscreen regula tiempo y ruido."}];
+  const SEC = [{"titulo": "Hito 1: Diseñar para la atención", "icono": "🎯", "etiqueta": "1", "resumen": "Jerarquizar la información y eliminar distractores antes de enseñar: la atención es la puerta de entrada de la memoria de trabajo.", "puntos": ["Estrategia: abrir cada sesión con un objetivo visible, presentar el contenido en bloques de 10-15 minutos y retirar estímulos irrelevantes.", "Por qué es prioritaria: la atención selectiva tiene capacidad limitada y decide qué llega a la memoria de trabajo (Baddeley y Hitch, 1974; Posner y Petersen, 1990).", "Recurso TIC: Edpuzzle, para insertar preguntas en un vídeo breve y segmentado sobre genética.", "Justificación: la segmentación y las preguntas incrustadas reducen la carga extrínseca y verifican la comprensión en el momento (Sweller, 1988)."], "nota": "Sin diseño atencional, el resto de estrategias pierde fuerza."}, {"titulo": "Hito 2: Activar lo que ya saben", "icono": "🔗", "etiqueta": "2", "resumen": "Recuperar ideas previas y hacer explícito el sentido de la tarea antes de añadir información nueva.", "puntos": ["Estrategia: lanzar una pregunta conductora y recoger en un muro las hipótesis del grupo sobre la herencia de un carácter.", "Por qué importa: el aprendizaje se construye sobre esquemas previos; conectar lo nuevo con lo conocido reduce la carga intrínseca.", "Recurso TIC: Padlet, con una columna por equipo y un mínimo de dos aportaciones por estudiante.", "Justificación: el muro hace visible el punto de partida, permite detectar ideas erróneas y da voz al alumnado más silencioso."], "nota": "La pregunta inicial se retoma al final para mostrar el avance."}, {"titulo": "Hito 3: Practicar con recuperación activa", "icono": "🔁", "etiqueta": "3", "resumen": "Recordar y aplicar antes de volver a leer: la práctica de recuperación con feedback inmediato consolida la retención.", "puntos": ["Estrategia: dos rondas breves de preguntas de distinta dificultad al terminar cada bloque y una al inicio de la sesión siguiente.", "Por qué importa: evocar la respuesta fortalece la huella de memoria más que la relectura (Roediger y Karpicke, 2006; Dunlosky et al., 2013).", "Recurso TIC: Quizizz, con preguntas de bajo riesgo, feedback inmediato y datos por pregunta.", "Justificación: el feedback automático convierte el error en información y permite ajustar la explicación con evidencias."], "nota": "El error se convierte en información, no en castigo."}, {"titulo": "Hito 4: Dar autonomía y mostrar el progreso", "icono": "🧩", "etiqueta": "4", "resumen": "Elegir entre alternativas y ver el propio avance alimenta la motivación autónoma y la autorregulación.", "puntos": ["Estrategia: un tablero de misión para la unidad de genética con tres niveles de reto y listas de comprobación personales.", "Por qué importa: la percepción de competencia y de control sostiene la motivación intrínseca (Ryan y Deci, 2000).", "Recurso TIC: Trello, con tableros «Por hacer», «En curso» y «Logrado» y tarjetas con criterios de calidad.", "Justificación: hacer visible el avance favorece la autorregulación y convierte la elección en una decisión informada."], "nota": "El tablero también facilita la tutoría individual."}, {"titulo": "Hito 5: Añadir emoción y sentido", "icono": "✨", "etiqueta": "5", "resumen": "Una experiencia que despierta curiosidad y conecta el contenido con la vida real aumenta la saliencia y la persistencia.", "puntos": ["Estrategia: reto cooperativo «Resuelve el caso de la familia» con pistas progresivas y un dilema bioético final.", "Por qué importa: la emoción modula la atención y la memoria; lo relevante y novedoso se procesa con más profundidad (Immordino-Yang y Damasio, 2007).", "Recurso TIC: Genially, con escape room digital de pistas, candados y retroalimentación.", "Justificación: la interactividad y la narrativa mantienen el esfuerzo sostenido y favorecen el aprendizaje cooperativo."], "nota": "La emoción se pone al servicio del contenido, no de la anécdota."}, {"titulo": "Hito 6: Regular el ritmo y el entorno", "icono": "⏱️", "etiqueta": "6", "resumen": "Gestionar tiempo, ruido y cansancio con pausas breves evita que la atención sostenida se agote.", "puntos": ["Estrategia: pausa activa de dos minutos cada 20-25 minutos y acuerdos visibles sobre el uso del móvil.", "Por qué importa: la vigilancia decae con el tiempo y la multitarea digital degrada el rendimiento (Ophir, Nass y Wagner, 2009).", "Recurso TIC: Classroomscreen, con temporizador visible, semáforo de ruido y progreso de la sesión.", "Justificación: los apoyos visuales devuelven al grupo la gestión del tiempo sin avisos verbales constantes."], "nota": "El cierre incluye una pregunta metacognitiva: ¿qué me ayudó a concentrarme?"}];
+  const state = {slide:0, active:0, quiz:qs.map(()=>null)};
+
+  // 1) tarjetas expandibles (infografia/tablero)
+  document.querySelectorAll('.card .more').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const card = btn.closest('.card'); const open = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true':'false');
+      btn.textContent = open ? 'Ocultar detalle' : 'Ver detalle';
+    });
+  });
+
+  // 2) presentación por diapositivas
+  if(tipo === 'presentacion'){
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const total = slides.length;
+    const bar = document.getElementById('bar'), count = document.getElementById('count');
+    const dots = Array.from(document.querySelectorAll('.dot'));
+    function show(i){
+      state.slide = Math.max(0, Math.min(total-1, i));
+      slides.forEach((s,k)=>{ s.classList.toggle('active', k===state.slide); s.setAttribute('aria-hidden', k===state.slide?'false':'true'); });
+      dots.forEach((d,k)=>d.classList.toggle('active', k===state.slide));
+      if(bar) bar.style.width = ((state.slide+1)/total*100).toFixed(1)+'%';
+      if(count) count.textContent = (state.slide+1)+' / '+total;
+    }
+    document.getElementById('prev')?.addEventListener('click',()=>show(state.slide-1));
+    document.getElementById('next')?.addEventListener('click',()=>show(state.slide+1));
+    dots.forEach(d=>d.addEventListener('click',()=>show(Number(d.dataset.dot))));
+    document.addEventListener('keydown',e=>{
+      if(e.key==='ArrowRight' && !e.target.matches('input,textarea')) show(state.slide+1);
+      if(e.key==='ArrowLeft' && !e.target.matches('input,textarea')) show(state.slide-1);
+    });
+    show(0);
+  }
+
+  // 3) detalle reutilizable para línea temporal y mapa
+  function detailHTML(s, idx){
+    const pts = (s.puntos||[]).map(p=>'<li>'+escapeHtml(p)+'</li>').join('');
+    const nota = s.nota ? '<p class="nota">'+escapeHtml(s.nota)+'</p>' : '';
+    return '<div class="det-head"><span class="big" aria-hidden="true">'+escapeHtml(s.icono||'•')+'</span><div><span class="badge">'+escapeHtml(s.etiqueta||String(idx+1))+'</span><h3>'+escapeHtml(s.titulo||'')+'</h3></div></div>'+
+      '<p class="lead">'+escapeHtml(s.resumen||'')+'</p><ul class="det-list">'+pts+'</ul>'+nota;
+  }
+  function escapeHtml(x){return String(x ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  function selectDetail(i, rootSel, nodeSel, detailId, countId){
+    const nodes = Array.from(document.querySelectorAll(nodeSel));
+    const box = document.getElementById(detailId);
+    if(!nodes.length || !box) return;
+    const idx = (i + nodes.length) % nodes.length;
+    state.active = idx;
+    nodes.forEach((n,k)=>n.setAttribute('aria-pressed', k===idx?'true':'false'));
+    box.innerHTML = detailHTML(SEC[idx], idx);
+    const cnt = document.getElementById(countId); if(cnt) cnt.textContent = (idx+1)+' de '+nodes.length;
+  }
+  if(tipo === 'linea_temporal'){
+    const nodes = Array.from(document.querySelectorAll('.tl-node'));
+    nodes.forEach((n,i)=>n.addEventListener('click',()=>selectDetail(i,'.timeline','.tl-node','detalle','tl-count')));
+    document.getElementById('tl-prev')?.addEventListener('click',()=>selectDetail(state.active-1,'.timeline','.tl-node','detalle','tl-count'));
+    document.getElementById('tl-next')?.addEventListener('click',()=>selectDetail(state.active+1,'.timeline','.tl-node','detalle','tl-count'));
+    selectDetail(0,'.timeline','.tl-node','detalle','tl-count');
+  }
+  if(tipo === 'mapa_conceptual' || tipo === 'mapa_mental'){
+    document.querySelectorAll('.mapa-node').forEach((n,i)=>n.addEventListener('click',()=>selectDetail(i,'.mapa','.mapa-node','detalle',null)));
+    selectDetail(0,'.mapa','.mapa-node','detalle',null);
+  }
+
+  // 4) ruta visual: llevar al bloque correspondiente
+  document.querySelectorAll('.ruta-node').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const i = Number(btn.dataset.goto);
+      if(tipo === 'presentacion'){
+        document.querySelectorAll('.dot')[i+1]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else if(tipo === 'linea_temporal'){
+        document.querySelectorAll('.tl-node')[i]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else if(tipo === 'mapa_conceptual' || tipo === 'mapa_mental'){
+        document.querySelectorAll('.mapa-node')[i]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else {
+        const card = document.querySelector('.card[data-i="'+i+'"]');
+        if(card){ card.classList.add('open'); const m=card.querySelector('.more'); if(m){m.setAttribute('aria-expanded','true'); m.textContent='Ocultar detalle';} card.scrollIntoView({behavior:'smooth', block:'center'}); }
+      }
+    });
+  });
+
+  // 5) quiz
+  const scoreEl = document.getElementById('score');
+  function updateScore(){
+    const ok = state.quiz.filter(x=>x===true).length;
+    if(scoreEl) scoreEl.textContent = 'Aciertos: '+ok+' de '+qs.length;
+  }
+  document.querySelectorAll('.opt').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const qi = Number(btn.dataset.q), oi = Number(btn.dataset.o);
+      const q = qs[qi]; if(!q) return;
+      const field = document.querySelector('.q[data-q="'+qi+'"]');
+      field.querySelectorAll('.opt').forEach(b=>{ b.disabled = true; });
+      const correct = Number(q.correcta) === oi;
+      btn.classList.add(correct ? 'ok' : 'bad');
+      if(!correct){ field.querySelector('.opt[data-o="'+Number(q.correcta)+'"]')?.classList.add('ok'); }
+      const fb = field.querySelector('.fb');
+      if(fb){ fb.hidden = false; fb.innerHTML = '<b>'+(correct?'¡Correcto!':'Casi.')+'</b> '+escapeHtml(q.explicacion||''); }
+      state.quiz[qi] = correct; updateScore();
+    });
+  });
+
+  // 6) audio-resumen con la voz del navegador
+  const audioBtn = document.getElementById('btn-audio');
+  if(audioBtn){
+    audioBtn.addEventListener('click',()=>{
+      const txt = "Atención y motivación en el aula. Seis hitos para encender la atención y sostener la motivación con TIC. Línea temporal interactiva que ordena seis estrategias para desarrollar la atención y la motivación en 3.º de ESO y asigna a cada una un recurso digital justificado desde la neurociencia.";
+      if(!('speechSynthesis' in window)){ audioBtn.querySelector('small').textContent = 'Este navegador no tiene voz integrada; lee el resumen en pantalla.'; return; }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'es-ES'; u.rate = 0.98;
+      window.speechSynthesis.speak(u);
+      audioBtn.classList.add('playing');
+      setTimeout(()=>audioBtn.classList.remove('playing'), 3000);
+    });
+  }
+
+  // 7) impresión
+  document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
+
+  // 8) scrollspy sencillo
+  const links = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
+  const secs = links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if('IntersectionObserver' in window && secs.length){
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{ if(en.isIntersecting){ links.forEach(a=>a.style.background = a.getAttribute('href')==='#'+en.target.id ? '#e8f1f8' : ''); } });
+    },{rootMargin:'-30% 0px -60% 0px'});
+    secs.forEach(s=>io.observe(s));
+  }
+})();
+</script>
+</body>
+</html>

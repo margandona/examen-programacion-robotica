@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emprendimiento · exámenes resueltos</title>
+<style>:root{--c:#0E7490;--c2:#083344}
+:root{--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#fff;--line:#d7e0ea;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:#0e5f7a}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topin{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:9px}
+.mark{background:var(--c);color:#fff;border-radius:9px;padding:4px 8px;font-size:.78rem}
+.top nav a{margin-left:12px;text-decoration:none;font-size:.88rem;color:var(--muted)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:34px 0 38px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 8px}
+.hero p{max-width:780px;margin:0;opacity:.94}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 11px;font-size:.78rem;margin:0 0 12px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:9px 15px;font-weight:800;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--c2);cursor:pointer}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn:hover{border-color:var(--c)}
+section{padding:24px 0}
+h2{font-family:Georgia,serif;color:var(--c2);font-size:clamp(1.35rem,2.5vw,1.95rem);margin:0 0 10px}
+h3{color:var(--c2);margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.excard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(16,24,40,.04)}
+.excard:hover{border-color:var(--c);transform:translateY(-1px)}
+.excard .thumb{aspect-ratio:16/10;background:#dfe9f2;overflow:hidden;position:relative}
+.excard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.excard .body{padding:14px 15px 16px}
+.eid{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.78rem}
+.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;color:var(--c);margin:0 0 4px}
+.excard h3{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 6px}
+.excard p{font-size:.88rem;color:var(--muted);margin:0 0 9px}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.meta li{background:#f1f6fa;border-radius:999px;padding:3px 8px}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 19px}
+.panel h2{font-size:1.35rem}
+.panel ul{margin:6px 0 0;padding-left:19px}
+.panel li{margin:4px 0;font-size:.9rem}
+.frame{width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:7px 10px;font-size:.78rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.84rem}
+th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+th{background:var(--c2);color:#fff}
+tr:nth-child(even) td{background:#f7fafc}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 11px}
+summary{font-weight:800;color:var(--c2);cursor:pointer}
+pre{white-space:pre-wrap;font:inherit;font-size:.84rem;margin:8px 0 0}
+.warn{background:#fef3c7;border:1px solid #f59e0b;color:#78350f;border-radius:12px;padding:10px 12px;font-size:.85rem;margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:var(--muted);font-size:.8rem}
+.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:10px 12px;font:12px/1.45 Consolas,monospace;overflow:auto}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.frame{height:430px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.top nav{display:none}.wrap{padding:0 15px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="topin">
+  <a class="brand" href="../"><span class="mark">Examen</span><span>Emprendimiento</span></a>
+  <nav aria-label="Materias"><a href="../emprendimiento/">Emprendimiento</a><a href="../neurociencias/">Neurociencias</a></nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="--c:#0E7490;--c2:#083344"><div class="wrap">
+  <span class="tag">02611 · Ejemplos resueltos</span>
+  <h1>Emprendimiento</h1>
+  <p>Ejemplos originales de examen convertidos en <b>productos interactivos</b> (infografía, presentación, línea temporal, mapa conceptual o mapa mental), con documento de entrega, capturas reales y QA en navegador. Cada ejemplo parte de un modelo de examen y deja clara la correspondencia entre lo que pide el enunciado y lo que se entrega.</p>
+</div></section>
+<section><div class="wrap">
+  <h2>Ejemplos de Emprendimiento</h2>
+  <p class="note">Pulsa una tarjeta para ver el producto interactivo, las capturas, la respuesta escrita y las descargas.</p>
+  <div class="cards"><a class="excard" href="EM1/" style="--c:#0E7490;--c2:#083344">
+              <div class="thumb"><img src="EM1/capturas/EM1_01_inicio.png" alt="Captura de inicio de Aula de innovación para familias" loading="lazy"><span class="eid">EM1</span></div>
+              <div class="body"><p class="kicker">Modelo 2023 · código 10059719</p><h3>Aula de innovación para familias</h3><p>Infografía pensada para familias que explica, en lenguaje cotidiano, cómo se organiza el nuevo aula de innovación educativa basada en emprendimiento: sus siete espacios, su función y el valo…</p>
+              <ul class="meta"><li>infografia</li><li>Familias de Educación Primaria (5.º-6.º)</li></ul></div></a><a class="excard" href="EM2/" style="--c:#C2410C;--c2:#431407">
+              <div class="thumb"><img src="EM2/capturas/EM2_01_inicio.png" alt="Captura de inicio de Retos de Ciencias con herramientas digitales" loading="lazy"><span class="eid">EM2</span></div>
+              <div class="body"><p class="kicker">Modelo 2025 · código 10250404</p><h3>Retos de Ciencias con herramientas digitales</h3><p>Respuesta al caso «Innovación Educativa a través de Herramientas Digitales»: un plan para elevar la motivación y la comprensión de los conceptos esenciales de Ciencias Naturales en 6.º de Pr…</p>
+              <ul class="meta"><li>presentacion</li><li>6.º de Educación Primaria (11-12 años)</li></ul></div></a><a class="excard" href="EM3/" style="--c:#7C3AED;--c2:#2E1065">
+              <div class="thumb"><img src="EM3/capturas/EM3_01_inicio.png" alt="Captura de inicio de DFC: sentir, imaginar, hacer y compartir" loading="lazy"><span class="eid">EM3</span></div>
+              <div class="body"><p class="kicker">Modelo D 2024 · código 10150020</p><h3>DFC: sentir, imaginar, hacer y compartir</h3><p>Infografía docente pensada para formar al claustro en la metodología Design for Change (DFC). Explica en qué consiste, qué ventajas aporta, cómo se recorren sus cuatro fases —Sentir, Imagina…</p>
+              <ul class="meta"><li>infografia</li><li>Claustro de Educación Primaria y Secundaria</li></ul></div></a><a class="excard" href="EM4/" style="--c:#15803D;--c2:#052E16">
+              <div class="thumb"><img src="EM4/capturas/EM4_01_inicio.png" alt="Captura de inicio de Salto al modelo educativo 3.0" loading="lazy"><span class="eid">EM4</span></div>
+              <div class="body"><p class="kicker">Modelo D 2025 · código 10219639</p><h3>Salto al modelo educativo 3.0</h3><p>Presentación interactiva para familias que explica cómo un centro de Secundaria da el salto al modelo educativo 3.0 mediante siete propuestas concretas y claras. Cada propuesta detalla curso…</p>
+              <ul class="meta"><li>presentacion</li><li>Familias de Secundaria (1.º-3.º ESO, 12-15 años) y c</li></ul></div></a><a class="excard" href="EM5/" style="--c:#BE123C;--c2:#4C0519">
+              <div class="thumb"><img src="EM5/capturas/EM5_01_inicio.png" alt="Captura de inicio de Javier: leer y escribir sin miedo" loading="lazy"><span class="eid">EM5</span></div>
+              <div class="body"><p class="kicker">Modelo F 2025 · código 10251670</p><h3>Javier: leer y escribir sin miedo</h3><p>Mapa mental que resuelve el caso de Javier, un alumno de 6.º de Primaria con dificultades en lectura comprensiva y expresión escrita, inseguridad y retraimiento, pero con buena expresión ora…</p>
+              <ul class="meta"><li>mapa_mental</li><li>6.º de Educación Primaria (11-12 años) · Lengua Cast</li></ul></div></a><a class="excard" href="EM6/" style="--c:#1D4ED8;--c2:#172554">
+              <div class="thumb"><img src="EM6/capturas/EM6_01_inicio.png" alt="Captura de inicio de Simulacro: cinco preguntas de desarrollo" loading="lazy"><span class="eid">EM6</span></div>
+              <div class="body"><p class="kicker">Simulacro Studocu · sin código oficial</p><h3>Simulacro: cinco preguntas de desarrollo</h3><p>Simulacro no oficial generado por Studocu con cinco preguntas de desarrollo. El documento Word responde a todas ellas: actuaciones para el caso de Javier y análisis de Porter, transformación…</p>
+              <ul class="meta"><li>presentacion</li><li>Máster · Preparación del examen final (simulacro)</li></ul></div></a></div>
+</div></section>
+<section><div class="wrap">
+  <div class="panel">
+    <h2>Cómo se hicieron</h2>
+    <ul>
+      <li>Lectura literal del enunciado y tabla requisito → evidencia.</li>
+      <li>Producto interactivo autocontenido: HTML + CSS + JS, sin CDN, con al menos 3 recursos interactivos diferentes (esquema, gráfico, audio-resumen, tarjetas/nodos, comprobación rápida) y estilos de impresión.</li>
+      <li>4 capturas reales del producto en Chromium (Playwright): inicio, desarrollo, interacción y cierre.</li>
+      <li>Documento Word con enlaces al comienzo, respuesta escrita y reflexión; validado con OOXML y exportado con Word.</li>
+      <li>Sin datos personales ni copia de respuestas de alumnos de los PDFs.</li>
+    </ul>
+    <div class="actions"><a class="btn" href="../">Volver al inicio de todos los exámenes</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Material de estudio no oficial · Ejemplos originales a partir de enunciados UNIR · <a href="../">Volver al inicio</a> · <a href="https://github.com/margandona/examen-programacion-robotica" rel="noopener">Repositorio</a></div></footer>
+</body>
+</html>

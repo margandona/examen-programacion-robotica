@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EM3 · DFC: sentir, imaginar, hacer y compartir · Emprendimiento</title>
+<style>:root{--c:#7C3AED;--c2:#2E1065}
+:root{--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#fff;--line:#d7e0ea;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:#0e5f7a}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topin{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:9px}
+.mark{background:var(--c);color:#fff;border-radius:9px;padding:4px 8px;font-size:.78rem}
+.top nav a{margin-left:12px;text-decoration:none;font-size:.88rem;color:var(--muted)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:34px 0 38px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 8px}
+.hero p{max-width:780px;margin:0;opacity:.94}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 11px;font-size:.78rem;margin:0 0 12px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:9px 15px;font-weight:800;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--c2);cursor:pointer}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn:hover{border-color:var(--c)}
+section{padding:24px 0}
+h2{font-family:Georgia,serif;color:var(--c2);font-size:clamp(1.35rem,2.5vw,1.95rem);margin:0 0 10px}
+h3{color:var(--c2);margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.excard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(16,24,40,.04)}
+.excard:hover{border-color:var(--c);transform:translateY(-1px)}
+.excard .thumb{aspect-ratio:16/10;background:#dfe9f2;overflow:hidden;position:relative}
+.excard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.excard .body{padding:14px 15px 16px}
+.eid{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.78rem}
+.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;color:var(--c);margin:0 0 4px}
+.excard h3{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 6px}
+.excard p{font-size:.88rem;color:var(--muted);margin:0 0 9px}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.meta li{background:#f1f6fa;border-radius:999px;padding:3px 8px}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 19px}
+.panel h2{font-size:1.35rem}
+.panel ul{margin:6px 0 0;padding-left:19px}
+.panel li{margin:4px 0;font-size:.9rem}
+.frame{width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:7px 10px;font-size:.78rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.84rem}
+th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+th{background:var(--c2);color:#fff}
+tr:nth-child(even) td{background:#f7fafc}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 11px}
+summary{font-weight:800;color:var(--c2);cursor:pointer}
+pre{white-space:pre-wrap;font:inherit;font-size:.84rem;margin:8px 0 0}
+.warn{background:#fef3c7;border:1px solid #f59e0b;color:#78350f;border-radius:12px;padding:10px 12px;font-size:.85rem;margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:var(--muted);font-size:.8rem}
+.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:10px 12px;font:12px/1.45 Consolas,monospace;overflow:auto}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.frame{height:430px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.top nav{display:none}.wrap{padding:0 15px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="topin">
+  <a class="brand" href="../../"><span class="mark">Examen</span><span>EM3</span></a>
+  <nav aria-label="Materias"><a href="../../emprendimiento/">Emprendimiento</a><a href="../../neurociencias/">Neurociencias</a></nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="--c:#7C3AED;--c2:#2E1065"><div class="wrap">
+  <span class="tag">Modelo D 2024 · código 10150020</span>
+  <h1>EM3 · DFC: sentir, imaginar, hacer y compartir</h1>
+  <p>Infografía docente pensada para formar al claustro en la metodología Design for Change (DFC). Explica en qué consiste, qué ventajas aporta, cómo se recorren sus cuatro fases —Sentir, Imaginar, Hacer y Compartir—, ofrece un ejemplo breve de aplicación en el aula con competencias emprendedoras y propone un enfoque didáctico para que el profesorado lo lleve a sus clases.</p>
+  <div class="actions"><a class="btn primary" href="docs/presentacion.pptx" download>Descarga presentación PowerPoint (.pptx)</a><a class="btn" href="producto/index.html">Abrir producto web interactivo</a><a class="btn" href="docs/documento-entrega.docx" download>Descargar documento Word</a><a class="btn" href="docs/producto.zip" download>Descargar producto (.zip)</a></div>
+</div></section>
+<section><div class="wrap">
+  
+  <div class="grid2">
+    <div class="panel">
+      <h2>Producto interactivo</h2>
+      <p class="note">La <b>presentación oficial</b> es <a href="docs/presentacion.pptx" download>presentacion.pptx</a> (PowerPoint interactivo). El producto web es la versión pública interactiva (<a href="producto/index.html">producto/index.html</a>, HTML + CSS + JS autocontenido).</p>
+      <iframe class="frame" src="producto/index.html" title="Producto interactivo EM3" loading="lazy"></iframe>
+    </div>
+    <div class="panel">
+      <h2>Datos del ejemplo</h2>
+      <ul>
+        <li><b>Materia:</b> Emprendimiento, Innovación y Creatividad Digital</li>
+        <li><b>Nivel:</b> Claustro de Educación Primaria y Secundaria</li>
+        <li><b>Tema:</b> Emprendimiento educativo · Metodología DFC (Design for Change)</li>
+        <li><b>Producto:</b> infografia</li>
+        <li><b>Elección:</b> Caso 1 de 2: infografía para formar al claustro en la metodología DFC (Design for Change).</li>
+        <li><b>Enlace público:</b> <a href="https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM3/">https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM3/</a></li>
+      </ul>
+      <div class="actions"><a class="btn" href="docs/presentacion.pptx" download>presentacion.pptx</a><a class="btn" href="docs/README.md" download>README.md</a><a class="btn" href="docs/qa.md" download>qa.md</a></div>
+    </div>
+  </div>
+</section>
+<section><div class="wrap">
+  <h2>Qué pide el enunciado y cómo se cumple</h2>
+  <table><thead><tr><th>#</th><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead><tbody><tr><td>1</td><td>Infografía que explique en qué consiste DFC.</td><td>Sección 1 con origen, idea central, fases y encaje metodológico.</td><td>Sección 1; apartado 1</td></tr><tr><td>2</td><td>Incluya las ventajas de la metodología.</td><td>Sección 2 con cinco ventajas concretas y centradas en el aula.</td><td>Sección 2; apartado 2</td></tr><tr><td>3</td><td>Incluya las fases de DFC.</td><td>Cuatro secciones monográficas (Sentir, Imaginar, Hacer y Compartir) con técnicas y producto de fase.</td><td>Secciones 3-6; tabla_docx</td></tr><tr><td>4</td><td>Ejemplo breve de aplicación con al menos una competencia emprendedora.</td><td>Proyecto «Un patio más habitable» en 5.º de Primaria con cinco competencias emprendedoras identificadas.</td><td>Sección 7; apartado 3</td></tr><tr><td>5</td><td>Objetivo de formar al claustro, enfocado en la didáctica y fácilmente aplicable.</td><td>Itinerario de tres sesiones vivenciales, plantillas y criterios de calidad didáctica.</td><td>Sección 8; apartado 4</td></tr><tr><td>6</td><td>Formato de infografía con enlace público y capturas.</td><td>Pieza visual de ocho secciones numeradas; el documento Word la justifica y describe.</td><td>Secciones 1-8; capturas_captions</td></tr><tr><td>7</td><td>Trabajo original.</td><td>Redacción y ejemplo originales construidos a partir del enunciado.</td><td>Documento completo</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap">
+  <h2>Recorrido del producto</h2>
+  <div class="cards"><article class='panel'><p class='kicker'>1 · ¿Qué es DFC?</p><h3>🌍 ¿Qué es DFC?</h3><p>Design for Change es una metodología de aprendizaje basada en proyectos en la que el alumnado detecta un problema real, diseña una solución y la lleva a la práctica.</p><ul><li>Nace de la mano de Kiran Bir Sethi y su escuela Riverside (India) y hoy se aplica en centros de todo el mundo.</li><li>Parte de una idea sencilla: cualquier persona, a cualquier edad, puede cambiar algo que no funciona.</li><li>Se organiza en cuatro fases: Sentir, Imaginar, Hacer y Compartir.</li><li>No es una actividad suelta: es un marco para integrar contenidos, competencias y valores.</li><li>Encaja con el aprendizaje basado en proyectos, el aprendizaje-servicio, el design thinking y la ciudadanía global.</li></ul></article><article class='panel'><p class='kicker'>2 · Ventajas para el aula</p><h3>⭐ Ventajas para el aula</h3><p>Motiva porque da protagonismo real al alumnado y convierte los contenidos en herramientas para mejorar algo cercano.</p><ul><li>Protagonismo: el alumnado decide y actúa; el docente acompaña.</li><li>Motivación y sentido: se aprenden contenidos para resolver un problema real.</li><li>Desarrolla competencias emprendedoras: iniciativa, creatividad, gestión de recursos, trabajo en equipo y comunicación.</li><li>Conecta la escuela con el entorno, las familias y otras instituciones.</li><li>Evalúa de forma auténtica: productos, impacto y reflexión.</li></ul></article><article class='panel'><p class='kicker'>3 · Fase 1 · Sentir</p><h3>❤️ Fase 1 · Sentir</h3><p>El alumnado observa, escucha y empatiza con un problema de su entorno hasta convertirlo en una pregunta.</p><ul><li>Salir y mirar con otros ojos: patio, aula, barrio, redes sociales, casa.</li><li>Técnicas: mapa de empatía, entrevistas breves, encuesta sencilla y diario de observación.</li><li>Delimitar el problema y redactarlo en forma de pregunta: «¿Cómo podríamos mejorar…?».</li><li>Escuchar a quien vive el problema y no solo a quien lo cuenta.</li><li>Producto de la fase: un diagnóstico breve con evidencias.</li></ul></article><article class='panel'><p class='kicker'>4 · Fase 2 · Imaginar</p><h3>💡 Fase 2 · Imaginar</h3><p>Generar muchas ideas, elegir la más viable y dibujarla para poder probarla.</p><ul><li>Lluvia de ideas sin censura y con reglas claras: cantidad antes que calidad.</li><li>Herramientas: SCAMPER, analogías, «sí, y además» y taller de papel.</li><li>Criterios para elegir: impacto, viabilidad, coste, tiempo e interés del alumnado.</li><li>Prototipado rápido: storyboard, maqueta, boceto y simulación.</li><li>Producto de la fase: una idea argumentada y su prototipo.</li></ul></article><article class='panel'><p class='kicker'>5 · Fase 3 · Hacer</p><h3>🔧 Fase 3 · Hacer</h3><p>Pasar del papel a la acción con un plan alcanzable, roles claros y seguimiento.</p><ul><li>Planificar con un tablero Kanban o Scrum adaptado: tareas pendientes, en curso y hechas.</li><li>Repartir roles y responsabilidades con fecha y responsable por tarea.</li><li>Gestionar recursos, alianzas y permisos: familias, dirección, ayuntamiento, asociaciones.</li><li>Revisar avances cada sesión y ajustar el plan con la información nueva.</li><li>Producto de la fase: la acción realizada y sus evidencias (fotos, datos, cuentas).</li></ul></article><article class='panel'><p class='kicker'>6 · Fase 4 · Compartir</p><h3>📣 Fase 4 · Compartir</h3><p>Contar a otros lo hecho, celebrar los logros y aprender de lo que falta.</p><ul><li>Narrar el proceso completo: problema, idea, acción, resultado y aprendizaje.</li><li>Formatos: presentación, vídeo breve, pódcast, exposición, mural o feria.</li><li>Público real: otras clases, familias, centro, barrio y administraciones.</li><li>Evaluar con evidencias y abrir una conversación: qué funcionó y qué mejoraría.</li><li>Producto de la fase: memoria breve del proyecto y devolución a la comunidad.</li></ul></article><article class='panel'><p class='kicker'>7 · Ejemplo: un patio más habitable</p><h3>🚀 Ejemplo: un patio más habitable</h3><p>Proyecto de 5.º de Primaria: convertir un patio sin sombra en un espacio más agradable en seis semanas.</p><ul><li>Sentir: medimos temperaturas y superficies del patio, encuestamos a tres cursos y detectamos quejas por calor y falta de bancos.</li><li>Imaginar: maquetas con materiales reciclados y criterios de viabilidad: coste cero, mantenimiento bajo, participación de todos.</li><li>Hacer: carta al centro y a la asociación de familias, aprovechamiento de palés, rincón de sombra con plantas y horario de uso.</li><li>Compartir: presentación a las familias y reportaje en el pódcast del centro.</li><li>Competencias emprendedoras: iniciativa, creatividad, gestión de recursos, comunicación y trabajo en equipo (EntreComp).</li></ul></article><article class='panel'><p class='kicker'>8 · Formar al claustro: enfoque didáctico</p><h3>👩‍🏫 Formar al claustro: enfoque didáctico</h3><p>Un itinerario de tres sesiones y un microtaller para que el profesorado viva las fases antes de aplicarlas.</p><ul><li>Sesión 1 (60 min): vivenciar DFC con un reto real del centro y presentar el marco y las fases.</li><li>Sesión 2 (60 min): planificar un proyecto de aula con una plantilla de fase, actividades, evaluación y recursos.</li><li>Sesión 3 (45 min): compartir los planes y coevaluarlos con una lista de comprobación didáctica.</li><li>Acompañamiento: banco de recursos, rúbricas, observación entre compañeros y análisis de un caso.</li><li>Criterios de calidad didáctica: conexión curricular, reto auténtico, voz del alumnado, evaluación formativa y sostenibilidad.</li></ul></article></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Capturas de pantalla</h2>
+  <div class="gallery"><figure class="shot"><img src="capturas/EM3_01_inicio.png" alt="Portada de la infografía con el título, el lema y la promesa formativa para el claustro." loading="lazy"><figcaption>Portada de la infografía con el título, el lema y la promesa formativa para el claustro.</figcaption></figure><figure class="shot"><img src="capturas/EM3_02_desarrollo.png" alt="Secciones de qué es DFC, ventajas y las cuatro fases con técnicas y producto de cada una." loading="lazy"><figcaption>Secciones de qué es DFC, ventajas y las cuatro fases con técnicas y producto de cada una.</figcaption></figure><figure class="shot"><img src="capturas/EM3_03_interaccion.png" alt="Ejemplo «Un patio más habitable» y block didáctico de formación del claustro en tres sesiones." loading="lazy"><figcaption>Ejemplo «Un patio más habitable» y block didáctico de formación del claustro en tres sesiones.</figcaption></figure><figure class="shot"><img src="capturas/EM3_04_cierre.png" alt="Cuadro resumen de fases, evidencias y criterios de calidad didáctica, con cierre para el claustro." loading="lazy"><figcaption>Cuadro resumen de fases, evidencias y criterios de calidad didáctica, con cierre para el claustro.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Documentación</h2>
+  <div class="panel">
+    <details open><summary>Ficha del enunciado</summary><pre># EM3 · DFC: sentir, imaginar, hacer y compartir — ficha del enunciado
+
+| | |
+|---|---|
+| **Modelo** | Modelo D 2024 · código 10150020 |
+| **Fuente** | `Emprendimiento/Exámenes ejemplos/EM3_modelo-d-2024_10150020.pdf` |
+| **Convocatoria** | Enero 2024 |
+| **Tema** | Emprendimiento educativo · Metodología DFC (Design for Change) |
+| **Nivel** | Claustro de Educación Primaria y Secundaria |
+| **Origen** | oficial |
+| **Elección** | Caso 1 de 2: infografía para formar al claustro en la metodología DFC (Design for Change). |
+| **Página pública** | https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM3/ |
+| **Producto interactivo** | https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM3/producto/index.html |
+
+## Resumen del modelo
+
+Infografía docente pensada para formar al claustro en la metodología Design for Change (DFC). Explica en qué consiste, qué ventajas aporta, cómo se recorren sus cuatro fases —Sentir, Imaginar, Hacer y Compartir—, ofrece un ejemplo breve de aplicación en el aula con competencias emprendedoras y propone un enfoque didáctico para que el profesorado lo lleve a sus clases.
+
+## Qué pide el enunciado y cómo se cumple
+
+| # | Requisito del enunciado | Cómo se cumple | Evidencia |
+|---|---|---|---|
+| 1 | Infografía que explique en qué consiste DFC. | Sección 1 con origen, idea central, fases y encaje metodológico. | Sección 1; apartado 1 |
+| 2 | Incluya las ventajas de la metodología. | Sección 2 con cinco ventajas concretas y centradas en el aula. | Sección 2; apartado 2 |
+| 3 | Incluya las fases de DFC. | Cuatro secciones monográficas (Sentir, Imaginar, Hacer y Compartir) con técnicas y producto de fase. | Secciones 3-6; tabla_docx |
+| 4 | Ejemplo breve de aplicación con al menos una competencia emprendedora. | Proyecto «Un patio más habitable» en 5.º de Primaria con cinco competencias emprendedoras identificadas. | Sección 7; apartado 3 |
+| 5 | Objetivo de formar al claustro, enfocado en la didáctica y fácilmente aplicable. | Itinerario de tres sesiones vivenciales, plantillas y criterios de calidad didáctica. | Sección 8; apartado 4 |
+| 6 | Formato de infografía con enlace público y capturas. | Pieza visual de ocho secciones numeradas; el documento Word la justifica y describe. | Secciones 1-8; capturas_captions |
+| 7 | Trabajo original. | Redacción y ejemplo originales construidos a partir del enunciado. | Documento completo |
+
+## Entregables formales
+
+- **Presentación PowerPoint interactiva:** `entrega/presentacion.pptx` (16:9; índice, secciones, datos, quiz/respuestas y enlace con QR).
+- **Producto web interactivo:** `entrega/presentacion-interactiva/index.html` — infografía interactiva.
+- **Enlace público:** `entrega/enlace.txt` y la página pública del ejemplo.
+- **Capturas de pantalla:** 4 capturas reales en `entrega/capturas/`.
+- **Documento:** `entrega/documento-entrega.docx` — respuesta escrita y reflexión.
+- **Copia del producto:** `entrega/producto.zip`.
+
+## Lectura del enunciado e interpretaciones
+
+- **Elección:** Caso 1 de 2: infografía para formar al claustro en la metodología DFC (Design for Change). Se elige el Caso 1 porque concentra en un solo producto todo lo que pide el enunciado (qué es, ventajas, fases, ejemplo aplicado y orientación didáctica para el claustro). El Caso 2 (tablero colaborativo en Trello o Padlet) exige un formato de trabajo en equipo menos ajustado a una entrega individual.
+- **Producto interactivo:** se elige infografía interactiva con recursos propios (esquema visual, gráfico de datos, audio-resumen, tarjetas/nodos ampliables y comprobación rápida), sin depender de herramientas externas de pago.
+- **Privacidad:** no se reproducen datos personales ni respuestas de alumnos que aparezcan en los PDFs fuente; la respuesta es original.
+- **Capturas:** se aportan 4 capturas reales del producto en estados de inicio, desarrollo, interacción y cierre (el enunciado suele pedir entre 3 y 5).
+- **Originalidad:** los textos, esquemas y gráficos son de elaboración propia; las fuentes metodológicas se citan solo si son reales y comprobables.
+
+## Ver también
+
+- README.md · idea.md · rubrica.md · situacion-aprendizaje.md · explicacion-producto.md · qa.md
+</pre></details>
+    <details><summary>Explicación del producto</summary><pre># EM3 · DFC: sentir, imaginar, hacer y compartir — explicación del producto
+
+## Tipo de producto
+
+infografía interactiva interactivo y autocontenido: `entrega/presentacion-interactiva/index.html` (HTML + CSS + JavaScript en un solo archivo, sin CDN ni dependencias externas). Incluye estilos de impresión para papel.
+
+## Cómo se usa
+
+1. Abre `index.html` (o el enlace público) y recorre la portada, el recorrido y los bloques.
+2. Interactúa con tarjetas, nodos o diapositivas; cada interacción muestra el detalle.
+3. Consulta el esquema visual y el gráfico de datos.
+4. Pulsa **Audio-resumen** para escuchar la idea principal con la voz del navegador.
+5. Responde la **comprobación rápida** y comprueba la corrección y la explicación.
+6. Pulsa **Imprimir** para obtener una versión en papel con todo el contenido desplegado.
+
+## Estructura y correspondencia con el enunciado
+
+- **1 · ¿Qué es DFC?:** Design for Change es una metodología de aprendizaje basada en proyectos en la que el alumnado detecta un problema real, diseña una solución y la lleva a la práctica.
+  - Nace de la mano de Kiran Bir Sethi y su escuela Riverside (India) y hoy se aplica en centros de todo el mundo.
+  - Parte de una idea sencilla: cualquier persona, a cualquier edad, puede cambiar algo que no funciona.
+  - Se organiza en cuatro fases: Sentir, Imaginar, Hacer y Compartir.
+  - No es una actividad suelta: es un marco para integrar contenidos, competencias y valores.
+  - Encaja con el aprendizaje basado en proyectos, el aprendizaje-servicio, el design thinking y la ciudadanía global.
+- **2 · Ventajas para el aula:** Motiva porque da protagonismo real al alumnado y convierte los contenidos en herramientas para mejorar algo cercano.
+  - Protagonismo: el alumnado decide y actúa; el docente acompaña.
+  - Motivación y sentido: se aprenden contenidos para resolver un problema real.
+  - Desarrolla competencias emprendedoras: iniciativa, creatividad, gestión de recursos, trabajo en equipo y comunicación.
+  - Conecta la escuela con el entorno, las familias y otras instituciones.
+  - Evalúa de forma auténtica: productos, impacto y reflexión.
+- **3 · Fase 1 · Sentir:** El alumnado observa, escucha y empatiza con un problema de su entorno hasta convertirlo en una pregunta.
+  - Salir y mirar con otros ojos: patio, aula, barrio, redes sociales, casa.
+  - Técnicas: mapa de empatía, entrevistas breves, encuesta sencilla y diario de observación.
+  - Delimitar el problema y redactarlo en forma de pregunta: «¿Cómo podríamos mejorar…?».
+  - Escuchar a quien vive el problema y no solo a quien lo cuenta.
+  - Producto de la fase: un diagnóstico breve con evidencias.
+- **4 · Fase 2 · Imaginar:** Generar muchas ideas, elegir la más viable y dibujarla para poder probarla.
+  - Lluvia de ideas sin censura y con reglas claras: cantidad antes que calidad.
+  - Herramientas: SCAMPER, analogías, «sí, y además» y taller de papel.
+  - Criterios para elegir: impacto, viabilidad, coste, tiempo e interés del alumnado.
+  - Prototipado rápido: storyboard, maqueta, boceto y simulación.
+  - Producto de la fase: una idea argumentada y su prototipo.
+- **5 · Fase 3 · Hacer:** Pasar del papel a la acción con un plan alcanzable, roles claros y seguimiento.
+  - Planificar con un tablero Kanban o Scrum adaptado: tareas pendientes, en curso y hechas.
+  - Repartir roles y responsabilidades con fecha y responsable por tarea.
+  - Gestionar recursos, alianzas y permisos: familias, dirección, ayuntamiento, asociaciones.
+  - Revisar avances cada sesión y ajustar el plan con la información nueva.
+  - Producto de la fase: la acción realizada y sus evidencias (fotos, datos, cuentas).
+- **6 · Fase 4 · Compartir:** Contar a otros lo hecho, celebrar los logros y aprender de lo que falta.
+  - Narrar el proceso completo: problema, idea, acción, resultado y aprendizaje.
+  - Formatos: presentación, vídeo breve, pódcast, exposición, mural o feria.
+  - Público real: otras clases, familias, centro, barrio y administraciones.
+  - Evaluar con evidencias y abrir una conversación: qué funcionó y qué mejoraría.
+  - Producto de la fase: memoria breve del proyecto y devolución a la comunidad.
+- **7 · Ejemplo: un patio más habitable:** Proyecto de 5.º de Primaria: convertir un patio sin sombra en un espacio más agradable en seis semanas.
+  - Sentir: medimos temperaturas y superficies del patio, encuestamos a tres cursos y detectamos quejas por calor y falta de bancos.
+  - Imaginar: maquetas con materiales reciclados y criterios de viabilidad: coste cero, mantenimiento bajo, participación de todos.
+  - Hacer: carta al centro y a la asociación de familias, aprovechamiento de palés, rincón de sombra con plantas y horario de uso.
+  - Compartir: presentación a las familias y reportaje en el pódcast del centro.
+  - Competencias emprendedoras: iniciativa, creatividad, gestión de recursos, comunicación y trabajo en equipo (EntreComp).
+- **8 · Formar al claustro: enfoque didáctico:** Un itinerario de tres sesiones y un microtaller para que el profesorado viva las fases antes de aplicarlas.
+  - Sesión 1 (60 min): vivenciar DFC con un reto real del centro y presentar el marco y las fases.
+  - Sesión 2 (60 min): planificar un proyecto de aula con una plantilla de fase, actividades, evaluación y recursos.
+  - Sesión 3 (45 min): compartir los planes y coevaluarlos con una lista de comprobación didáctica.
+  - Acompañamiento: banco de recursos, rúbricas, observación entre compañeros y análisis de un caso.
+  - Criterios de calidad didáctica: conexión curricular, reto auténtico, voz del alumnado, evaluación formativa y sostenibilidad.
+
+## Recursos interactivos
+
+- Navegación con scrollspy y enlaces internos.
+- Tarjetas, nodos, diapositivas o pestañas según el tipo de producto.
+- Esquema visual en SVG/CSS y gráfico de datos SVG.
+- Audio-resumen (Web Speech API).
+- Comprobación rápida (quiz con corrección y puntuación).
+- Botón de impresión con CSS de impresión.
+
+## Capturas
+
+Ver `entrega/capturas/EM3_01_inicio.png` … `EM3_04_cierre.png` y la página de capturas del documento Word.
+</pre></details>
+    <details><summary>Rúbrica y checklist</summary><pre># EM3 · DFC: sentir, imaginar, hacer y compartir — rúbrica y checklist
+
+## Rúbrica del modelo
+
+El modelo asigna 10 puntos al conjunto y no reparte necesariamente puntos por cada requisito. Se enumeran todos los criterios con su evidencia.
+
+| # | Criterio del modelo | Evidencia | ¿Cumple? |
+|---|---|---|---|
+| 1 | Infografía que explique en qué consiste DFC. | Sección 1; apartado 1 | Sí |
+| 2 | Incluya las ventajas de la metodología. | Sección 2; apartado 2 | Sí |
+| 3 | Incluya las fases de DFC. | Secciones 3-6; tabla_docx | Sí |
+| 4 | Ejemplo breve de aplicación con al menos una competencia emprendedora. | Sección 7; apartado 3 | Sí |
+| 5 | Objetivo de formar al claustro, enfocado en la didáctica y fácilmente aplicable. | Sección 8; apartado 4 | Sí |
+| 6 | Formato de infografía con enlace público y capturas. | Secciones 1-8; capturas_captions | Sí |
+| 7 | Trabajo original. | Documento completo | Sí |
+
+## Rúbrica de la situación de aprendizaje (4 niveles)
+
+| Criterio (peso) | 4 · Avanzado | 3 · Logrado | 2 · En desarrollo | 1 · Inicial |
+|---|---|---|---|---|
+| C1. Dominio de la metodología DFC (35 %) | Avanzado: explica qué es, ventajas y las cuatro fases con precisión, ejemplos y matices didácticos. | Logrado: explica correctamente qué es, ventajas y fases, con algún ejemplo. | En desarrollo: describe las fases de forma superficial o confunde su orden o sentido. | Inicial: no explica la metodología o la reduce a una definición vacía. |
+| C2. Aplicación al aula y competencias emprendedoras (35 %) | Avanzado: el ejemplo recorre las cuatro fases con evidencias y competencias emprendedoras bien identificadas; es realista y transferible. | Logrado: ejemplo completo con al menos una competencia emprendedora y conexión curricular. | En desarrollo: ejemplo descriptivo, poco conectado con las fases o con competencias sin justificar. | Inicial: no hay ejemplo o no se identifica ninguna competencia emprendedora. |
+| C3. Enfoque didáctico para el claustro y calidad de la infografía (30 %) | Avanzado: formación vivencial, plantillas, criterios de calidad y evaluación del seguimiento; infografía clara, visual y para docentes. | Logrado: propone un enfoque formativo aplicable y una infografía clara. | En desarrollo: enfoque genérico o infografía recargada que dificulta su uso docente. | Inicial: no hay enfoque para el claustro o la infografía es ilegible. |
+
+Escala: 4 = Avanzado · 3 = Logrado · 2 = En desarrollo · 1 = Inicial. Nivel 3 = criterio tal como se enuncia; el 4 exige ampliar o transferir.
+
+## Checklist de entrega
+
+- [x] `entrega/presentacion.pptx` validado, exportado con PowerPoint real y con navegación interactiva.
+- [x] Producto web interactivo publicado con URL pública (HTTP 200, sin registro).
+- [x] Capturas de pantalla: 4 capturas reales (inicio, desarrollo, interacción y cierre).
+- [x] Documento de entrega con enlaces al comienzo (incluida la presentación PowerPoint) y respuesta escrita.
+- [x] Producto comprimido en `entrega/producto.zip`.
+- [x] Enlaces al comienzo del documento y en `entrega/enlace.txt`.
+- [x] Sin datos personales de terceros ni texto copiado de los PDFs fuente.
+- [x] QA real en navegador (Playwright) documentado en qa.md.
+</pre></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Material de estudio no oficial · Ejemplos originales a partir de enunciados UNIR · <a href="../../">Volver al inicio</a> · <a href="https://github.com/margandona/examen-programacion-robotica" rel="noopener">Repositorio</a></div></footer>
+</body>
+</html>

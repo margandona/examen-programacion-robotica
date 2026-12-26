@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NE10 · TDAH y funciones ejecutivas en el aula · Neurociencias</title>
+<style>:root{--c:#DB2777;--c2:#831843}
+:root{--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#fff;--line:#d7e0ea;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:#0e5f7a}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topin{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:9px}
+.mark{background:var(--c);color:#fff;border-radius:9px;padding:4px 8px;font-size:.78rem}
+.top nav a{margin-left:12px;text-decoration:none;font-size:.88rem;color:var(--muted)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:34px 0 38px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 8px}
+.hero p{max-width:780px;margin:0;opacity:.94}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 11px;font-size:.78rem;margin:0 0 12px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:9px 15px;font-weight:800;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--c2);cursor:pointer}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn:hover{border-color:var(--c)}
+section{padding:24px 0}
+h2{font-family:Georgia,serif;color:var(--c2);font-size:clamp(1.35rem,2.5vw,1.95rem);margin:0 0 10px}
+h3{color:var(--c2);margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.excard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(16,24,40,.04)}
+.excard:hover{border-color:var(--c);transform:translateY(-1px)}
+.excard .thumb{aspect-ratio:16/10;background:#dfe9f2;overflow:hidden;position:relative}
+.excard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.excard .body{padding:14px 15px 16px}
+.eid{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.78rem}
+.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;color:var(--c);margin:0 0 4px}
+.excard h3{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 6px}
+.excard p{font-size:.88rem;color:var(--muted);margin:0 0 9px}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.meta li{background:#f1f6fa;border-radius:999px;padding:3px 8px}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 19px}
+.panel h2{font-size:1.35rem}
+.panel ul{margin:6px 0 0;padding-left:19px}
+.panel li{margin:4px 0;font-size:.9rem}
+.frame{width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:7px 10px;font-size:.78rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.84rem}
+th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+th{background:var(--c2);color:#fff}
+tr:nth-child(even) td{background:#f7fafc}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 11px}
+summary{font-weight:800;color:var(--c2);cursor:pointer}
+pre{white-space:pre-wrap;font:inherit;font-size:.84rem;margin:8px 0 0}
+.warn{background:#fef3c7;border:1px solid #f59e0b;color:#78350f;border-radius:12px;padding:10px 12px;font-size:.85rem;margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:var(--muted);font-size:.8rem}
+.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:10px 12px;font:12px/1.45 Consolas,monospace;overflow:auto}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.frame{height:430px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.top nav{display:none}.wrap{padding:0 15px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="topin">
+  <a class="brand" href="../../"><span class="mark">Examen</span><span>NE10</span></a>
+  <nav aria-label="Materias"><a href="../../emprendimiento/">Emprendimiento</a><a href="../../neurociencias/">Neurociencias</a></nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="--c:#DB2777;--c2:#831843"><div class="wrap">
+  <span class="tag">Modelo F 2025 · código 10251095</span>
+  <h1>NE10 · TDAH y funciones ejecutivas en el aula</h1>
+  <p>Mapa mental interactivo que identifica las cuatro funciones ejecutivas afectadas en un alumno con TDAH —planificación, memoria de trabajo, atención sostenida y flexibilidad— y propone para cada una actividad, recurso TIC, beneficios y criterio de evaluación.</p>
+  <div class="actions"><a class="btn primary" href="docs/presentacion.pptx" download>Descarga presentación PowerPoint (.pptx)</a><a class="btn" href="producto/index.html">Abrir producto web interactivo</a><a class="btn" href="docs/documento-entrega.docx" download>Descargar documento Word</a><a class="btn" href="docs/producto.zip" download>Descargar producto (.zip)</a></div>
+</div></section>
+<section><div class="wrap">
+  
+  <div class="grid2">
+    <div class="panel">
+      <h2>Producto interactivo</h2>
+      <p class="note">La <b>presentación oficial</b> es <a href="docs/presentacion.pptx" download>presentacion.pptx</a> (PowerPoint interactivo). El producto web es la versión pública interactiva (<a href="producto/index.html">producto/index.html</a>, HTML + CSS + JS autocontenido).</p>
+      <iframe class="frame" src="producto/index.html" title="Producto interactivo NE10" loading="lazy"></iframe>
+    </div>
+    <div class="panel">
+      <h2>Datos del ejemplo</h2>
+      <ul>
+        <li><b>Materia:</b> Neurociencia en el Ámbito Educativo y las TIC</li>
+        <li><b>Nivel:</b> 3.º de Educación Secundaria Obligatoria (apoyo inclusivo en el aula)</li>
+        <li><b>Tema:</b> TDAH · Funciones ejecutivas y apoyos TIC</li>
+        <li><b>Producto:</b> mapa_mental</li>
+        <li><b>Elección:</b> Planteamiento único: caso de un alumno con TDAH y cuatro funciones ejecutivas alteradas, con estrategia TIC, beneficios, criterios y reflexión.</li>
+        <li><b>Enlace público:</b> <a href="https://margandona.github.io/examen-programacion-robotica/neurociencias/NE10/">https://margandona.github.io/examen-programacion-robotica/neurociencias/NE10/</a></li>
+      </ul>
+      <div class="actions"><a class="btn" href="docs/presentacion.pptx" download>presentacion.pptx</a><a class="btn" href="docs/README.md" download>README.md</a><a class="btn" href="docs/qa.md" download>qa.md</a></div>
+    </div>
+  </div>
+</section>
+<section><div class="wrap">
+  <h2>Qué pide el enunciado y cómo se cumple</h2>
+  <table><thead><tr><th>#</th><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead><tbody><tr><td>1</td><td>Identificar las cuatro funciones ejecutivas presentes en las dificultades descritas.</td><td>Planificación y organización; memoria de trabajo; atención sostenida y control inhibitorio; flexibilidad cognitiva.</td><td>Secciones 2-5 y apartado 2.</td></tr><tr><td>2</td><td>Elaborar una estrategia o recurso TIC para cada función.</td><td>MindMeister, Quizlet, OneNote y Google Calendar con temporizador, uno por función.</td><td>Secciones 2-5, tabla y apartado 3.</td></tr><tr><td>3</td><td>Argumentar qué beneficios obtiene el estudiante con cada TIC.</td><td>Cada sección incluye un punto de beneficio y el apartado 4 los desarrolla.</td><td>Puntos «Beneficio» y apartado 4.</td></tr><tr><td>4</td><td>Aportar un criterio de evaluación sobre la funcionalidad de cada herramienta.</td><td>Cada función tiene su criterio observable con indicador y evidencia.</td><td>Sección 6, tabla y apartado 4.</td></tr><tr><td>5</td><td>Realizar una reflexión personal y justificada (máximo, una página).</td><td>Reflexión sobre eficacia, pertinencia, cautelas y límites, ampliada en el apartado 5.</td><td>Sección 7 y apartado 5.</td></tr><tr><td>6</td><td>Presentar la solución mediante mapa mental o infografía interactiva, original y con al menos 3 elementos interactivos.</td><td>Mapa mental interactivo con nodos desplegables, audio, diagrama y quiz.</td><td>Sección 7 y capturas 01-04.</td></tr><tr><td>7</td><td>Incluir todos los aspectos pedidos en el producto digital.</td><td>Las siete ramas integran funciones, estrategias, beneficios, criterios y reflexión.</td><td>Secciones 1-7.</td></tr><tr><td>8</td><td>Enviar URL pública y capturas de pantalla (3-5).</td><td>Enlace comprobado en navegación privada y cuatro capturas.</td><td>Capturas 01-04.</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap">
+  <h2>Recorrido del producto</h2>
+  <div class="cards"><article class='panel'><p class='kicker'>1 · TDAH y funciones ejecutivas: el marco</p><h3>🧠 TDAH y funciones ejecutivas: el marco</h3><p>El TDAH es un trastorno del neurodesarrollo en el que las funciones ejecutivas suelen estar comprometidas; necesita apoyos, no etiquetas.</p><ul><li>Qué es: trastorno del neurodesarrollo con dificultades persistentes de inatención, impulsividad y/o hiperactividad; no es falta de voluntad ni de inteligencia.</li><li>Funciones ejecutivas: habilidades para planificar, organizar, inhibir, sostener la atención, retener y manipular información y adaptarse a cambios (Diamond, 2013).</li><li>Modelo de Barkley (1997): la dificultad de inhibición conductual afecta al autocontrol y a la regulación del tiempo y de la acción.</li><li>Mirada inclusiva: ajustes razonables, estructura predecible, instrucciones claras y refuerzo positivo; coordinación con orientación y familia.</li></ul></article><article class='panel'><p class='kicker'>2 · Función 1: Planificación y organización</p><h3>🗂️ Función 1: Planificación y organización</h3><p>Dificultad 1: ordenar sus ideas y estructurar el discurso.</p><ul><li>Función ejecutiva: planificación y organización, con secuenciación de ideas y establecimiento de metas.</li><li>Actividad: guion visual de exposición «idea principal → tres argumentos → cierre» construido en un mapa mental digital antes de hablar.</li><li>Recurso TIC: MindMeister, con nodos de colores, jerarquía y modo presentación.</li><li>Beneficio: externaliza la estructura, reduce la carga de la memoria de trabajo y da seguridad al exponer.</li><li>Criterio de evaluación: el mapa contiene al menos tres ideas jerarquizadas y el discurso oral sigue el orden planificado en dos de tres exposiciones.</li></ul></article><article class='panel'><p class='kicker'>3 · Función 2: Memoria de trabajo</p><h3>🧮 Función 2: Memoria de trabajo</h3><p>Dificultad 2: memorizar, retener y trabajar con la información.</p><ul><li>Función ejecutiva: memoria de trabajo verbal y visoespacial, con capacidad limitada (Baddeley y Hitch, 1974).</li><li>Actividad: tarjetas de vocabulario clave y preguntas de recuperación en intervalos crecientes (día 1, día 3 y día 7).</li><li>Recurso TIC: Quizlet, con tarjetas, modo Aprender y test de repaso.</li><li>Beneficio: repetición espaciada con feedback, fragmentación de contenidos y registro del progreso.</li><li>Criterio de evaluación: recupera al menos el 70 % de los conceptos en la revisión de siete días y los aplica en una tarea nueva.</li></ul></article><article class='panel'><p class='kicker'>4 · Función 3: Atención sostenida e inhibición</p><h3>🎧 Función 3: Atención sostenida e inhibición</h3><p>Dificultad 3: atender al docente y tomar apuntes al mismo tiempo.</p><ul><li>Función ejecutiva: atención sostenida y control inhibitorio (resistir distractores e impulsos).</li><li>Actividad: apuntes guiados con plantilla de tres zonas (idea clave, desarrollo y pregunta) y una señal acordada del docente en cada idea importante.</li><li>Recurso TIC: OneNote, con plantilla de página, etiquetas de color y grabación de audio de la explicación para revisarla.</li><li>Beneficio: el alumno no divide la atención entre escuchar y decidir qué escribir; la grabación permite completar y repasar.</li><li>Criterio de evaluación: completa el 80 % de las ideas clave en los apuntes guiados y acierta las preguntas de comprobación finales.</li></ul></article><article class='panel'><p class='kicker'>5 · Función 4: Flexibilidad cognitiva</p><h3>🔄 Función 4: Flexibilidad cognitiva</h3><p>Dificultad 4: cuestionar o resistir cambios inesperados en la clase.</p><ul><li>Función ejecutiva: flexibilidad cognitiva, entendida como capacidad de cambiar de foco, tarea o plan y adaptarse a imprevistos.</li><li>Actividad: «radar de cambios» con agenda visible, aviso anticipado de modificaciones y tarjeta de Plan B con dos pasos concretos.</li><li>Recurso TIC: Google Calendar compartido, con recordatorios y tarjetas de Plan B enlazadas, y temporizador visual en Classroomscreen.</li><li>Beneficio: la previsibilidad reduce la ansiedad y el Plan B ofrece una respuesta ensayada cuando algo cambia.</li><li>Criterio de evaluación: ante un cambio avisado o imprevisto, consulta el calendario o la tarjeta de Plan B y retoma la tarea en menos de cinco minutos.</li></ul></article><article class='panel'><p class='kicker'>6 · Beneficios y criterios de evaluación de las TIC</p><h3>📋 Beneficios y criterios de evaluación de las TIC</h3><p>Cada herramienta se evalúa por su funcionalidad: qué mejora, en qué indicador y con qué evidencia.</p><ul><li>MindMeister: mejora la organización del discurso; se evalúa con la rúbrica de exposición y la estructura del mapa.</li><li>Quizlet: mejora la retención; se evalúa con el porcentaje de acierto en los repasos espaciados.</li><li>OneNote: mejora el registro de ideas durante la explicación; se evalúa con la lista de comprobación de apuntes.</li><li>Google Calendar y Classroomscreen: mejoran la adaptación a cambios; se evalúan con el tiempo de reincorporación a la tarea.</li><li>Seguimiento: revisión quincenal con el alumno, la tutora y orientación; si una herramienta no aporta, se simplifica.</li></ul></article><article class='panel'><p class='kicker'>7 · Reflexión y mapa interactivo</p><h3>🪞 Reflexión y mapa interactivo</h3><p>Las actividades funcionan porque anticipan, estructuran y reducen la carga; las TIC se eligieron por su simplicidad y pertinencia.</p><ul><li>Eficacia: las cuatro funciones se abordan con apoyos visuales, práctica espaciada y anticipación; la reflexión se amplía en el documento.</li><li>Pertinencia TIC: herramientas sencillas, accesibles y con versión gratuita, que no añaden nuevas distracciones.</li><li>Cautelas: no estigmatizar, no exponer al alumno ante el grupo, coordinar con orientación y familia y evitar la dependencia de demasiadas aplicaciones.</li><li>Elementos interactivos del mapa: nodos desplegables por función, audio breve del docente, diagrama interactivo de las cuatro funciones y quiz de autoevaluación.</li></ul></article></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Capturas de pantalla</h2>
+  <div class="gallery"><figure class="shot"><img src="capturas/NE10_01_inicio.png" alt="Nodo central del mapa con el título «Cuatro funciones, cuatro apoyos» y las siete ramas." loading="lazy"><figcaption>Nodo central del mapa con el título «Cuatro funciones, cuatro apoyos» y las siete ramas.</figcaption></figure><figure class="shot"><img src="capturas/NE10_02_desarrollo.png" alt="Ramas de planificación, memoria de trabajo, atención y flexibilidad con actividad y recurso TIC." loading="lazy"><figcaption>Ramas de planificación, memoria de trabajo, atención y flexibilidad con actividad y recurso TIC.</figcaption></figure><figure class="shot"><img src="capturas/NE10_03_interaccion.png" alt="Nodo desplegado con el audio del docente, el diagrama interactivo y el quiz de autoevaluación." loading="lazy"><figcaption>Nodo desplegado con el audio del docente, el diagrama interactivo y el quiz de autoevaluación.</figcaption></figure><figure class="shot"><img src="capturas/NE10_04_cierre.png" alt="Bloque de beneficios, criterios de evaluación y reflexión final del mapa." loading="lazy"><figcaption>Bloque de beneficios, criterios de evaluación y reflexión final del mapa.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Documentación</h2>
+  <div class="panel">
+    <details open><summary>Ficha del enunciado</summary><pre># NE10 · TDAH y funciones ejecutivas en el aula — ficha del enunciado
+
+| | |
+|---|---|
+| **Modelo** | Modelo F 2025 · código 10251095 |
+| **Fuente** | `Neuro/Exámenes ejemplos/NE10_modelo-f-2025_10251095.pdf` |
+| **Convocatoria** | Ordinaria 2025 |
+| **Tema** | TDAH · Funciones ejecutivas y apoyos TIC |
+| **Nivel** | 3.º de Educación Secundaria Obligatoria (apoyo inclusivo en el aula) |
+| **Origen** | oficial |
+| **Elección** | Planteamiento único: caso de un alumno con TDAH y cuatro funciones ejecutivas alteradas, con estrategia TIC, beneficios, criterios y reflexión. |
+| **Página pública** | https://margandona.github.io/examen-programacion-robotica/neurociencias/NE10/ |
+| **Producto interactivo** | https://margandona.github.io/examen-programacion-robotica/neurociencias/NE10/producto/index.html |
+
+## Resumen del modelo
+
+Mapa mental interactivo que identifica las cuatro funciones ejecutivas afectadas en un alumno con TDAH —planificación, memoria de trabajo, atención sostenida y flexibilidad— y propone para cada una actividad, recurso TIC, beneficios y criterio de evaluación.
+
+## Qué pide el enunciado y cómo se cumple
+
+| # | Requisito del enunciado | Cómo se cumple | Evidencia |
+|---|---|---|---|
+| 1 | Identificar las cuatro funciones ejecutivas presentes en las dificultades descritas. | Planificación y organización; memoria de trabajo; atención sostenida y control inhibitorio; flexibilidad cognitiva. | Secciones 2-5 y apartado 2. |
+| 2 | Elaborar una estrategia o recurso TIC para cada función. | MindMeister, Quizlet, OneNote y Google Calendar con temporizador, uno por función. | Secciones 2-5, tabla y apartado 3. |
+| 3 | Argumentar qué beneficios obtiene el estudiante con cada TIC. | Cada sección incluye un punto de beneficio y el apartado 4 los desarrolla. | Puntos «Beneficio» y apartado 4. |
+| 4 | Aportar un criterio de evaluación sobre la funcionalidad de cada herramienta. | Cada función tiene su criterio observable con indicador y evidencia. | Sección 6, tabla y apartado 4. |
+| 5 | Realizar una reflexión personal y justificada (máximo, una página). | Reflexión sobre eficacia, pertinencia, cautelas y límites, ampliada en el apartado 5. | Sección 7 y apartado 5. |
+| 6 | Presentar la solución mediante mapa mental o infografía interactiva, original y con al menos 3 elementos interactivos. | Mapa mental interactivo con nodos desplegables, audio, diagrama y quiz. | Sección 7 y capturas 01-04. |
+| 7 | Incluir todos los aspectos pedidos en el producto digital. | Las siete ramas integran funciones, estrategias, beneficios, criterios y reflexión. | Secciones 1-7. |
+| 8 | Enviar URL pública y capturas de pantalla (3-5). | Enlace comprobado en navegación privada y cuatro capturas. | Capturas 01-04. |
+
+## Entregables formales
+
+- **Presentación PowerPoint interactiva:** `entrega/presentacion.pptx` (16:9; índice, secciones, datos, quiz/respuestas y enlace con QR).
+- **Producto web interactivo:** `entrega/presentacion-interactiva/index.html` — mapa mental interactivo.
+- **Enlace público:** `entrega/enlace.txt` y la página pública del ejemplo.
+- **Capturas de pantalla:** 4 capturas reales en `entrega/capturas/`.
+- **Documento:** `entrega/documento-entrega.docx` — respuesta escrita y reflexión.
+- **Copia del producto:** `entrega/producto.zip`.
+
+## Lectura del enunciado e interpretaciones
+
+- **Elección:** Planteamiento único: caso de un alumno con TDAH y cuatro funciones ejecutivas alteradas, con estrategia TIC, beneficios, criterios y reflexión. Es el único planteamiento del modelo; el mapa mental interactivo permite asociar a cada dificultad su función ejecutiva, su recurso TIC, su beneficio y su criterio de evaluación.
+- **Producto interactivo:** se elige mapa mental interactivo con recursos propios (esquema visual, gráfico de datos, audio-resumen, tarjetas/nodos ampliables y comprobación rápida), sin depender de herramientas externas de pago.
+- **Privacidad:** no se reproducen datos personales ni respuestas de alumnos que aparezcan en los PDFs fuente; la respuesta es original.
+- **Capturas:** se aportan 4 capturas reales del producto en estados de inicio, desarrollo, interacción y cierre (el enunciado suele pedir entre 3 y 5).
+- **Originalidad:** los textos, esquemas y gráficos son de elaboración propia; las fuentes metodológicas se citan solo si son reales y comprobables.
+
+## Ver también
+
+- README.md · idea.md · rubrica.md · situacion-aprendizaje.md · explicacion-producto.md · qa.md
+</pre></details>
+    <details><summary>Explicación del producto</summary><pre># NE10 · TDAH y funciones ejecutivas en el aula — explicación del producto
+
+## Tipo de producto
+
+mapa mental interactivo interactivo y autocontenido: `entrega/presentacion-interactiva/index.html` (HTML + CSS + JavaScript en un solo archivo, sin CDN ni dependencias externas). Incluye estilos de impresión para papel.
+
+## Cómo se usa
+
+1. Abre `index.html` (o el enlace público) y recorre la portada, el recorrido y los bloques.
+2. Interactúa con tarjetas, nodos o diapositivas; cada interacción muestra el detalle.
+3. Consulta el esquema visual y el gráfico de datos.
+4. Pulsa **Audio-resumen** para escuchar la idea principal con la voz del navegador.
+5. Responde la **comprobación rápida** y comprueba la corrección y la explicación.
+6. Pulsa **Imprimir** para obtener una versión en papel con todo el contenido desplegado.
+
+## Estructura y correspondencia con el enunciado
+
+- **1 · TDAH y funciones ejecutivas: el marco:** El TDAH es un trastorno del neurodesarrollo en el que las funciones ejecutivas suelen estar comprometidas; necesita apoyos, no etiquetas.
+  - Qué es: trastorno del neurodesarrollo con dificultades persistentes de inatención, impulsividad y/o hiperactividad; no es falta de voluntad ni de inteligencia.
+  - Funciones ejecutivas: habilidades para planificar, organizar, inhibir, sostener la atención, retener y manipular información y adaptarse a cambios (Diamond, 2013).
+  - Modelo de Barkley (1997): la dificultad de inhibición conductual afecta al autocontrol y a la regulación del tiempo y de la acción.
+  - Mirada inclusiva: ajustes razonables, estructura predecible, instrucciones claras y refuerzo positivo; coordinación con orientación y familia.
+- **2 · Función 1: Planificación y organización:** Dificultad 1: ordenar sus ideas y estructurar el discurso.
+  - Función ejecutiva: planificación y organización, con secuenciación de ideas y establecimiento de metas.
+  - Actividad: guion visual de exposición «idea principal → tres argumentos → cierre» construido en un mapa mental digital antes de hablar.
+  - Recurso TIC: MindMeister, con nodos de colores, jerarquía y modo presentación.
+  - Beneficio: externaliza la estructura, reduce la carga de la memoria de trabajo y da seguridad al exponer.
+  - Criterio de evaluación: el mapa contiene al menos tres ideas jerarquizadas y el discurso oral sigue el orden planificado en dos de tres exposiciones.
+- **3 · Función 2: Memoria de trabajo:** Dificultad 2: memorizar, retener y trabajar con la información.
+  - Función ejecutiva: memoria de trabajo verbal y visoespacial, con capacidad limitada (Baddeley y Hitch, 1974).
+  - Actividad: tarjetas de vocabulario clave y preguntas de recuperación en intervalos crecientes (día 1, día 3 y día 7).
+  - Recurso TIC: Quizlet, con tarjetas, modo Aprender y test de repaso.
+  - Beneficio: repetición espaciada con feedback, fragmentación de contenidos y registro del progreso.
+  - Criterio de evaluación: recupera al menos el 70 % de los conceptos en la revisión de siete días y los aplica en una tarea nueva.
+- **4 · Función 3: Atención sostenida e inhibición:** Dificultad 3: atender al docente y tomar apuntes al mismo tiempo.
+  - Función ejecutiva: atención sostenida y control inhibitorio (resistir distractores e impulsos).
+  - Actividad: apuntes guiados con plantilla de tres zonas (idea clave, desarrollo y pregunta) y una señal acordada del docente en cada idea importante.
+  - Recurso TIC: OneNote, con plantilla de página, etiquetas de color y grabación de audio de la explicación para revisarla.
+  - Beneficio: el alumno no divide la atención entre escuchar y decidir qué escribir; la grabación permite completar y repasar.
+  - Criterio de evaluación: completa el 80 % de las ideas clave en los apuntes guiados y acierta las preguntas de comprobación finales.
+- **5 · Función 4: Flexibilidad cognitiva:** Dificultad 4: cuestionar o resistir cambios inesperados en la clase.
+  - Función ejecutiva: flexibilidad cognitiva, entendida como capacidad de cambiar de foco, tarea o plan y adaptarse a imprevistos.
+  - Actividad: «radar de cambios» con agenda visible, aviso anticipado de modificaciones y tarjeta de Plan B con dos pasos concretos.
+  - Recurso TIC: Google Calendar compartido, con recordatorios y tarjetas de Plan B enlazadas, y temporizador visual en Classroomscreen.
+  - Beneficio: la previsibilidad reduce la ansiedad y el Plan B ofrece una respuesta ensayada cuando algo cambia.
+  - Criterio de evaluación: ante un cambio avisado o imprevisto, consulta el calendario o la tarjeta de Plan B y retoma la tarea en menos de cinco minutos.
+- **6 · Beneficios y criterios de evaluación de las TIC:** Cada herramienta se evalúa por su funcionalidad: qué mejora, en qué indicador y con qué evidencia.
+  - MindMeister: mejora la organización del discurso; se evalúa con la rúbrica de exposición y la estructura del mapa.
+  - Quizlet: mejora la retención; se evalúa con el porcentaje de acierto en los repasos espaciados.
+  - OneNote: mejora el registro de ideas durante la explicación; se evalúa con la lista de comprobación de apuntes.
+  - Google Calendar y Classroomscreen: mejoran la adaptación a cambios; se evalúan con el tiempo de reincorporación a la tarea.
+  - Seguimiento: revisión quincenal con el alumno, la tutora y orientación; si una herramienta no aporta, se simplifica.
+- **7 · Reflexión y mapa interactivo:** Las actividades funcionan porque anticipan, estructuran y reducen la carga; las TIC se eligieron por su simplicidad y pertinencia.
+  - Eficacia: las cuatro funciones se abordan con apoyos visuales, práctica espaciada y anticipación; la reflexión se amplía en el documento.
+  - Pertinencia TIC: herramientas sencillas, accesibles y con versión gratuita, que no añaden nuevas distracciones.
+  - Cautelas: no estigmatizar, no exponer al alumno ante el grupo, coordinar con orientación y familia y evitar la dependencia de demasiadas aplicaciones.
+  - Elementos interactivos del mapa: nodos desplegables por función, audio breve del docente, diagrama interactivo de las cuatro funciones y quiz de autoevaluación.
+
+## Recursos interactivos
+
+- Navegación con scrollspy y enlaces internos.
+- Tarjetas, nodos, diapositivas o pestañas según el tipo de producto.
+- Esquema visual en SVG/CSS y gráfico de datos SVG.
+- Audio-resumen (Web Speech API).
+- Comprobación rápida (quiz con corrección y puntuación).
+- Botón de impresión con CSS de impresión.
+
+## Capturas
+
+Ver `entrega/capturas/NE10_01_inicio.png` … `NE10_04_cierre.png` y la página de capturas del documento Word.
+</pre></details>
+    <details><summary>Rúbrica y checklist</summary><pre># NE10 · TDAH y funciones ejecutivas en el aula — rúbrica y checklist
+
+## Rúbrica del modelo
+
+El modelo asigna 10 puntos al conjunto y no reparte necesariamente puntos por cada requisito. Se enumeran todos los criterios con su evidencia.
+
+| # | Criterio del modelo | Evidencia | ¿Cumple? |
+|---|---|---|---|
+| 1 | Identificar las cuatro funciones ejecutivas presentes en las dificultades descritas. | Secciones 2-5 y apartado 2. | Sí |
+| 2 | Elaborar una estrategia o recurso TIC para cada función. | Secciones 2-5, tabla y apartado 3. | Sí |
+| 3 | Argumentar qué beneficios obtiene el estudiante con cada TIC. | Puntos «Beneficio» y apartado 4. | Sí |
+| 4 | Aportar un criterio de evaluación sobre la funcionalidad de cada herramienta. | Sección 6, tabla y apartado 4. | Sí |
+| 5 | Realizar una reflexión personal y justificada (máximo, una página). | Sección 7 y apartado 5. | Sí |
+| 6 | Presentar la solución mediante mapa mental o infografía interactiva, original y con al menos 3 elementos interactivos. | Sección 7 y capturas 01-04. | Sí |
+| 7 | Incluir todos los aspectos pedidos en el producto digital. | Secciones 1-7. | Sí |
+| 8 | Enviar URL pública y capturas de pantalla (3-5). | Capturas 01-04. | Sí |
+
+## Rúbrica de la situación de aprendizaje (4 niveles)
+
+| Criterio (peso) | 4 · Avanzado | 3 · Logrado | 2 · En desarrollo | 1 · Inicial |
+|---|---|---|---|---|
+| C1. Identificación y fundamentación de las cuatro funciones ejecutivas (40 %) | Avanzado: identifica con precisión las cuatro funciones, las relaciona con cada dificultad y las fundamenta con autores. | Logrado: identifica correctamente las cuatro funciones y explica su relación con las dificultades. | En desarrollo: alguna función es imprecisa o la relación con la dificultad no queda clara. | Inicial: no identifica las cuatro funciones o las confunde. |
+| C2. Actividades, recursos TIC, beneficios y criterios de evaluación (35 %) | Avanzado: cada función tiene una actividad específica, un recurso TIC idóneo, beneficios claros y un criterio observable y funcional. | Logrado: las cuatro funciones incluyen actividad, recurso, beneficios y criterio de evaluación adecuados. | En desarrollo: faltan beneficios o criterios en alguna función, o los recursos son poco pertinentes. | Inicial: no asocia actividad, recurso, beneficios o criterios a cada función. |
+| C3. Reflexión, diseño del mapa interactivo y originalidad (25 %) | Avanzado: la reflexión es crítica, inclusiva y coherente; el mapa es original, accesible y con tres o más elementos interactivos. | Logrado: la reflexión justifica la propuesta y el mapa cumple la interactividad exigida. | En desarrollo: la reflexión es superficial o el diseño presenta carencias. | Inicial: no reflexiona o el producto no es accesible ni interactivo. |
+
+Escala: 4 = Avanzado · 3 = Logrado · 2 = En desarrollo · 1 = Inicial. Nivel 3 = criterio tal como se enuncia; el 4 exige ampliar o transferir.
+
+## Checklist de entrega
+
+- [x] `entrega/presentacion.pptx` validado, exportado con PowerPoint real y con navegación interactiva.
+- [x] Producto web interactivo publicado con URL pública (HTTP 200, sin registro).
+- [x] Capturas de pantalla: 4 capturas reales (inicio, desarrollo, interacción y cierre).
+- [x] Documento de entrega con enlaces al comienzo (incluida la presentación PowerPoint) y respuesta escrita.
+- [x] Producto comprimido en `entrega/producto.zip`.
+- [x] Enlaces al comienzo del documento y en `entrega/enlace.txt`.
+- [x] Sin datos personales de terceros ni texto copiado de los PDFs fuente.
+- [x] QA real en navegador (Playwright) documentado en qa.md.
+</pre></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Material de estudio no oficial · Ejemplos originales a partir de enunciados UNIR · <a href="../../">Volver al inicio</a> · <a href="https://github.com/margandona/examen-programacion-robotica" rel="noopener">Repositorio</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NE2 · Atención y motivación activas · Neurociencias</title>
+<style>:root{--c:#0D9488;--c2:#134E4A}
+:root{--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#fff;--line:#d7e0ea;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:#0e5f7a}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topin{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:9px}
+.mark{background:var(--c);color:#fff;border-radius:9px;padding:4px 8px;font-size:.78rem}
+.top nav a{margin-left:12px;text-decoration:none;font-size:.88rem;color:var(--muted)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:34px 0 38px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 8px}
+.hero p{max-width:780px;margin:0;opacity:.94}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 11px;font-size:.78rem;margin:0 0 12px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:9px 15px;font-weight:800;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--c2);cursor:pointer}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn:hover{border-color:var(--c)}
+section{padding:24px 0}
+h2{font-family:Georgia,serif;color:var(--c2);font-size:clamp(1.35rem,2.5vw,1.95rem);margin:0 0 10px}
+h3{color:var(--c2);margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.excard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(16,24,40,.04)}
+.excard:hover{border-color:var(--c);transform:translateY(-1px)}
+.excard .thumb{aspect-ratio:16/10;background:#dfe9f2;overflow:hidden;position:relative}
+.excard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.excard .body{padding:14px 15px 16px}
+.eid{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.78rem}
+.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;color:var(--c);margin:0 0 4px}
+.excard h3{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 6px}
+.excard p{font-size:.88rem;color:var(--muted);margin:0 0 9px}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.meta li{background:#f1f6fa;border-radius:999px;padding:3px 8px}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 19px}
+.panel h2{font-size:1.35rem}
+.panel ul{margin:6px 0 0;padding-left:19px}
+.panel li{margin:4px 0;font-size:.9rem}
+.frame{width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:7px 10px;font-size:.78rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.84rem}
+th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+th{background:var(--c2);color:#fff}
+tr:nth-child(even) td{background:#f7fafc}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 11px}
+summary{font-weight:800;color:var(--c2);cursor:pointer}
+pre{white-space:pre-wrap;font:inherit;font-size:.84rem;margin:8px 0 0}
+.warn{background:#fef3c7;border:1px solid #f59e0b;color:#78350f;border-radius:12px;padding:10px 12px;font-size:.85rem;margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:var(--muted);font-size:.8rem}
+.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:10px 12px;font:12px/1.45 Consolas,monospace;overflow:auto}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.frame{height:430px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.top nav{display:none}.wrap{padding:0 15px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="topin">
+  <a class="brand" href="../../"><span class="mark">Examen</span><span>NE2</span></a>
+  <nav aria-label="Materias"><a href="../../emprendimiento/">Emprendimiento</a><a href="../../neurociencias/">Neurociencias</a></nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="--c:#0D9488;--c2:#134E4A"><div class="wrap">
+  <span class="tag">Modelo 2025 · código 10224104</span>
+  <h1>NE2 · Atención y motivación activas</h1>
+  <p>Mapa mental interactivo que explica la atención, propone cuatro estrategias de motivación y desarrolla la actividad «Expedición Ecosistemas» con recursos digitales, evaluación con CoRubrics y justificación.</p>
+  <div class="actions"><a class="btn primary" href="docs/presentacion.pptx" download>Descarga presentación PowerPoint (.pptx)</a><a class="btn" href="producto/index.html">Abrir producto web interactivo</a><a class="btn" href="docs/documento-entrega.docx" download>Descargar documento Word</a><a class="btn" href="docs/producto.zip" download>Descargar producto (.zip)</a></div>
+</div></section>
+<section><div class="wrap">
+  
+  <div class="grid2">
+    <div class="panel">
+      <h2>Producto interactivo</h2>
+      <p class="note">La <b>presentación oficial</b> es <a href="docs/presentacion.pptx" download>presentacion.pptx</a> (PowerPoint interactivo). El producto web es la versión pública interactiva (<a href="producto/index.html">producto/index.html</a>, HTML + CSS + JS autocontenido).</p>
+      <iframe class="frame" src="producto/index.html" title="Producto interactivo NE2" loading="lazy"></iframe>
+    </div>
+    <div class="panel">
+      <h2>Datos del ejemplo</h2>
+      <ul>
+        <li><b>Materia:</b> Neurociencia en el Ámbito Educativo y las TIC</li>
+        <li><b>Nivel:</b> 5.º de Educación Primaria (Ciencias de la Naturaleza)</li>
+        <li><b>Tema:</b> Neurociencia en el aula · Metodologías activas y TIC</li>
+        <li><b>Producto:</b> mapa_mental</li>
+        <li><b>Elección:</b> Planteamiento único: mapa mental interactivo sobre atención y motivación con seis bloques.</li>
+        <li><b>Enlace público:</b> <a href="https://margandona.github.io/examen-programacion-robotica/neurociencias/NE2/">https://margandona.github.io/examen-programacion-robotica/neurociencias/NE2/</a></li>
+      </ul>
+      <div class="actions"><a class="btn" href="docs/presentacion.pptx" download>presentacion.pptx</a><a class="btn" href="docs/README.md" download>README.md</a><a class="btn" href="docs/qa.md" download>qa.md</a></div>
+    </div>
+  </div>
+</section>
+<section><div class="wrap">
+  <h2>Qué pide el enunciado y cómo se cumple</h2>
+  <table><thead><tr><th>#</th><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead><tbody><tr><td>1</td><td>Elaborar un mapa mental interactivo o una infografía interactiva.</td><td>Mapa mental interactivo en Genially con seis ramas y nodos desplegables.</td><td>Producto: mapa mental; capturas 01-04.</td></tr><tr><td>2</td><td>Incluir el concepto y los tipos de atención.</td><td>Rama 1 con definición, redes de Posner y Petersen, tipos clásicos y aplicación al aula.</td><td>Sección 1 y apartado 1.</td></tr><tr><td>3</td><td>Incluir estrategias educativas (mínimo 3) para mejorar la motivación.</td><td>Rama 2 con cuatro estrategias: reto auténtico, elección guiada, feedback formativo y gamificación con propósito.</td><td>Sección 2 y apartado 2.</td></tr><tr><td>4</td><td>Desarrollar una actividad aplicada a la asignatura y curso con al menos 3 recursos digitales.</td><td>«Expedición Ecosistemas» en 5.º de Primaria, Ciencias de la Naturaleza, con Edpuzzle, Google Earth, Padlet, Quizizz y Canva.</td><td>Sección 3, apartado 3 y tabla.</td></tr><tr><td>5</td><td>Incluir criterios de evaluación con recurso innovador.</td><td>Rúbrica de tres criterios gestionada con CoRubrics y coevaluación entre pares.</td><td>Sección 4, apartado 4 y tabla.</td></tr><tr><td>6</td><td>Justificar las estrategias y la pertinencia de los recursos digitales.</td><td>Rama 5 y apartado 5 con referencias por autor y año.</td><td>Sección 5 y apartado 5.</td></tr><tr><td>7</td><td>Diseño original y creativo con al menos 3 elementos interactivos diferentes.</td><td>Cuatro elementos interactivos (nodos, vídeo, ruleta y quiz) más audio y panel de progreso.</td><td>Sección 6.</td></tr><tr><td>8</td><td>Enviar URL pública y capturas de pantalla.</td><td>Se indica la comprobación en navegación privada y las capturas de inicio, desarrollo, interacción y cierre.</td><td>Capturas 01-04 y sección 6.</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap">
+  <h2>Recorrido del producto</h2>
+  <div class="cards"><article class='panel'><p class='kicker'>1 · 1. Atención: concepto y tipos</p><h3>🔍 1. Atención: concepto y tipos</h3><p>La atención es el filtro que selecciona qué información entra en la memoria de trabajo; sin ella no hay codificación.</p><ul><li>Concepto: proceso cognitivo que dirige y concentra los recursos mentales en un estímulo o tarea, con capacidad limitada (Kahneman, 1973).</li><li>Redes: alerta, orientación y control ejecutivo (Posner y Petersen, 1990).</li><li>Tipos clásicos: focalizada, sostenida, selectiva, alternante y dividida (Sohlberg y Mateer, 1989).</li><li>En el aula: atención sostenida para escuchar y selectiva para discriminar lo relevante de lo accesorio.</li></ul></article><article class='panel'><p class='kicker'>2 · 2. Cuatro estrategias para motivar</p><h3>🔥 2. Cuatro estrategias para motivar</h3><p>Autonomía, competencia, sentido y vínculo: cuatro palancas contrastadas para encender la motivación.</p><ul><li>Retos auténticos: partir de una pregunta o un problema real del entorno (Ryan y Deci, 2000).</li><li>Elección y niveles: ofrecer dos itinerarios y tres niveles de reto para ajustar la dificultad.</li><li>Feedback formativo: devolver información concreta sobre qué mejorar y cómo, no solo una nota (Hattie, 2009).</li><li>Gamificación con propósito: narrativa, metas visibles e insignias de proceso, sin premios por cada conducta.</li><li>Aprendizaje cooperativo: interdependencia positiva y roles que hagan visible la aportación de cada uno.</li></ul></article><article class='panel'><p class='kicker'>3 · 3. Actividad: «Expedición Ecosistemas»</p><h3>🌍 3. Actividad: «Expedición Ecosistemas»</h3><p>Cuatro sesiones de 45 minutos en 5.º de Primaria para investigar un ecosistema cercano y comunicarlo con una infografía digital.</p><ul><li>Curso y materia: 5.º de Educación Primaria, Ciencias de la Naturaleza, bloque de los ecosistemas.</li><li>Reto: cada equipo investiga un ecosistema (bosque, río, huerto o dehesa) y elabora una ficha de expedición digital.</li><li>Recursos digitales: Edpuzzle (vídeo segmentado), Google Earth (exploración del entorno), Padlet (muro de equipo) y Quizizz (repaso).</li><li>Producto final: infografía de equipo en Canva que conecta seres vivos, relaciones y amenazas.</li><li>Sesiones: activación, investigación guiada, creación y presentación con coevaluación.</li></ul></article><article class='panel'><p class='kicker'>4 · 4. Evaluación con recurso innovador</p><h3>📊 4. Evaluación con recurso innovador</h3><p>Rúbrica compartida y coevaluación con CoRubrics: el alumnado entiende qué se espera y participa en la valoración.</p><ul><li>CoRubrics: rúbrica de tres criterios enviada por Google Forms para autoevaluación, coevaluación y heteroevaluación.</li><li>Criterios: contenido científico, uso de recursos digitales y comunicación y trabajo en equipo.</li><li>Evidencias: ficha de expedición, infografía y presentación oral de tres minutos.</li><li>Devolución: informe individual con fortalezas y un compromiso de mejora.</li></ul></article><article class='panel'><p class='kicker'>5 · 5. Justificación</p><h3>🧾 5. Justificación</h3><p>Cada estrategia y cada herramienta se elige por el proceso cognitivo y motivacional que hace posible.</p><ul><li>Atención: segmentar el vídeo en Edpuzzle reduce la carga extrínseca y mantiene la atención activa (Sweller, 1988; Mayer, 2009).</li><li>Motivación: Google Earth aporta un contexto real y novedoso; la elección de itinerarios y niveles sostiene la autonomía (Ryan y Deci, 2000).</li><li>Memoria: Quizizz convierte el repaso en recuperación activa con feedback inmediato (Roediger y Karpicke, 2006).</li><li>Participación: Padlet y Canva dan visibilidad al proceso y refuerzan la competencia percibida.</li></ul></article><article class='panel'><p class='kicker'>6 · 6. Diseño interactivo del mapa</p><h3>🎨 6. Diseño interactivo del mapa</h3><p>Mapa mental «Expedición Ecosistemas» construido en Genially, con seis ramas y recursos que se despliegan al pulsar.</p><ul><li>Elementos interactivos: nodos desplegables, vídeo de Edpuzzle incrustado, ruleta de retos y quiz de autocomprobación.</li><li>Elementos interactivos adicionales: audio de bienvenida y panel de progreso con las cuatro sesiones.</li><li>Estética original: paleta natural, ilustraciones de ecosistemas y tipografía clara con alto contraste.</li><li>Accesibilidad: textos legibles, subtítulos en el vídeo y contraste suficiente.</li></ul></article></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Capturas de pantalla</h2>
+  <div class="gallery"><figure class="shot"><img src="capturas/NE2_01_inicio.png" alt="Portada del mapa mental con el nodo central y las seis ramas desplegadas." loading="lazy"><figcaption>Portada del mapa mental con el nodo central y las seis ramas desplegadas.</figcaption></figure><figure class="shot"><img src="capturas/NE2_02_desarrollo.png" alt="Rama de estrategias y rama de la actividad con los recursos digitales visibles." loading="lazy"><figcaption>Rama de estrategias y rama de la actividad con los recursos digitales visibles.</figcaption></figure><figure class="shot"><img src="capturas/NE2_03_interaccion.png" alt="Vídeo incrustado, ruleta de retos y quiz de autocomprobación en funcionamiento." loading="lazy"><figcaption>Vídeo incrustado, ruleta de retos y quiz de autocomprobación en funcionamiento.</figcaption></figure><figure class="shot"><img src="capturas/NE2_04_cierre.png" alt="Síntesis del recorrido con el panel de progreso y la rúbrica CoRubrics." loading="lazy"><figcaption>Síntesis del recorrido con el panel de progreso y la rúbrica CoRubrics.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Documentación</h2>
+  <div class="panel">
+    <details open><summary>Ficha del enunciado</summary><pre># NE2 · Atención y motivación activas — ficha del enunciado
+
+| | |
+|---|---|
+| **Modelo** | Modelo 2025 · código 10224104 |
+| **Fuente** | `Neuro/Exámenes ejemplos/NE2_modelo-2025_10224104.pdf` |
+| **Convocatoria** | Ordinaria 2025 |
+| **Tema** | Neurociencia en el aula · Metodologías activas y TIC |
+| **Nivel** | 5.º de Educación Primaria (Ciencias de la Naturaleza) |
+| **Origen** | oficial |
+| **Elección** | Planteamiento único: mapa mental interactivo sobre atención y motivación con seis bloques. |
+| **Página pública** | https://margandona.github.io/examen-programacion-robotica/neurociencias/NE2/ |
+| **Producto interactivo** | https://margandona.github.io/examen-programacion-robotica/neurociencias/NE2/producto/index.html |
+
+## Resumen del modelo
+
+Mapa mental interactivo que explica la atención, propone cuatro estrategias de motivación y desarrolla la actividad «Expedición Ecosistemas» con recursos digitales, evaluación con CoRubrics y justificación.
+
+## Qué pide el enunciado y cómo se cumple
+
+| # | Requisito del enunciado | Cómo se cumple | Evidencia |
+|---|---|---|---|
+| 1 | Elaborar un mapa mental interactivo o una infografía interactiva. | Mapa mental interactivo en Genially con seis ramas y nodos desplegables. | Producto: mapa mental; capturas 01-04. |
+| 2 | Incluir el concepto y los tipos de atención. | Rama 1 con definición, redes de Posner y Petersen, tipos clásicos y aplicación al aula. | Sección 1 y apartado 1. |
+| 3 | Incluir estrategias educativas (mínimo 3) para mejorar la motivación. | Rama 2 con cuatro estrategias: reto auténtico, elección guiada, feedback formativo y gamificación con propósito. | Sección 2 y apartado 2. |
+| 4 | Desarrollar una actividad aplicada a la asignatura y curso con al menos 3 recursos digitales. | «Expedición Ecosistemas» en 5.º de Primaria, Ciencias de la Naturaleza, con Edpuzzle, Google Earth, Padlet, Quizizz y Canva. | Sección 3, apartado 3 y tabla. |
+| 5 | Incluir criterios de evaluación con recurso innovador. | Rúbrica de tres criterios gestionada con CoRubrics y coevaluación entre pares. | Sección 4, apartado 4 y tabla. |
+| 6 | Justificar las estrategias y la pertinencia de los recursos digitales. | Rama 5 y apartado 5 con referencias por autor y año. | Sección 5 y apartado 5. |
+| 7 | Diseño original y creativo con al menos 3 elementos interactivos diferentes. | Cuatro elementos interactivos (nodos, vídeo, ruleta y quiz) más audio y panel de progreso. | Sección 6. |
+| 8 | Enviar URL pública y capturas de pantalla. | Se indica la comprobación en navegación privada y las capturas de inicio, desarrollo, interacción y cierre. | Capturas 01-04 y sección 6. |
+
+## Entregables formales
+
+- **Presentación PowerPoint interactiva:** `entrega/presentacion.pptx` (16:9; índice, secciones, datos, quiz/respuestas y enlace con QR).
+- **Producto web interactivo:** `entrega/presentacion-interactiva/index.html` — mapa mental interactivo.
+- **Enlace público:** `entrega/enlace.txt` y la página pública del ejemplo.
+- **Capturas de pantalla:** 4 capturas reales en `entrega/capturas/`.
+- **Documento:** `entrega/documento-entrega.docx` — respuesta escrita y reflexión.
+- **Copia del producto:** `entrega/producto.zip`.
+
+## Lectura del enunciado e interpretaciones
+
+- **Elección:** Planteamiento único: mapa mental interactivo sobre atención y motivación con seis bloques. El mapa mental permite relacionar los seis elementos exigidos —concepto, estrategias, actividad, evaluación, justificación y diseño— en una sola visualización jerárquica y navegable.
+- **Producto interactivo:** se elige mapa mental interactivo con recursos propios (esquema visual, gráfico de datos, audio-resumen, tarjetas/nodos ampliables y comprobación rápida), sin depender de herramientas externas de pago.
+- **Privacidad:** no se reproducen datos personales ni respuestas de alumnos que aparezcan en los PDFs fuente; la respuesta es original.
+- **Capturas:** se aportan 4 capturas reales del producto en estados de inicio, desarrollo, interacción y cierre (el enunciado suele pedir entre 3 y 5).
+- **Originalidad:** los textos, esquemas y gráficos son de elaboración propia; las fuentes metodológicas se citan solo si son reales y comprobables.
+
+## Ver también
+
+- README.md · idea.md · rubrica.md · situacion-aprendizaje.md · explicacion-producto.md · qa.md
+</pre></details>
+    <details><summary>Explicación del producto</summary><pre># NE2 · Atención y motivación activas — explicación del producto
+
+## Tipo de producto
+
+mapa mental interactivo interactivo y autocontenido: `entrega/presentacion-interactiva/index.html` (HTML + CSS + JavaScript en un solo archivo, sin CDN ni dependencias externas). Incluye estilos de impresión para papel.
+
+## Cómo se usa
+
+1. Abre `index.html` (o el enlace público) y recorre la portada, el recorrido y los bloques.
+2. Interactúa con tarjetas, nodos o diapositivas; cada interacción muestra el detalle.
+3. Consulta el esquema visual y el gráfico de datos.
+4. Pulsa **Audio-resumen** para escuchar la idea principal con la voz del navegador.
+5. Responde la **comprobación rápida** y comprueba la corrección y la explicación.
+6. Pulsa **Imprimir** para obtener una versión en papel con todo el contenido desplegado.
+
+## Estructura y correspondencia con el enunciado
+
+- **1 · 1. Atención: concepto y tipos:** La atención es el filtro que selecciona qué información entra en la memoria de trabajo; sin ella no hay codificación.
+  - Concepto: proceso cognitivo que dirige y concentra los recursos mentales en un estímulo o tarea, con capacidad limitada (Kahneman, 1973).
+  - Redes: alerta, orientación y control ejecutivo (Posner y Petersen, 1990).
+  - Tipos clásicos: focalizada, sostenida, selectiva, alternante y dividida (Sohlberg y Mateer, 1989).
+  - En el aula: atención sostenida para escuchar y selectiva para discriminar lo relevante de lo accesorio.
+- **2 · 2. Cuatro estrategias para motivar:** Autonomía, competencia, sentido y vínculo: cuatro palancas contrastadas para encender la motivación.
+  - Retos auténticos: partir de una pregunta o un problema real del entorno (Ryan y Deci, 2000).
+  - Elección y niveles: ofrecer dos itinerarios y tres niveles de reto para ajustar la dificultad.
+  - Feedback formativo: devolver información concreta sobre qué mejorar y cómo, no solo una nota (Hattie, 2009).
+  - Gamificación con propósito: narrativa, metas visibles e insignias de proceso, sin premios por cada conducta.
+  - Aprendizaje cooperativo: interdependencia positiva y roles que hagan visible la aportación de cada uno.
+- **3 · 3. Actividad: «Expedición Ecosistemas»:** Cuatro sesiones de 45 minutos en 5.º de Primaria para investigar un ecosistema cercano y comunicarlo con una infografía digital.
+  - Curso y materia: 5.º de Educación Primaria, Ciencias de la Naturaleza, bloque de los ecosistemas.
+  - Reto: cada equipo investiga un ecosistema (bosque, río, huerto o dehesa) y elabora una ficha de expedición digital.
+  - Recursos digitales: Edpuzzle (vídeo segmentado), Google Earth (exploración del entorno), Padlet (muro de equipo) y Quizizz (repaso).
+  - Producto final: infografía de equipo en Canva que conecta seres vivos, relaciones y amenazas.
+  - Sesiones: activación, investigación guiada, creación y presentación con coevaluación.
+- **4 · 4. Evaluación con recurso innovador:** Rúbrica compartida y coevaluación con CoRubrics: el alumnado entiende qué se espera y participa en la valoración.
+  - CoRubrics: rúbrica de tres criterios enviada por Google Forms para autoevaluación, coevaluación y heteroevaluación.
+  - Criterios: contenido científico, uso de recursos digitales y comunicación y trabajo en equipo.
+  - Evidencias: ficha de expedición, infografía y presentación oral de tres minutos.
+  - Devolución: informe individual con fortalezas y un compromiso de mejora.
+- **5 · 5. Justificación:** Cada estrategia y cada herramienta se elige por el proceso cognitivo y motivacional que hace posible.
+  - Atención: segmentar el vídeo en Edpuzzle reduce la carga extrínseca y mantiene la atención activa (Sweller, 1988; Mayer, 2009).
+  - Motivación: Google Earth aporta un contexto real y novedoso; la elección de itinerarios y niveles sostiene la autonomía (Ryan y Deci, 2000).
+  - Memoria: Quizizz convierte el repaso en recuperación activa con feedback inmediato (Roediger y Karpicke, 2006).
+  - Participación: Padlet y Canva dan visibilidad al proceso y refuerzan la competencia percibida.
+- **6 · 6. Diseño interactivo del mapa:** Mapa mental «Expedición Ecosistemas» construido en Genially, con seis ramas y recursos que se despliegan al pulsar.
+  - Elementos interactivos: nodos desplegables, vídeo de Edpuzzle incrustado, ruleta de retos y quiz de autocomprobación.
+  - Elementos interactivos adicionales: audio de bienvenida y panel de progreso con las cuatro sesiones.
+  - Estética original: paleta natural, ilustraciones de ecosistemas y tipografía clara con alto contraste.
+  - Accesibilidad: textos legibles, subtítulos en el vídeo y contraste suficiente.
+
+## Recursos interactivos
+
+- Navegación con scrollspy y enlaces internos.
+- Tarjetas, nodos, diapositivas o pestañas según el tipo de producto.
+- Esquema visual en SVG/CSS y gráfico de datos SVG.
+- Audio-resumen (Web Speech API).
+- Comprobación rápida (quiz con corrección y puntuación).
+- Botón de impresión con CSS de impresión.
+
+## Capturas
+
+Ver `entrega/capturas/NE2_01_inicio.png` … `NE2_04_cierre.png` y la página de capturas del documento Word.
+</pre></details>
+    <details><summary>Rúbrica y checklist</summary><pre># NE2 · Atención y motivación activas — rúbrica y checklist
+
+## Rúbrica del modelo
+
+El modelo asigna 10 puntos al conjunto y no reparte necesariamente puntos por cada requisito. Se enumeran todos los criterios con su evidencia.
+
+| # | Criterio del modelo | Evidencia | ¿Cumple? |
+|---|---|---|---|
+| 1 | Elaborar un mapa mental interactivo o una infografía interactiva. | Producto: mapa mental; capturas 01-04. | Sí |
+| 2 | Incluir el concepto y los tipos de atención. | Sección 1 y apartado 1. | Sí |
+| 3 | Incluir estrategias educativas (mínimo 3) para mejorar la motivación. | Sección 2 y apartado 2. | Sí |
+| 4 | Desarrollar una actividad aplicada a la asignatura y curso con al menos 3 recursos digitales. | Sección 3, apartado 3 y tabla. | Sí |
+| 5 | Incluir criterios de evaluación con recurso innovador. | Sección 4, apartado 4 y tabla. | Sí |
+| 6 | Justificar las estrategias y la pertinencia de los recursos digitales. | Sección 5 y apartado 5. | Sí |
+| 7 | Diseño original y creativo con al menos 3 elementos interactivos diferentes. | Sección 6. | Sí |
+| 8 | Enviar URL pública y capturas de pantalla. | Capturas 01-04 y sección 6. | Sí |
+
+## Rúbrica de la situación de aprendizaje (4 niveles)
+
+| Criterio (peso) | 4 · Avanzado | 3 · Logrado | 2 · En desarrollo | 1 · Inicial |
+|---|---|---|---|---|
+| C1. Fundamentación de la atención, las estrategias y la justificación (40 %) | Avanzado: explica con precisión los tipos de atención, propone cuatro o más estrategias bien fundamentadas y las justifica con autores y ejemplos. | Logrado: explica la atención y propone al menos tres estrategias con justificación correcta. | En desarrollo: los conceptos son superficiales o las estrategias se justifican de forma genérica. | Inicial: confunde tipos de atención o no justifica las estrategias. |
+| C2. Actividad, evaluación e integración de recursos digitales (35 %) | Avanzado: la actividad es viable, competencial, incluye tres o más recursos bien integrados y una evaluación innovadora coherente. | Logrado: la actividad incluye los recursos exigidos y criterios de evaluación claros. | En desarrollo: la actividad es poco aplicada o los recursos y criterios son imprecisos. | Inicial: no presenta actividad aplicada o prescinde de los recursos y criterios. |
+| C3. Diseño original del mapa y elementos interactivos (25 %) | Avanzado: el mapa es original, accesible, navegable y contiene cuatro o más elementos interactivos distintos que funcionan. | Logrado: el mapa es claro, funcional y con al menos tres elementos interactivos. | En desarrollo: el diseño es correcto pero poco original o la interactividad es limitada. | Inicial: el producto no es navegable, no incluye interactividad o no recoge todos los bloques. |
+
+Escala: 4 = Avanzado · 3 = Logrado · 2 = En desarrollo · 1 = Inicial. Nivel 3 = criterio tal como se enuncia; el 4 exige ampliar o transferir.
+
+## Checklist de entrega
+
+- [x] `entrega/presentacion.pptx` validado, exportado con PowerPoint real y con navegación interactiva.
+- [x] Producto web interactivo publicado con URL pública (HTTP 200, sin registro).
+- [x] Capturas de pantalla: 4 capturas reales (inicio, desarrollo, interacción y cierre).
+- [x] Documento de entrega con enlaces al comienzo (incluida la presentación PowerPoint) y respuesta escrita.
+- [x] Producto comprimido en `entrega/producto.zip`.
+- [x] Enlaces al comienzo del documento y en `entrega/enlace.txt`.
+- [x] Sin datos personales de terceros ni texto copiado de los PDFs fuente.
+- [x] QA real en navegador (Playwright) documentado en qa.md.
+</pre></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Material de estudio no oficial · Ejemplos originales a partir de enunciados UNIR · <a href="../../">Volver al inicio</a> · <a href="https://github.com/margandona/examen-programacion-robotica" rel="noopener">Repositorio</a></div></footer>
+</body>
+</html>

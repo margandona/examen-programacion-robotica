@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laberinto del agua · E9 · Programación y Robótica para Docentes</title>
+<meta name="description" content="Juego de laberinto en Scratch: la guardiana recorre un laberinto de 13×9 celdas con las flechas, recoge 5 gotas limpias (+1 punto), evita 3 residuos (pierde 1 vida y vuel">
+<link rel="canonical" href="https://margandona.github.io/examen-programacion-robotica/E9/">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body style="--accent:#0369A1;--accent2:#082F49">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark">PyR</span> Programación y Robótica para Docentes</a>
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Todos los ejemplos</a> · E9 de 9</nav>
+  </header>
+  <main id="contenido">
+    <header class="hero">
+      <p class="badge">EJEMPLO COMPLEMENTARIO · VARIANTE DE PRÁCTICA DE E1 (MODELO PÚBLICO 2025)</p>
+      <p class="eyebrow">E9 · Variante de práctica de E1 · Modelo público 2025</p>
+      <h1>Laberinto del agua</h1>
+      <p class="lead">Juego de laberinto en Scratch: la guardiana recorre un laberinto de 13×9 celdas con las flechas, recoge 5 gotas limpias (+1 punto), evita 3 residuos (pierde 1 vida y vuelve al inicio) y llega a la salida con las 5 gotas. Tiene 3 vidas, sin temporizador, botón COMENZAR/OTRA VEZ y pantallas de victoria y Game over. Es una variante de práctica del Modelo público 2025 (E1).</p>
+      <ul class="herometa">
+        <li><b>Nivel</b> 3.º–4.º de Educación Primaria (LOMLOE)</li>
+        <li><b>Tema</b> Educación ambiental · Laberinto y pensamiento computacional (ODS 6 y 14)</li>
+        <li><b>Fuente</b> Programacion/ejemplos/E9_laberinto_del_agua (solicitud directa de práctica; variante de E1)</li>
+      </ul>
+    </header>
+
+    
+
+    <section class="block" id="jugar">
+      <h2>Juega ahora</h2>
+      <div class="player">
+        <div class="stagewrap">
+          <div class="stage">
+            <iframe src="https://turbowarp.org/embed?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE9%2Fproyecto.sb3&amp;fps=30" title="Juego Laberinto del agua en Scratch (TurboWarp)" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Controles</h3>
+          <p>Flechas ← → ↑ ↓ del teclado. Clic en COMENZAR / OTRA VEZ.</p>
+          <h3>Cómo se puntúa</h3>
+          <p>Puntos empieza en 0 (máximo 5, una por gota). Vidas empieza en 3; cada residuo resta 1. Sin tiempo límite.</p>
+          <h3>Pantalla final</h3>
+          <p>Dos pantallas finales: «¡Misión cumplida!» al llegar a la salida con 5 puntos y «Game over» al quedarse sin vidas; botón OTRA VEZ en las dos.</p>
+          <div class="actions">
+            <a class="btn primary" href="docs/presentacion.pptx" download>Presentación PowerPoint (.pptx)</a>
+            <a class="btn" href="presentacion/">Versión web de la presentación</a>
+            <a class="btn" href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE9%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Abrir a pantalla completa en TurboWarp</a>
+            <a class="btn" href="../juegos/E9/proyecto.sb3" download>Descargar proyecto.sb3</a>
+            <a class="btn" href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Código del sitio en GitHub</a>
+          </div>
+          <div class="actions"><a class="btn" href="docs/documento-entrega.docx" download>Documento de entrega (.docx)</a><a class="btn" href="docs/presentacion.pptx" download>Presentación PowerPoint interactiva (.pptx)</a><a class="btn" href="docs/situacion-aprendizaje.md" download>Situación de aprendizaje (.md)</a><a class="btn" href="docs/explicacion-programacion.md" download>Explicación de la programación (.md)</a><a class="btn" href="docs/rubrica.md" download>Rúbrica del modelo y de la SdA + checklist (.md)</a></div>
+          <div class="qrbox">
+            <img src="../qr/E9.png" alt="Código QR de esta página" width="104" height="104">
+            <p>Escanea para abrir esta página en el móvil o la tablet. Enlace público: <a href="https://margandona.github.io/examen-programacion-robotica/E9/">https://margandona.github.io/examen-programacion-robotica/E9/</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:12px">El juego carga dentro de la página con TurboWarp. Si el reproductor incrustado no arranca en tu navegador, usa el botón «Abrir a pantalla completa en TurboWarp» o descarga el archivo <code>.sb3</code> y ábrelo en Scratch.</p>
+    </section>
+
+    <section class="block" id="idea">
+      <div class="grid2">
+        <div class="card">
+          <h3>La idea</h3>
+          <p>Guía a la guardiana por un laberinto para recoger 5 gotas limpias, evitar los residuos y llegar a la salida con las 5 gotas.</p>
+          <p><strong>Guía:</strong> Goti 💧 presenta el reto y las reglas en la portada; en el juego la propia Guardiana 🧒 es la protagonista.</p>
+          <h3>Mecánica paso a paso</h3>
+          <ul class="clean"><li>Portada: título, reglas, guía Goti y botón COMENZAR.</li><li>Laberinto 13×9: la Guardiana empieza arriba a la izquierda y se mueve con flechas ← → ↑ ↓.</li><li>5 gotas limpias: al tocarlas se ocultan y Puntos sube +1; suena «positivo».</li><li>3 residuos en ramas laterales: al tocarlos Vidas baja 1, suena «error» y la Guardiana vuelve al inicio.</li><li>Salida 🚪: con Puntos ≥ 5 se gana; con menos, avisa de que faltan gotas.</li><li>Con Vidas = 0 se muestra Game over; con victoria, pantalla de enhorabuena. Botón OTRA VEZ en ambas.</li></ul>
+          <p><strong>Qué aprende el alumnado:</strong> El alumnado sigue un recorrido con condiciones (paredes, salida), reconoce acciones que cuidan el agua y relaciona el esfuerzo de recoger las gotas con el cuidado del entorno.</p>
+        </div>
+        <div class="card">
+          <h3>La situación de aprendizaje</h3>
+          <p><strong>Laberinto del agua: cuidar el entorno paso a paso</strong><br><span class="note">3.º–4.º de Educación Primaria · Ciencias de la Naturaleza y Educación en Valores · 3 sesiones de 45 minutos</span></p>
+          <h3>Objetivos</h3>
+          <ul class="clean"><li>Diseñar y recorrer un laberinto digital siguiendo instrucciones y resolviendo retos espaciales con flechas.</li><li>Identificar acciones y residuos que amenazan el agua y explicar cómo evitarlos en el entorno escolar.</li><li>Comprobar, corregir y mejorar el juego en parejas, explicando las decisiones de programación con vocabulario básico.</li></ul>
+          <h3>Fases STEAM y sesiones</h3>
+          <p class="hint">Fases: Motivación → Experimentación → Creación, reflexión y difusión</p>
+          <ul class="clean"><li>(Fase STEAM: Motivación) Fase STEAM Motivación · Sesión 1: presentación del reto «¿Cómo guiamos a la Guardiana para limpiar el laberinto?», exploración del juego y acuerdo de las reglas; lluvia de ideas sobre el cuidado del agua.</li><li>(Fase STEAM: Experimentación) Fase STEAM Experimentación · Sesión 2: por parejas, juego en pantalla y después lectura de los bloques: localizan variables, condicionales y bucles; prueban a chocar con pared, recoger una gota y tocar un residuo.</li><li>(Fase STEAM: Creación, reflexión y difusión) Fase STEAM Creación, reflexión y difusión · Sesión 3: cada pareja dibuja en papel un laberinto nuevo de 5×5 y lo comprueba con un recorrido; comparten el juego con otro grupo y proponen un gesto para cuidar el agua en el centro.</li></ul>
+          <h3>Competencias</h3>
+          <p class="note">Competencia en comunicación lingüística, Competencia matemática y en ciencia, tecnología e ingeniería (STEM), Competencia digital y Competencia personal, social y de aprender a aprender. DigCompEdu: 3, 4 y 5. Marco: LOMLOE (Real Decreto 157/2022) y fases STEAM del Tema 2.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="requisitos">
+      <h2>Requisitos del modelo y cómo se cumplen</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead>
+        <tbody><tr><td>Escenario de laberinto claro y navegable</td><td>Fondo «juego» de 13×9 celdas (480×360, celdas de 32 px): paredes azul marino y pasillos claros; inicio, meta, 5 gotas y 3 residuos en ramas laterales.</td><td class="num">02_juego.png</td></tr><tr><td>Personaje principal que se mueve con el teclado</td><td>Sprite Guardiana: flechas ← → ↑ ↓; cada paso es de 32 px y se deshace si toca el color de pared (#0B1F3A).</td><td class="num">03_movimiento.png, codigo_movimiento.png</td></tr><tr><td>5 objetos de recolección que desaparecen y suman +1</td><td>Gota1–Gota5: al tocar a la Guardiana se ocultan, suman 1 a Puntos y suena «positivo».</td><td class="num">04_gota.png, codigo_gotas.png</td></tr><tr><td>Residuos que penalizan</td><td>Basura1–Basura3 en ramas laterales: al tocarlas se resta 1 a Vidas, suena «error» y la Guardiana vuelve al inicio.</td><td class="num">05_residuo.png, codigo_residuos.png</td></tr><tr><td>Salida/meta con condición de victoria</td><td>Salida (🚪) en la celda meta: si la Guardiana la toca con Puntos ≥ 5, se emite «ganar» y aparece la pantalla de victoria; si faltan gotas, avisa «¡Recoge las 5 gotas!».</td><td class="num">06_victoria.png, codigo_salida.png</td></tr><tr><td>Game over al quedarse sin vidas</td><td>Vidas empieza en 3; al llegar a 0 se emite «perder» y se muestra la pantalla Game over.</td><td class="num">07_derrota.png</td></tr><tr><td>Variables visibles y botón de inicio/reinicio</td><td>Monitores Puntos y Vidas visibles; Boton COMENZAR en la portada y OTRA VEZ en las pantallas finales; sonidos click, positivo y error.</td><td class="num">01_inicio.png, 02_juego.png</td></tr><tr><td>Documento de 3 páginas, presentación PowerPoint interactiva, .sb3 y .zip</td><td>documento-entrega.docx (3 páginas: programación, contextualización y capturas); presentacion.pptx interactiva; proyecto.sb3, proyecto.zip y enlace público.</td><td class="num">documento-entrega.docx, presentacion.pptx</td></tr></tbody>
+      </table></div>
+      <h3>Decisiones de interpretación</h3>
+      <ul class="clean"><li>«Elige uno de los ejemplos y haz uno de laberinto»: se elige E1 (Guardián del agua) por su tema ambiental y su movimiento con flechas; E9 es una variante nueva que no modifica E1.</li><li>El laberinto es una rejilla de 13×9 celdas de 32 px; las paredes se detectan con el color #0B1F3A, que solo existe en el fondo «juego». Cada paso es una celda y se deshace si toca pared.</li><li>Las 5 gotas están en el recorrido o en una rama final; los 3 residuos se colocan en ramas laterales evitables, de modo que se puede ganar sin tocarlos.</li><li>La salida exige las 5 gotas (Puntos ≥ Meta); sin ellas, la salida avisa y no termina la partida. Esa regla hace del laberinto un reto de exploración y no solo de recorrido.</li><li>Ejemplo complementario de laberinto (variante de práctica basada en el Modelo público 2025 / E1; no es un modelo oficial nuevo). Para el temario se usan los elementos de programación del Tema 3 (variables, condicionales, bucles, eventos, sensores, operadores y coordenadas) y se conecta con el Tema 2 (enfoque STEAM y fases). «Repetir hasta que» equivale al WHILE y «por siempre» al bucle indefinido.</li></ul>
+    </section>
+
+    <section class="block" id="rubrica">
+      <h2>Rúbrica: qué se evalúa y dónde está la evidencia</h2>
+      <p>La <strong>rúbrica del modelo</strong> es la que puntúa el examen: cada criterio del enunciado con su peso (si el modelo lo reparte) y el archivo o captura que lo demuestra. Debajo está la <strong>rúbrica de 4 niveles</strong> de la situación de aprendizaje, que es el instrumento para evaluar al alumnado en el aula.</p>
+      <h3>Rúbrica del modelo de examen</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>#</th><th>Criterio del modelo</th><th>Peso (pt)</th><th>Evidencia</th><th>¿Cumple?</th></tr></thead>
+        <tbody><tr><td>1</td><td>Escenario de laberinto claro y navegable</td><td class="num">—</td><td>02_juego.png</td><td>Sí</td></tr><tr><td>2</td><td>Personaje principal que se mueve con el teclado</td><td class="num">—</td><td>03_movimiento.png, codigo_movimiento.png</td><td>Sí</td></tr><tr><td>3</td><td>5 objetos de recolección que desaparecen y suman +1</td><td class="num">—</td><td>04_gota.png, codigo_gotas.png</td><td>Sí</td></tr><tr><td>4</td><td>Residuos que penalizan</td><td class="num">—</td><td>05_residuo.png, codigo_residuos.png</td><td>Sí</td></tr><tr><td>5</td><td>Salida/meta con condición de victoria</td><td class="num">—</td><td>06_victoria.png, codigo_salida.png</td><td>Sí</td></tr><tr><td>6</td><td>Game over al quedarse sin vidas</td><td class="num">—</td><td>07_derrota.png</td><td>Sí</td></tr><tr><td>7</td><td>Variables visibles y botón de inicio/reinicio</td><td class="num">—</td><td>01_inicio.png, 02_juego.png</td><td>Sí</td></tr><tr><td>8</td><td>Documento de 3 páginas, presentación PowerPoint interactiva, .sb3 y .zip</td><td class="num">—</td><td>documento-entrega.docx, presentacion.pptx</td><td>Sí</td></tr></tbody>
+      </table></div>
+      <p class="hint">El modelo asigna <strong>10 pt al conjunto</strong> y no reparte puntos por apartado: se cubren todos los criterios enumerados. <a href="docs/rubrica.md" download>Descargar rubrica.md</a> · <a href="../docs/00_RUBRICA.md">Rúbrica de los ejemplos</a>.</p>
+      <h3>Rúbrica de la situación de aprendizaje (4 niveles)</h3>
+      <p class="hint">Escala: 4 = Avanzado · 3 = Logrado (el criterio tal como se enuncia) · 2 = En desarrollo · 1 = Inicial. Peso de cada criterio sobre 100. El nivel 3 equivale a «logrado»; el 4 exige ampliar o transferir. Las adaptaciones DUA no reducen el nivel si la evidencia demuestra el mismo aprendizaje.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Criterio y peso</th><th>4 · Avanzado</th><th>3 · Logrado</th><th>2 · En desarrollo</th><th>1 · Inicial</th></tr></thead>
+        <tbody><tr><td>C1. Recorre el laberinto respetando paredes (40 %)</td><td>Recorre el laberinto sin ayuda, explica la regla de las paredes y propone un atajo o mejora.</td><td>Recorre el laberinto respetando paredes y explica con sus palabras cómo lo consigue.</td><td>Recorre el laberinto con ayuda o choca con paredes con frecuencia.</td><td>No consigue orientarse ni avanzar por el laberinto.</td></tr><tr><td>C2. Distingue gotas y residuos y justifica su valor (35 %)</td><td>Justifica con ejemplos por qué los residuos restan vidas y propone una medida para el centro.</td><td>Distingue las 5 gotas de los 3 residuos y explica por qué estos restan vidas.</td><td>Distingue gotas y residuos, pero no explica la penalización.</td><td>Confunde gotas con residuos o no reconoce el valor de cada uno.</td></tr><tr><td>C3. Identifica variables, condicionales y bucles y propone una mejora (25 %)</td><td>Explica la función de las variables, condicionales y bucles del proyecto y propone una mejora viable.</td><td>Identifica al menos una variable, un condicional y un bucle en los bloques del proyecto.</td><td>Identifica algún elemento con ayuda.</td><td>No reconoce los elementos de programación del proyecto.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    
+
+    <section class="block" id="capturas">
+      <h2>Capturas del juego</h2>
+      <p>Capturas reales del proyecto ejecutándose en TurboWarp durante la verificación funcional.</p>
+      <div class="gallery"><figure class="shot"><img src="capturas/E9_01_inicio.png" alt="Portada: título, reglas, guía Goti y botón COMENZAR." loading="lazy" width="480" height="360"><figcaption><span class="bn">01 inicio</span>Portada: título, reglas, guía Goti y botón COMENZAR.</figcaption></figure><figure class="shot"><img src="capturas/E9_02_juego.png" alt="Laberinto en juego: Guardiana al inicio, 5 gotas, 3 residuos, salida y monitores Puntos 0 / Vidas 3." loading="lazy" width="480" height="360"><figcaption><span class="bn">02 juego</span>Laberinto en juego: Guardiana al inicio, 5 gotas, 3 residuos, salida y monitores Puntos 0 / Vidas 3.</figcaption></figure><figure class="shot"><img src="capturas/E9_03_movimiento.png" alt="Movimiento con flechas: la Guardiana avanza por el pasillo y una pared bloquea el paso." loading="lazy" width="480" height="360"><figcaption><span class="bn">03 movimiento</span>Movimiento con flechas: la Guardiana avanza por el pasillo y una pared bloquea el paso.</figcaption></figure><figure class="shot"><img src="capturas/E9_04_gota.png" alt="Una gota recogida: la gota desaparece y Puntos sube a 1." loading="lazy" width="480" height="360"><figcaption><span class="bn">04 gota</span>Una gota recogida: la gota desaparece y Puntos sube a 1.</figcaption></figure><figure class="shot"><img src="capturas/E9_05_residuo.png" alt="Un residuo tocado: Vidas baja a 2 y la Guardiana vuelve al inicio." loading="lazy" width="480" height="360"><figcaption><span class="bn">05 residuo</span>Un residuo tocado: Vidas baja a 2 y la Guardiana vuelve al inicio.</figcaption></figure><figure class="shot"><img src="capturas/E9_06_victoria.png" alt="Pantalla de victoria: «¡Misión cumplida!» con 5 gotas y botón OTRA VEZ." loading="lazy" width="480" height="360"><figcaption><span class="bn">06 victoria</span>Pantalla de victoria: «¡Misión cumplida!» con 5 gotas y botón OTRA VEZ.</figcaption></figure><figure class="shot"><img src="capturas/E9_07_derrota.png" alt="Pantalla Game over: Vidas 0 y botón OTRA VEZ." loading="lazy" width="480" height="360"><figcaption><span class="bn">07 derrota</span>Pantalla Game over: Vidas 0 y botón OTRA VEZ.</figcaption></figure></div>
+    </section>
+
+    <section class="block" id="bloques"><h2>Bloques de programación</h2><p>Figuras generadas desde los scripts reales del proyecto <code>proyecto.sb3</code> (bloques de Scratch 3 en español). Pulsa una figura para verla a tamaño completo.</p><div class="gallery"><figure class="code"><a href="capturas/codigo_movimiento.png" target="_blank" rel="noopener"><img src="capturas/codigo_movimiento.png" alt="«Guardiana» · Movimiento con flechas y paredes por color" loading="lazy"></a><figcaption>«Guardiana» · Movimiento con flechas y paredes por color</figcaption></figure><figure class="code"><a href="capturas/codigo_gotas.png" target="_blank" rel="noopener"><img src="capturas/codigo_gotas.png" alt="«Gota1–Gota5» · Recoger al tocar, +1 punto y sonido" loading="lazy"></a><figcaption>«Gota1–Gota5» · Recoger al tocar, +1 punto y sonido</figcaption></figure><figure class="code"><a href="capturas/codigo_residuos.png" target="_blank" rel="noopener"><img src="capturas/codigo_residuos.png" alt="«Guardiana» y «Escenario» · Residuos: −1 vida y Game over" loading="lazy"></a><figcaption>«Guardiana» y «Escenario» · Residuos: −1 vida y Game over</figcaption></figure><figure class="code"><a href="capturas/codigo_salida.png" target="_blank" rel="noopener"><img src="capturas/codigo_salida.png" alt="«Salida» y «Escenario» · Aviso si faltan gotas, victoria y «fin»" loading="lazy"></a><figcaption>«Salida» y «Escenario» · Aviso si faltan gotas, victoria y «fin»</figcaption></figure></div></section>
+    
+
+    <section class="block" id="evaluacion">
+      <div class="grid2">
+        <div class="card">
+          <h3>Evaluación</h3>
+          <ul class="clean"><li>Criterio 1: recorre el laberinto respetando paredes y explica con sus palabras cómo lo consigue (observación directa y ficha de recorrido).</li><li>Criterio 2: distingue las 5 gotas de los 3 residuos y justifica por qué estos restan vidas (ficha de clasificación y preguntas orales).</li><li>Criterio 3: identifica variables, condicionales y bucles en los bloques del proyecto y propone una mejora sencilla (rúbrica de 4 niveles y coevaluación por parejas).</li><li>Instrumentos: ficha de recorrido, ficha de clasificación, observación del juego y rúbrica de 4 niveles. La evaluación es formativa y no expone experiencias personales.</li><li>Concordancia: el tablero del laberinto es el caso práctico común; la salida con 5 gotas concreta la meta y los residuos permiten hablar de prevención ambiental.</li></ul>
+        </div>
+        <div class="card">
+          <h3>Atención a la diversidad</h3>
+          <ul class="clean"><li>Sin tiempo límite y con pasos de una celda; cada movimiento bloqueado se deshace y se puede reintentar.</li><li>Flechas direccionales y botón COMENZAR/OTRA VEZ grandes; contraste alto entre paredes oscuras y pasillos claros.</li><li>Reglas escritas en la portada y repetidas en voz alta en clase; se puede jugar en pareja alternando turnos.</li><li>Tres vidas permiten explorar sin miedo; el residuo reinicia en el inicio pero no reinicia las gotas ya recogidas.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="descargas">
+      <h2>Archivos del ejemplo</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Archivo</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><a href="docs/presentacion.pptx" download>presentacion.pptx</a></td><td>Presentación interactiva en PowerPoint (16:9, con índice y navegación clicable). Es la presentación oficial de la entrega.</td></tr>
+          <tr><td><a href="presentacion/">Versión web de la presentación</a></td><td>Previsualización web interactiva del ejemplo (se abre en el navegador).</td></tr>
+          <tr><td><a href="../juegos/E9/proyecto.sb3" download>proyecto.sb3</a></td><td>Proyecto Scratch 3 listo para abrir en Scratch o TurboWarp.</td></tr>
+          <tr><td><a href="https://turbowarp.org/?project_url=https%3A%2F%2Fmargandona.github.io%2Fexamen-programacion-robotica%2Fjuegos%2FE9%2Fproyecto.sb3&amp;fps=30" target="_blank" rel="noopener">Enlace TurboWarp</a></td><td>Reproductor público del proyecto sin instalación.</td></tr>
+          <tr><td><a href="docs/documento-entrega.docx" download>documento-entrega.docx</a></td><td>Documento de entrega (.docx)</td></tr><tr><td><a href="docs/presentacion.pptx" download>presentacion.pptx</a></td><td>Presentación PowerPoint interactiva (.pptx)</td></tr><tr><td><a href="docs/situacion-aprendizaje.md" download>situacion-aprendizaje.md</a></td><td>Situación de aprendizaje (.md)</td></tr><tr><td><a href="docs/explicacion-programacion.md" download>explicacion-programacion.md</a></td><td>Explicación de la programación (.md)</td></tr><tr><td><a href="docs/rubrica.md" download>rubrica.md</a></td><td>Rúbrica del modelo y de la SdA + checklist (.md)</td></tr>
+          <tr><td><a href="https://github.com/margandona/examen-programacion-robotica" target="_blank" rel="noopener">Repositorio</a></td><td>Fuente del sitio publicados en GitHub Pages.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><strong>Ejemplo resuelto de estudio</strong> · Variante de práctica de E1 · Modelo público 2025 · Asignatura «Programación y Robótica para Docentes». Material no oficial elaborado a partir de los modelos de examen de la carpeta de estudio.</p>
+    <p>SIMULACIÓN — no es evidencia de demanda. El panel de profesionales que revisó el catálogo es sintético y se usó solo para orientar decisiones de diseño.</p>
+    <p><a href="../">← Volver a todos los ejemplos</a> · <a href="../trabajos/">Trabajos previos del máster</a></p>
+  </footer>
+</div>
+</body>
+</html>

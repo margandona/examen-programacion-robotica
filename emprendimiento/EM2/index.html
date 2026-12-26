@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EM2 · Retos de Ciencias con herramientas digitales · Emprendimiento</title>
+<style>:root{--c:#C2410C;--c2:#431407}
+:root{--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#fff;--line:#d7e0ea;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:#0e5f7a}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topin{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:9px}
+.mark{background:var(--c);color:#fff;border-radius:9px;padding:4px 8px;font-size:.78rem}
+.top nav a{margin-left:12px;text-decoration:none;font-size:.88rem;color:var(--muted)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:34px 0 38px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 8px}
+.hero p{max-width:780px;margin:0;opacity:.94}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 11px;font-size:.78rem;margin:0 0 12px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:9px 15px;font-weight:800;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--c2);cursor:pointer}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn:hover{border-color:var(--c)}
+section{padding:24px 0}
+h2{font-family:Georgia,serif;color:var(--c2);font-size:clamp(1.35rem,2.5vw,1.95rem);margin:0 0 10px}
+h3{color:var(--c2);margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.excard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(16,24,40,.04)}
+.excard:hover{border-color:var(--c);transform:translateY(-1px)}
+.excard .thumb{aspect-ratio:16/10;background:#dfe9f2;overflow:hidden;position:relative}
+.excard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.excard .body{padding:14px 15px 16px}
+.eid{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.78rem}
+.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;color:var(--c);margin:0 0 4px}
+.excard h3{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 6px}
+.excard p{font-size:.88rem;color:var(--muted);margin:0 0 9px}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.meta li{background:#f1f6fa;border-radius:999px;padding:3px 8px}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 19px}
+.panel h2{font-size:1.35rem}
+.panel ul{margin:6px 0 0;padding-left:19px}
+.panel li{margin:4px 0;font-size:.9rem}
+.frame{width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:7px 10px;font-size:.78rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.84rem}
+th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+th{background:var(--c2);color:#fff}
+tr:nth-child(even) td{background:#f7fafc}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 11px}
+summary{font-weight:800;color:var(--c2);cursor:pointer}
+pre{white-space:pre-wrap;font:inherit;font-size:.84rem;margin:8px 0 0}
+.warn{background:#fef3c7;border:1px solid #f59e0b;color:#78350f;border-radius:12px;padding:10px 12px;font-size:.85rem;margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:var(--muted);font-size:.8rem}
+.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:10px 12px;font:12px/1.45 Consolas,monospace;overflow:auto}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.frame{height:430px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.top nav{display:none}.wrap{padding:0 15px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="topin">
+  <a class="brand" href="../../"><span class="mark">Examen</span><span>EM2</span></a>
+  <nav aria-label="Materias"><a href="../../emprendimiento/">Emprendimiento</a><a href="../../neurociencias/">Neurociencias</a></nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="--c:#C2410C;--c2:#431407"><div class="wrap">
+  <span class="tag">Modelo 2025 · código 10250404</span>
+  <h1>EM2 · Retos de Ciencias con herramientas digitales</h1>
+  <p>Respuesta al caso «Innovación Educativa a través de Herramientas Digitales»: un plan para elevar la motivación y la comprensión de los conceptos esenciales de Ciencias Naturales en 6.º de Primaria mediante retos cercanos, experimentación y creación digital. Incluye metas justificadas, plan y recursos digitales por fase, sistema de monitorización e impacto, reflexión y la presentación interactiva de la solución.</p>
+  <div class="actions"><a class="btn primary" href="docs/presentacion.pptx" download>Descarga presentación PowerPoint (.pptx)</a><a class="btn" href="producto/index.html">Abrir producto web interactivo</a><a class="btn" href="docs/documento-entrega.docx" download>Descargar documento Word</a><a class="btn" href="docs/producto.zip" download>Descargar producto (.zip)</a></div>
+</div></section>
+<section><div class="wrap">
+  
+  <div class="grid2">
+    <div class="panel">
+      <h2>Producto interactivo</h2>
+      <p class="note">La <b>presentación oficial</b> es <a href="docs/presentacion.pptx" download>presentacion.pptx</a> (PowerPoint interactivo). El producto web es la versión pública interactiva (<a href="producto/index.html">producto/index.html</a>, HTML + CSS + JS autocontenido).</p>
+      <iframe class="frame" src="producto/index.html" title="Producto interactivo EM2" loading="lazy"></iframe>
+    </div>
+    <div class="panel">
+      <h2>Datos del ejemplo</h2>
+      <ul>
+        <li><b>Materia:</b> Emprendimiento, Innovación y Creatividad Digital</li>
+        <li><b>Nivel:</b> 6.º de Educación Primaria (11-12 años)</li>
+        <li><b>Tema:</b> Emprendimiento educativo · Innovación con herramientas digitales · Ciencias Naturales</li>
+        <li><b>Producto:</b> presentacion</li>
+        <li><b>Elección:</b> Planteamiento único: caso de innovación educativa con herramientas digitales.</li>
+        <li><b>Enlace público:</b> <a href="https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM2/">https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM2/</a></li>
+      </ul>
+      <div class="actions"><a class="btn" href="docs/presentacion.pptx" download>presentacion.pptx</a><a class="btn" href="docs/README.md" download>README.md</a><a class="btn" href="docs/qa.md" download>qa.md</a></div>
+    </div>
+  </div>
+</section>
+<section><div class="wrap">
+  <h2>Qué pide el enunciado y cómo se cumple</h2>
+  <table><thead><tr><th>#</th><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead><tbody><tr><td>1</td><td>Resolver el caso siguiendo los pasos: selección de metas, planificación, desarrollo y monitorización, y presentación.</td><td>Cada paso se desarrolla en un apartado propio y en una sección de la presentación.</td><td>Apartados 1-3 y 5; secciones 2-6</td></tr><tr><td>2</td><td>Definir objetivos generales y específicos y justificar la elección según la problemática.</td><td>Objetivo general, cuatro específicos medibles y justificación en tres razones ligadas al diagnóstico.</td><td>Apartado 1; sección 2</td></tr><tr><td>3</td><td>Diseñar un plan de implementación detallado e identificar los recursos digitales y su función.</td><td>Unidad de ocho sesiones en cuatro fases con tabla de recursos y función explícita.</td><td>Apartado 2; tabla_docx; secciones 3-4</td></tr><tr><td>4</td><td>Describir el desarrollo en el aula y mecanismos para evaluar el impacto y realizar ajustes.</td><td>Rutinas de aula, tablero Kanban, tres capas de evaluación, panel de indicadores y registro de ajustes.</td><td>Apartado 3; secciones 5-6</td></tr><tr><td>5</td><td>Indicar herramientas para la evaluación, la gestión del aprendizaje y la medición del impacto.</td><td>Classroom/Moodle, Forms, Sheets y Padlet asignados a gestión, evaluación y medida del impacto.</td><td>Apartado 3; sección 4; tabla_docx</td></tr><tr><td>6</td><td>Incluir una reflexión sobre la resolución del caso y valorar la propuesta (máximo una página).</td><td>Reflexión crítica con fortalezas, riesgos, condiciones y valoración.</td><td>Apartado 4; sección 7</td></tr><tr><td>7</td><td>Presentar la solución en un formato visual digital atractivo con todos los aspectos clave.</td><td>Presentación interactiva en Genially de siete diapositivas con desplegables, línea de tiempo y datos.</td><td>Secciones 1-7; apartado 5</td></tr><tr><td>8</td><td>Enviar la URL pública, comprobarla sin sesión iniciada y adjuntar de 3 a 5 capturas del proceso.</td><td>Enlace en modo público verificado en incógnito y capturas de inicio, desarrollo y versión final.</td><td>Apartado 5; capturas_captions</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap">
+  <h2>Recorrido del producto</h2>
+  <div class="cards"><article class='panel'><p class='kicker'>1 · Contexto y reto</p><h3>🧩 Contexto y reto</h3><p>Un colegio urbano de 6.º de Primaria detecta baja motivación y una comprensión frágil de los conceptos básicos de Ciencias Naturales.</p><ul><li>Contexto: 6.º de Primaria, 24 alumnos por aula, Ciencias Naturales (seres vivos, materia y energía, salud y medioambiente).</li><li>Síntoma: el alumnado percibe la materia como abstracta, desconectada de su vida y con escaso valor de uso.</li><li>Causas: peso del libro de texto, actividades reproductivas y poca experimentación.</li><li>Reto: rediseñar una unidad con retos reales y herramientas digitales para subir motivación y comprensión.</li></ul></article><article class='panel'><p class='kicker'>2 · Selección de metas</p><h3>🎯 Selección de metas</h3><p>Un objetivo general y cuatro específicos, justificados en el diagnóstico y medibles con indicadores.</p><ul><li>General: mejorar la motivación y la comprensión de los conceptos esenciales de Ciencias Naturales mediante retos y herramientas digitales.</li><li>OE1: elevar la participación activa al menos al 80 % del grupo en las tareas de investigación y producción.</li><li>OE2: lograr que el 75 % del alumnado explique los conceptos clave con sus propias palabras en el producto final.</li><li>OE3: mejorar en 20 puntos la percepción de utilidad de la materia entre la encuesta inicial y la final.</li><li>OE4: desarrollar un uso crítico y responsable de las TIC, comprobable en la autoría y las licencias de los productos.</li></ul></article><article class='panel'><p class='kicker'>3 · Planificación del plan</p><h3>🗺️ Planificación del plan</h3><p>Una unidad de ocho sesiones organizada en cuatro fases: entender, investigar, crear y comunicar.</p><ul><li>Fase 1 (sesiones 1-2): reto inicial y activación de ideas previas con un formulario y una lluvia de ideas digital.</li><li>Fase 2 (sesiones 3-4): experimentación, medida y registro de datos en el laboratorio y con simulaciones.</li><li>Fase 3 (sesiones 5-6): creación en equipos de un producto digital que explique el concepto.</li><li>Fase 4 (sesiones 7-8): presentación, coevaluación entre equipos y cierre metacognitivo.</li></ul></article><article class='panel'><p class='kicker'>4 · Recursos digitales y su función</p><h3>🛠️ Recursos digitales y su función</h3><p>Cada herramienta cumple una función concreta; ninguna está para adornar.</p><ul><li>Google Classroom o Moodle: aula virtual con materiales, tareas, rúbricas y devoluciones.</li><li>Google Forms: encuesta inicial, controles formativos y encuesta final de percepción.</li><li>Padlet y Google Sheets: lluvia de ideas, tablero de equipo y registro de datos compartido.</li><li>Scratch y PhET: simulaciones para manipular variables y visualizar fenómenos.</li><li>Canva, Genially y Book Creator: producción del producto final del equipo.</li></ul></article><article class='panel'><p class='kicker'>5 · Desarrollo en el aula</p><h3>👩‍🏫 Desarrollo en el aula</h3><p>Implementación por fases con rutinas de equipo, tablero Kanban sencillo y revisión cada dos sesiones.</p><ul><li>Sesión 1: presentación del reto con un caso cercano y cuestionario diagnóstico.</li><li>Cada sesión: asamblea breve de objetivo, trabajo por equipos con roles y cierre de tres minutos.</li><li>Cada equipo lleva un tablero Kanban sencillo (pendiente, en curso, hecho) para autorregularse.</li><li>Cada dos sesiones, el docente revisa el panel de indicadores y ajusta el plan.</li><li>Producto final y exposición abierta a otras clases y familias.</li></ul></article><article class='panel'><p class='kicker'>6 · Monitorización, evaluación e impacto</p><h3>📊 Monitorización, evaluación e impacto</h3><p>Tres capas de evaluación —formativa, de producto y de impacto— con ajustes documentados.</p><ul><li>Formativa: cuestionarios breves en Forms, observación y retroalimentación escrita.</li><li>De producto: rúbrica analítica de precisión científica, explicación, autoría digital y cooperación.</li><li>De impacto: comparación de la encuesta inicial y la final, tasas de entrega y nivel de participación.</li><li>Ajustes documentados: registro de decisiones con qué se cambió, por qué y con qué resultado.</li><li>Triangulación con observación directa y entrevistas breves al alumnado.</li></ul></article><article class='panel'><p class='kicker'>7 · Reflexión final</p><h3>💭 Reflexión final</h3><p>Lo que puede funcionar, los riesgos y las condiciones para sostener la propuesta.</p><ul><li>La tecnología motiva al inicio; la motivación se sostiene si el reto es cercano y el alumno decide.</li><li>Riesgo de sobrecarga docente: se evita con plantillas, itinerarios ya probados y coordinación de ciclo.</li><li>Riesgo de uso decorativo: se evita asignando una función explícita a cada recurso y exigiendo un producto.</li><li>Condiciones: plan de acogida digital, evaluación del impacto por ciclo y sostenibilidad en el tiempo.</li></ul></article></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Capturas de pantalla</h2>
+  <div class="gallery"><figure class="shot"><img src="capturas/EM2_01_inicio.png" alt="Portada de la presentación con el título, el reto de 6.º de Primaria y el índice clicable." loading="lazy"><figcaption>Portada de la presentación con el título, el reto de 6.º de Primaria y el índice clicable.</figcaption></figure><figure class="shot"><img src="capturas/EM2_02_desarrollo.png" alt="Diapositivas de metas, plan por fases y tabla de recursos digitales con su función." loading="lazy"><figcaption>Diapositivas de metas, plan por fases y tabla de recursos digitales con su función.</figcaption></figure><figure class="shot"><img src="capturas/EM2_03_interaccion.png" alt="Panel de monitorización con los indicadores y el tablero Kanban del equipo." loading="lazy"><figcaption>Panel de monitorización con los indicadores y el tablero Kanban del equipo.</figcaption></figure><figure class="shot"><img src="capturas/EM2_04_cierre.png" alt="Diapositiva de reflexión con fortalezas, riesgos y condiciones, y cierre con fuentes." loading="lazy"><figcaption>Diapositiva de reflexión con fortalezas, riesgos y condiciones, y cierre con fuentes.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Documentación</h2>
+  <div class="panel">
+    <details open><summary>Ficha del enunciado</summary><pre># EM2 · Retos de Ciencias con herramientas digitales — ficha del enunciado
+
+| | |
+|---|---|
+| **Modelo** | Modelo 2025 · código 10250404 |
+| **Fuente** | `Emprendimiento/Exámenes ejemplos/EM2_modelo-2025_10250404.pdf` |
+| **Convocatoria** | Marzo 2025 |
+| **Tema** | Emprendimiento educativo · Innovación con herramientas digitales · Ciencias Naturales |
+| **Nivel** | 6.º de Educación Primaria (11-12 años) |
+| **Origen** | oficial |
+| **Elección** | Planteamiento único: caso de innovación educativa con herramientas digitales. |
+| **Página pública** | https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM2/ |
+| **Producto interactivo** | https://margandona.github.io/examen-programacion-robotica/emprendimiento/EM2/producto/index.html |
+
+## Resumen del modelo
+
+Respuesta al caso «Innovación Educativa a través de Herramientas Digitales»: un plan para elevar la motivación y la comprensión de los conceptos esenciales de Ciencias Naturales en 6.º de Primaria mediante retos cercanos, experimentación y creación digital. Incluye metas justificadas, plan y recursos digitales por fase, sistema de monitorización e impacto, reflexión y la presentación interactiva de la solución.
+
+## Qué pide el enunciado y cómo se cumple
+
+| # | Requisito del enunciado | Cómo se cumple | Evidencia |
+|---|---|---|---|
+| 1 | Resolver el caso siguiendo los pasos: selección de metas, planificación, desarrollo y monitorización, y presentación. | Cada paso se desarrolla en un apartado propio y en una sección de la presentación. | Apartados 1-3 y 5; secciones 2-6 |
+| 2 | Definir objetivos generales y específicos y justificar la elección según la problemática. | Objetivo general, cuatro específicos medibles y justificación en tres razones ligadas al diagnóstico. | Apartado 1; sección 2 |
+| 3 | Diseñar un plan de implementación detallado e identificar los recursos digitales y su función. | Unidad de ocho sesiones en cuatro fases con tabla de recursos y función explícita. | Apartado 2; tabla_docx; secciones 3-4 |
+| 4 | Describir el desarrollo en el aula y mecanismos para evaluar el impacto y realizar ajustes. | Rutinas de aula, tablero Kanban, tres capas de evaluación, panel de indicadores y registro de ajustes. | Apartado 3; secciones 5-6 |
+| 5 | Indicar herramientas para la evaluación, la gestión del aprendizaje y la medición del impacto. | Classroom/Moodle, Forms, Sheets y Padlet asignados a gestión, evaluación y medida del impacto. | Apartado 3; sección 4; tabla_docx |
+| 6 | Incluir una reflexión sobre la resolución del caso y valorar la propuesta (máximo una página). | Reflexión crítica con fortalezas, riesgos, condiciones y valoración. | Apartado 4; sección 7 |
+| 7 | Presentar la solución en un formato visual digital atractivo con todos los aspectos clave. | Presentación interactiva en Genially de siete diapositivas con desplegables, línea de tiempo y datos. | Secciones 1-7; apartado 5 |
+| 8 | Enviar la URL pública, comprobarla sin sesión iniciada y adjuntar de 3 a 5 capturas del proceso. | Enlace en modo público verificado en incógnito y capturas de inicio, desarrollo y versión final. | Apartado 5; capturas_captions |
+
+## Entregables formales
+
+- **Presentación PowerPoint interactiva:** `entrega/presentacion.pptx` (16:9; índice, secciones, datos, quiz/respuestas y enlace con QR).
+- **Producto web interactivo:** `entrega/presentacion-interactiva/index.html` — presentación interactiva.
+- **Enlace público:** `entrega/enlace.txt` y la página pública del ejemplo.
+- **Capturas de pantalla:** 4 capturas reales en `entrega/capturas/`.
+- **Documento:** `entrega/documento-entrega.docx` — respuesta escrita y reflexión.
+- **Copia del producto:** `entrega/producto.zip`.
+
+## Lectura del enunciado e interpretaciones
+
+- **Elección:** Planteamiento único: caso de innovación educativa con herramientas digitales. El PDF contiene un único planteamiento y exige resolverlo siguiendo cuatro pasos (metas, planificación, desarrollo y monitorización, y presentación) más una reflexión. Se elige un contexto de 6.º de Primaria en Ciencias Naturales porque permite concretar el problema de baja motivación con retos experimentales y recursos digitales accesibles.
+- **Producto interactivo:** se elige presentación interactiva con recursos propios (esquema visual, gráfico de datos, audio-resumen, tarjetas/nodos ampliables y comprobación rápida), sin depender de herramientas externas de pago.
+- **Privacidad:** no se reproducen datos personales ni respuestas de alumnos que aparezcan en los PDFs fuente; la respuesta es original.
+- **Capturas:** se aportan 4 capturas reales del producto en estados de inicio, desarrollo, interacción y cierre (el enunciado suele pedir entre 3 y 5).
+- **Originalidad:** los textos, esquemas y gráficos son de elaboración propia; las fuentes metodológicas se citan solo si son reales y comprobables.
+
+## Ver también
+
+- README.md · idea.md · rubrica.md · situacion-aprendizaje.md · explicacion-producto.md · qa.md
+</pre></details>
+    <details><summary>Explicación del producto</summary><pre># EM2 · Retos de Ciencias con herramientas digitales — explicación del producto
+
+## Tipo de producto
+
+presentación interactiva interactivo y autocontenido: `entrega/presentacion-interactiva/index.html` (HTML + CSS + JavaScript en un solo archivo, sin CDN ni dependencias externas). Incluye estilos de impresión para papel.
+
+## Cómo se usa
+
+1. Abre `index.html` (o el enlace público) y recorre la portada, el recorrido y los bloques.
+2. Interactúa con tarjetas, nodos o diapositivas; cada interacción muestra el detalle.
+3. Consulta el esquema visual y el gráfico de datos.
+4. Pulsa **Audio-resumen** para escuchar la idea principal con la voz del navegador.
+5. Responde la **comprobación rápida** y comprueba la corrección y la explicación.
+6. Pulsa **Imprimir** para obtener una versión en papel con todo el contenido desplegado.
+
+## Estructura y correspondencia con el enunciado
+
+- **1 · Contexto y reto:** Un colegio urbano de 6.º de Primaria detecta baja motivación y una comprensión frágil de los conceptos básicos de Ciencias Naturales.
+  - Contexto: 6.º de Primaria, 24 alumnos por aula, Ciencias Naturales (seres vivos, materia y energía, salud y medioambiente).
+  - Síntoma: el alumnado percibe la materia como abstracta, desconectada de su vida y con escaso valor de uso.
+  - Causas: peso del libro de texto, actividades reproductivas y poca experimentación.
+  - Reto: rediseñar una unidad con retos reales y herramientas digitales para subir motivación y comprensión.
+- **2 · Selección de metas:** Un objetivo general y cuatro específicos, justificados en el diagnóstico y medibles con indicadores.
+  - General: mejorar la motivación y la comprensión de los conceptos esenciales de Ciencias Naturales mediante retos y herramientas digitales.
+  - OE1: elevar la participación activa al menos al 80 % del grupo en las tareas de investigación y producción.
+  - OE2: lograr que el 75 % del alumnado explique los conceptos clave con sus propias palabras en el producto final.
+  - OE3: mejorar en 20 puntos la percepción de utilidad de la materia entre la encuesta inicial y la final.
+  - OE4: desarrollar un uso crítico y responsable de las TIC, comprobable en la autoría y las licencias de los productos.
+- **3 · Planificación del plan:** Una unidad de ocho sesiones organizada en cuatro fases: entender, investigar, crear y comunicar.
+  - Fase 1 (sesiones 1-2): reto inicial y activación de ideas previas con un formulario y una lluvia de ideas digital.
+  - Fase 2 (sesiones 3-4): experimentación, medida y registro de datos en el laboratorio y con simulaciones.
+  - Fase 3 (sesiones 5-6): creación en equipos de un producto digital que explique el concepto.
+  - Fase 4 (sesiones 7-8): presentación, coevaluación entre equipos y cierre metacognitivo.
+- **4 · Recursos digitales y su función:** Cada herramienta cumple una función concreta; ninguna está para adornar.
+  - Google Classroom o Moodle: aula virtual con materiales, tareas, rúbricas y devoluciones.
+  - Google Forms: encuesta inicial, controles formativos y encuesta final de percepción.
+  - Padlet y Google Sheets: lluvia de ideas, tablero de equipo y registro de datos compartido.
+  - Scratch y PhET: simulaciones para manipular variables y visualizar fenómenos.
+  - Canva, Genially y Book Creator: producción del producto final del equipo.
+- **5 · Desarrollo en el aula:** Implementación por fases con rutinas de equipo, tablero Kanban sencillo y revisión cada dos sesiones.
+  - Sesión 1: presentación del reto con un caso cercano y cuestionario diagnóstico.
+  - Cada sesión: asamblea breve de objetivo, trabajo por equipos con roles y cierre de tres minutos.
+  - Cada equipo lleva un tablero Kanban sencillo (pendiente, en curso, hecho) para autorregularse.
+  - Cada dos sesiones, el docente revisa el panel de indicadores y ajusta el plan.
+  - Producto final y exposición abierta a otras clases y familias.
+- **6 · Monitorización, evaluación e impacto:** Tres capas de evaluación —formativa, de producto y de impacto— con ajustes documentados.
+  - Formativa: cuestionarios breves en Forms, observación y retroalimentación escrita.
+  - De producto: rúbrica analítica de precisión científica, explicación, autoría digital y cooperación.
+  - De impacto: comparación de la encuesta inicial y la final, tasas de entrega y nivel de participación.
+  - Ajustes documentados: registro de decisiones con qué se cambió, por qué y con qué resultado.
+  - Triangulación con observación directa y entrevistas breves al alumnado.
+- **7 · Reflexión final:** Lo que puede funcionar, los riesgos y las condiciones para sostener la propuesta.
+  - La tecnología motiva al inicio; la motivación se sostiene si el reto es cercano y el alumno decide.
+  - Riesgo de sobrecarga docente: se evita con plantillas, itinerarios ya probados y coordinación de ciclo.
+  - Riesgo de uso decorativo: se evita asignando una función explícita a cada recurso y exigiendo un producto.
+  - Condiciones: plan de acogida digital, evaluación del impacto por ciclo y sostenibilidad en el tiempo.
+
+## Recursos interactivos
+
+- Navegación con scrollspy y enlaces internos.
+- Tarjetas, nodos, diapositivas o pestañas según el tipo de producto.
+- Esquema visual en SVG/CSS y gráfico de datos SVG.
+- Audio-resumen (Web Speech API).
+- Comprobación rápida (quiz con corrección y puntuación).
+- Botón de impresión con CSS de impresión.
+
+## Capturas
+
+Ver `entrega/capturas/EM2_01_inicio.png` … `EM2_04_cierre.png` y la página de capturas del documento Word.
+</pre></details>
+    <details><summary>Rúbrica y checklist</summary><pre># EM2 · Retos de Ciencias con herramientas digitales — rúbrica y checklist
+
+## Rúbrica del modelo
+
+El modelo asigna 10 puntos al conjunto y no reparte necesariamente puntos por cada requisito. Se enumeran todos los criterios con su evidencia.
+
+| # | Criterio del modelo | Evidencia | ¿Cumple? |
+|---|---|---|---|
+| 1 | Resolver el caso siguiendo los pasos: selección de metas, planificación, desarrollo y monitorización, y presentación. | Apartados 1-3 y 5; secciones 2-6 | Sí |
+| 2 | Definir objetivos generales y específicos y justificar la elección según la problemática. | Apartado 1; sección 2 | Sí |
+| 3 | Diseñar un plan de implementación detallado e identificar los recursos digitales y su función. | Apartado 2; tabla_docx; secciones 3-4 | Sí |
+| 4 | Describir el desarrollo en el aula y mecanismos para evaluar el impacto y realizar ajustes. | Apartado 3; secciones 5-6 | Sí |
+| 5 | Indicar herramientas para la evaluación, la gestión del aprendizaje y la medición del impacto. | Apartado 3; sección 4; tabla_docx | Sí |
+| 6 | Incluir una reflexión sobre la resolución del caso y valorar la propuesta (máximo una página). | Apartado 4; sección 7 | Sí |
+| 7 | Presentar la solución en un formato visual digital atractivo con todos los aspectos clave. | Secciones 1-7; apartado 5 | Sí |
+| 8 | Enviar la URL pública, comprobarla sin sesión iniciada y adjuntar de 3 a 5 capturas del proceso. | Apartado 5; capturas_captions | Sí |
+
+## Rúbrica de la situación de aprendizaje (4 niveles)
+
+| Criterio (peso) | 4 · Avanzado | 3 · Logrado | 2 · En desarrollo | 1 · Inicial |
+|---|---|---|---|---|
+| C1. Calidad del diagnóstico y de las metas (35 %) | Avanzado: conecta el diagnóstico con un objetivo general y específicos medibles, justificados y coherentes con el marco competencial. | Logrado: formula metas claras y justificadas, aunque algún indicador queda poco definido. | En desarrollo: objetivos genéricos, escasamente justificados o sin relación clara con el caso. | Inicial: no formula metas o no las vincula al problema planteado. |
+| C2. Planificación, recursos digitales y monitorización (40 %) | Avanzado: plan detallado por fases, recursos con función explícita, evaluación en tres capas y ajustes documentados con indicadores. | Logrado: plan completo y coherente, con evaluación de impacto y algún ajuste previsto. | En desarrollo: plan esquemático; los recursos o la monitorización no se justifican. | Inicial: no hay plan operativo ni mecanismos de evaluación y ajuste. |
+| C3. Reflexión, presentación y comunicación (25 %) | Avanzado: reflexión crítica con fortalezas, riesgos y condiciones; presentación visual e interactiva impecable. | Logrado: reflexión correcta y presentación clara con los elementos clave. | En desarrollo: reflexión superficial o presentación incompleta o poco cuidada. | Inicial: reflexión ausente o presentación que no recoge la solución. |
+
+Escala: 4 = Avanzado · 3 = Logrado · 2 = En desarrollo · 1 = Inicial. Nivel 3 = criterio tal como se enuncia; el 4 exige ampliar o transferir.
+
+## Checklist de entrega
+
+- [x] `entrega/presentacion.pptx` validado, exportado con PowerPoint real y con navegación interactiva.
+- [x] Producto web interactivo publicado con URL pública (HTTP 200, sin registro).
+- [x] Capturas de pantalla: 4 capturas reales (inicio, desarrollo, interacción y cierre).
+- [x] Documento de entrega con enlaces al comienzo (incluida la presentación PowerPoint) y respuesta escrita.
+- [x] Producto comprimido en `entrega/producto.zip`.
+- [x] Enlaces al comienzo del documento y en `entrega/enlace.txt`.
+- [x] Sin datos personales de terceros ni texto copiado de los PDFs fuente.
+- [x] QA real en navegador (Playwright) documentado en qa.md.
+</pre></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Material de estudio no oficial · Ejemplos originales a partir de enunciados UNIR · <a href="../../">Volver al inicio</a> · <a href="https://github.com/margandona/examen-programacion-robotica" rel="noopener">Repositorio</a></div></footer>
+</body>
+</html>

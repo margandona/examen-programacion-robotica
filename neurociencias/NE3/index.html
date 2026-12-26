@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NE3 · Neuromitos en educación · Neurociencias</title>
+<style>:root{--c:#DC2626;--c2:#7F1D1D}
+:root{--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#fff;--line:#d7e0ea;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:#0e5f7a}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topin{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:9px}
+.mark{background:var(--c);color:#fff;border-radius:9px;padding:4px 8px;font-size:.78rem}
+.top nav a{margin-left:12px;text-decoration:none;font-size:.88rem;color:var(--muted)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:34px 0 38px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 8px}
+.hero p{max-width:780px;margin:0;opacity:.94}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 11px;font-size:.78rem;margin:0 0 12px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:9px 15px;font-weight:800;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--c2);cursor:pointer}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn:hover{border-color:var(--c)}
+section{padding:24px 0}
+h2{font-family:Georgia,serif;color:var(--c2);font-size:clamp(1.35rem,2.5vw,1.95rem);margin:0 0 10px}
+h3{color:var(--c2);margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.excard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(16,24,40,.04)}
+.excard:hover{border-color:var(--c);transform:translateY(-1px)}
+.excard .thumb{aspect-ratio:16/10;background:#dfe9f2;overflow:hidden;position:relative}
+.excard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.excard .body{padding:14px 15px 16px}
+.eid{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.78rem}
+.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;color:var(--c);margin:0 0 4px}
+.excard h3{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 6px}
+.excard p{font-size:.88rem;color:var(--muted);margin:0 0 9px}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.meta li{background:#f1f6fa;border-radius:999px;padding:3px 8px}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 19px}
+.panel h2{font-size:1.35rem}
+.panel ul{margin:6px 0 0;padding-left:19px}
+.panel li{margin:4px 0;font-size:.9rem}
+.frame{width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:7px 10px;font-size:.78rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.84rem}
+th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+th{background:var(--c2);color:#fff}
+tr:nth-child(even) td{background:#f7fafc}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 11px}
+summary{font-weight:800;color:var(--c2);cursor:pointer}
+pre{white-space:pre-wrap;font:inherit;font-size:.84rem;margin:8px 0 0}
+.warn{background:#fef3c7;border:1px solid #f59e0b;color:#78350f;border-radius:12px;padding:10px 12px;font-size:.85rem;margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:var(--muted);font-size:.8rem}
+.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:10px 12px;font:12px/1.45 Consolas,monospace;overflow:auto}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.frame{height:430px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.top nav{display:none}.wrap{padding:0 15px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="topin">
+  <a class="brand" href="../../"><span class="mark">Examen</span><span>NE3</span></a>
+  <nav aria-label="Materias"><a href="../../emprendimiento/">Emprendimiento</a><a href="../../neurociencias/">Neurociencias</a></nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="--c:#DC2626;--c2:#7F1D1D"><div class="wrap">
+  <span class="tag">Modelo D 2022 · código 10085264</span>
+  <h1>NE3 · Neuromitos en educación</h1>
+  <p>Mapa mental que identifica y explica cinco neuromitos frecuentes en educación, asigna un recurso tecnológico idóneo a cada uno y diseña el taller «Cazadores de neuromitos» con justificación de cada elección.</p>
+  <div class="actions"><a class="btn primary" href="docs/presentacion.pptx" download>Descarga presentación PowerPoint (.pptx)</a><a class="btn" href="producto/index.html">Abrir producto web interactivo</a><a class="btn" href="docs/documento-entrega.docx" download>Descargar documento Word</a><a class="btn" href="docs/producto.zip" download>Descargar producto (.zip)</a></div>
+</div></section>
+<section><div class="wrap">
+  
+  <div class="grid2">
+    <div class="panel">
+      <h2>Producto interactivo</h2>
+      <p class="note">La <b>presentación oficial</b> es <a href="docs/presentacion.pptx" download>presentacion.pptx</a> (PowerPoint interactivo). El producto web es la versión pública interactiva (<a href="producto/index.html">producto/index.html</a>, HTML + CSS + JS autocontenido).</p>
+      <iframe class="frame" src="producto/index.html" title="Producto interactivo NE3" loading="lazy"></iframe>
+    </div>
+    <div class="panel">
+      <h2>Datos del ejemplo</h2>
+      <ul>
+        <li><b>Materia:</b> Neurociencia en el Ámbito Educativo y las TIC</li>
+        <li><b>Nivel:</b> Formación docente (claustro de Secundaria) con proyección al aula</li>
+        <li><b>Tema:</b> Neuromitos · Alfabetización neuroeducativa y TIC</li>
+        <li><b>Producto:</b> mapa_mental</li>
+        <li><b>Elección:</b> Planteamiento 1 de 2: mapa mental sobre los neuromitos más extendidos en educación, con una actividad y un recurso tecnológico idóneo por neuromito.</li>
+        <li><b>Enlace público:</b> <a href="https://margandona.github.io/examen-programacion-robotica/neurociencias/NE3/">https://margandona.github.io/examen-programacion-robotica/neurociencias/NE3/</a></li>
+      </ul>
+      <div class="actions"><a class="btn" href="docs/presentacion.pptx" download>presentacion.pptx</a><a class="btn" href="docs/README.md" download>README.md</a><a class="btn" href="docs/qa.md" download>qa.md</a></div>
+    </div>
+  </div>
+</section>
+<section><div class="wrap">
+  <h2>Qué pide el enunciado y cómo se cumple</h2>
+  <table><thead><tr><th>#</th><th>Requisito</th><th>Cómo se cumple</th><th>Evidencia</th></tr></thead><tbody><tr><td>1</td><td>Elaborar un mapa mental para identificar y explicar los neuromitos más extendidos en el ámbito educativo.</td><td>Mapa mental con nodo central y cinco ramas, una por neuromito, con mito, evidencia, consecuencia y recurso.</td><td>Producto: mapa mental, secciones 1-6; apartado 2.</td></tr><tr><td>2</td><td>Desarrollar una actividad donde expliques los neuromitos.</td><td>Taller «Cazadores de neuromitos» de 90 minutos con encuesta inicial, cinco estaciones y cierre comparativo.</td><td>Sección 7 y apartado 3.</td></tr><tr><td>3</td><td>Elegir los recursos tecnológicos idóneos para trabajar cada uno de ellos.</td><td>Se asigna un recurso distinto a cada neuromito: Edpuzzle, Genially, Google Forms, Padlet y línea temporal interactiva.</td><td>Tabla y secciones 2-6.</td></tr><tr><td>4</td><td>Justificar la elección de cada recurso.</td><td>Cada rama y el apartado 4 explican por qué el recurso favorece el análisis crítico del mito.</td><td>Puntos «Justificación» y apartado 4.</td></tr><tr><td>5</td><td>Usar una herramienta web para el mapa y ofrecer un enlace público.</td><td>El mapa se diseña para publicación web con enlace abierto, comprobado en navegación privada.</td><td>Sección 7 y capturas 01-04.</td></tr><tr><td>6</td><td>Incluir interactividad con varios recursos distintos.</td><td>El mapa integra vídeo, imagen interactiva, cuestionario, muro colaborativo y línea temporal.</td><td>Secciones 2-6.</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap">
+  <h2>Recorrido del producto</h2>
+  <div class="cards"><article class='panel'><p class='kicker'>1 · Qué es un neuromito y por qué persiste</p><h3>🧩 Qué es un neuromito y por qué persiste</h3><p>Un neuromito es una afirmación plausible sobre el cerebro que no se sostiene en la evidencia educativa.</p><ul><li>Definición: explicación popular o simplificada de la neurociencia que se traslada a la educación sin apoyo empírico (Howard-Jones, 2014).</li><li>Persisten porque son intuitivos, fáciles de repetir y encajan con prácticas conocidas.</li><li>Riesgo: sustituyen decisiones basadas en evidencia por recetas, etiquetas o diagnósticos improvisados.</li><li>Prevalencia: una parte relevante del profesorado suscribe varios de estos mitos (Dekker et al., 2012).</li></ul></article><article class='panel'><p class='kicker'>2 · Mito 1: «Solo usamos el 10 % del cerebro»</p><h3>💡 Mito 1: «Solo usamos el 10 % del cerebro»</h3><p>Ni existe un 90 % dormido ni el cerebro se enciende por partes: trabaja con redes distribuidas.</p><ul><li>El mito: gran parte del cerebro estaría inactivo y podría entrenarse hasta el 100 %.</li><li>La evidencia: la neuroimagen muestra actividad distribuida en redes coordinadas; el cerebro consume en torno al 20 % de la energía del organismo.</li><li>Consecuencia: promesas comerciales de «gimnasios cerebrales» y falsas esperanzas.</li><li>Recurso TIC idóneo: Edpuzzle con un vídeo breve validado y preguntas incrustadas.</li><li>Justificación: el vídeo segmentado obliga a procesar activamente y contrapone la imagen visual al mito.</li></ul></article><article class='panel'><p class='kicker'>3 · Mito 2: «Cada hemisferio hace una cosa»</p><h3>🧠 Mito 2: «Cada hemisferio hace una cosa»</h3><p>Hay especialización hemisférica, pero las tareas complejas reclutan ambos hemisferios.</p><ul><li>El mito: personas de «hemisferio izquierdo» lógicas y de «hemisferio derecho» creativas.</li><li>La evidencia: existe especialización para algunas funciones, pero las tareas complejas requieren ambos hemisferios conectados por el cuerpo calloso.</li><li>Consecuencia: etiquetar al alumnado y justificar un supuesto tipo de aprendizaje.</li><li>Recurso TIC idóneo: Genially con una imagen interactiva del cerebro y puntos calientes.</li><li>Justificación: explorar la imagen por capas muestra que una misma tarea activa redes amplias.</li></ul></article><article class='panel'><p class='kicker'>4 · Mito 3: «Cada alumno tiene un estilo de aprendizaje»</p><h3>🎨 Mito 3: «Cada alumno tiene un estilo de aprendizaje»</h3><p>La hipótesis de emparejar la enseñanza con el supuesto estilo del alumno no resiste la evidencia.</p><ul><li>El mito: enseñar en formato visual, auditivo o kinestésico según la etiqueta del alumno mejora el rendimiento.</li><li>La evidencia: la hipótesis de emparejamiento no supera las pruebas disponibles (Pashler et al., 2008; Kirschner, 2017).</li><li>Alternativa: representaciones múltiples, elegir el formato según la tarea y tratar el estilo como preferencia modesta (Willingham, Hughes y Dobolyi, 2015).</li><li>Recurso TIC idóneo: Google Forms con un cuestionario «mito o evidencia» y feedback automático.</li><li>Justificación: cada respuesta devuelve una explicación inmediata y el docente obtiene un mapa de las concepciones del grupo.</li></ul></article><article class='panel'><p class='kicker'>5 · Mito 4: «La gimnasia cerebral transfiere a todo»</p><h3>🎮 Mito 4: «La gimnasia cerebral transfiere a todo»</h3><p>Entrenar una aplicación mejora lo entrenado, pero la transferencia a otras habilidades no está demostrada.</p><ul><li>El mito: entrenar una aplicación o juego mental mejora la inteligencia general y el rendimiento escolar.</li><li>La evidencia: los entrenamientos memorísticos mejoran la tarea entrenada, pero la transferencia lejana es escasa o no demostrada (Simons et al., 2016).</li><li>Alternativa: invertir el tiempo en contenido académico, práctica de recuperación y feedback de calidad.</li><li>Recurso TIC idóneo: Padlet con un muro colaborativo donde los equipos clasifican afirmaciones y añaden fuentes.</li><li>Justificación: el muro hace visible el razonamiento del grupo y permite revisarlo y mejorarlo.</li></ul></article><article class='panel'><p class='kicker'>6 · Mito 5: «Si no se aprende en la ventana, se cierra»</p><h3>⏳ Mito 5: «Si no se aprende en la ventana, se cierra»</h3><p>Existen periodos sensibles, pero la plasticidad y el aprendizaje continúan toda la vida.</p><ul><li>El mito: hay ventanas breves y cerradas para todo aprendizaje y, después, ya no habría oportunidad.</li><li>La evidencia: hay periodos sensibles en funciones como la visión o el lenguaje, pero el cerebro conserva plasticidad y la escolarización potencia el aprendizaje a lo largo de la vida (OECD, 2002).</li><li>Consecuencia: ansiedad en las familias y desinterés por la estimulación temprana o tardía.</li><li>Recurso TIC idóneo: línea temporal interactiva en Genially que compara hitos del desarrollo con aprendizajes posteriores.</li><li>Justificación: la línea sitúa evidencias concretas, de los primeros años a la vida adulta, y desactiva la idea de ventana cerrada.</li></ul></article><article class='panel'><p class='kicker'>7 · Taller «Cazadores de neuromitos»</p><h3>🕵️ Taller «Cazadores de neuromitos»</h3><p>Sesión de 90 minutos para el claustro con cinco estaciones rotativas, una por neuromito, cada una con su recurso digital.</p><ul><li>Inicio (15 min): encuesta anónima en Mentimeter sobre las cinco afirmaciones para activar conocimientos previos.</li><li>Cinco estaciones rotativas (75 min, 15 min cada una, un 20 % del taller): cada equipo contrasta el mito, usa su recurso TIC y redacta una ficha «mito / evidencia / alternativa en el aula».</li><li>Cierre: segunda ronda en Mentimeter para comparar creencias y acuerdos de centro en un documento compartido.</li><li>Evaluación: rúbrica de análisis crítico, uso de fuentes y propuesta alternativa.</li><li>Recursos por neuromito: Edpuzzle, Genially, Google Forms, Padlet y línea temporal interactiva.</li></ul></article></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Capturas de pantalla</h2>
+  <div class="gallery"><figure class="shot"><img src="capturas/NE3_01_inicio.png" alt="Nodo central del mapa con la pregunta «¿enseñamos con mitos?» y las cinco ramas." loading="lazy"><figcaption>Nodo central del mapa con la pregunta «¿enseñamos con mitos?» y las cinco ramas.</figcaption></figure><figure class="shot"><img src="capturas/NE3_02_desarrollo.png" alt="Rama desplegada con el mito, la evidencia, la consecuencia y el recurso TIC asignado." loading="lazy"><figcaption>Rama desplegada con el mito, la evidencia, la consecuencia y el recurso TIC asignado.</figcaption></figure><figure class="shot"><img src="capturas/NE3_03_interaccion.png" alt="Imagen interactiva de Genially con puntos calientes y cuestionario de Google Forms." loading="lazy"><figcaption>Imagen interactiva de Genially con puntos calientes y cuestionario de Google Forms.</figcaption></figure><figure class="shot"><img src="capturas/NE3_04_cierre.png" alt="Vista del taller con las cinco estaciones y la ficha «mito / evidencia / alternativa»." loading="lazy"><figcaption>Vista del taller con las cinco estaciones y la ficha «mito / evidencia / alternativa».</figcaption></figure></div>
+</div></section>
+<section><div class="wrap">
+  <h2>Documentación</h2>
+  <div class="panel">
+    <details open><summary>Ficha del enunciado</summary><pre># NE3 · Neuromitos en educación — ficha del enunciado
+
+| | |
+|---|---|
+| **Modelo** | Modelo D 2022 · código 10085264 |
+| **Fuente** | `Neuro/Exámenes ejemplos/NE3_modelo-d-2022_10085264.pdf` |
+| **Convocatoria** | Ordinaria 2022 |
+| **Tema** | Neuromitos · Alfabetización neuroeducativa y TIC |
+| **Nivel** | Formación docente (claustro de Secundaria) con proyección al aula |
+| **Origen** | oficial |
+| **Elección** | Planteamiento 1 de 2: mapa mental sobre los neuromitos más extendidos en educación, con una actividad y un recurso tecnológico idóneo por neuromito. |
+| **Página pública** | https://margandona.github.io/examen-programacion-robotica/neurociencias/NE3/ |
+| **Producto interactivo** | https://margandona.github.io/examen-programacion-robotica/neurociencias/NE3/producto/index.html |
+
+## Resumen del modelo
+
+Mapa mental que identifica y explica cinco neuromitos frecuentes en educación, asigna un recurso tecnológico idóneo a cada uno y diseña el taller «Cazadores de neuromitos» con justificación de cada elección.
+
+## Qué pide el enunciado y cómo se cumple
+
+| # | Requisito del enunciado | Cómo se cumple | Evidencia |
+|---|---|---|---|
+| 1 | Elaborar un mapa mental para identificar y explicar los neuromitos más extendidos en el ámbito educativo. | Mapa mental con nodo central y cinco ramas, una por neuromito, con mito, evidencia, consecuencia y recurso. | Producto: mapa mental, secciones 1-6; apartado 2. |
+| 2 | Desarrollar una actividad donde expliques los neuromitos. | Taller «Cazadores de neuromitos» de 90 minutos con encuesta inicial, cinco estaciones y cierre comparativo. | Sección 7 y apartado 3. |
+| 3 | Elegir los recursos tecnológicos idóneos para trabajar cada uno de ellos. | Se asigna un recurso distinto a cada neuromito: Edpuzzle, Genially, Google Forms, Padlet y línea temporal interactiva. | Tabla y secciones 2-6. |
+| 4 | Justificar la elección de cada recurso. | Cada rama y el apartado 4 explican por qué el recurso favorece el análisis crítico del mito. | Puntos «Justificación» y apartado 4. |
+| 5 | Usar una herramienta web para el mapa y ofrecer un enlace público. | El mapa se diseña para publicación web con enlace abierto, comprobado en navegación privada. | Sección 7 y capturas 01-04. |
+| 6 | Incluir interactividad con varios recursos distintos. | El mapa integra vídeo, imagen interactiva, cuestionario, muro colaborativo y línea temporal. | Secciones 2-6. |
+
+## Entregables formales
+
+- **Presentación PowerPoint interactiva:** `entrega/presentacion.pptx` (16:9; índice, secciones, datos, quiz/respuestas y enlace con QR).
+- **Producto web interactivo:** `entrega/presentacion-interactiva/index.html` — mapa mental interactivo.
+- **Enlace público:** `entrega/enlace.txt` y la página pública del ejemplo.
+- **Capturas de pantalla:** 4 capturas reales en `entrega/capturas/`.
+- **Documento:** `entrega/documento-entrega.docx` — respuesta escrita y reflexión.
+- **Copia del producto:** `entrega/producto.zip`.
+
+## Lectura del enunciado e interpretaciones
+
+- **Elección:** Planteamiento 1 de 2: mapa mental sobre los neuromitos más extendidos en educación, con una actividad y un recurso tecnológico idóneo por neuromito. Abordar los neuromitos desde un mapa mental permite desmontar cada creencia con evidencia y asociarle un recurso digital concreto para trabajarla en la formación docente.
+- **Producto interactivo:** se elige mapa mental interactivo con recursos propios (esquema visual, gráfico de datos, audio-resumen, tarjetas/nodos ampliables y comprobación rápida), sin depender de herramientas externas de pago.
+- **Privacidad:** no se reproducen datos personales ni respuestas de alumnos que aparezcan en los PDFs fuente; la respuesta es original.
+- **Capturas:** se aportan 4 capturas reales del producto en estados de inicio, desarrollo, interacción y cierre (el enunciado suele pedir entre 3 y 5).
+- **Originalidad:** los textos, esquemas y gráficos son de elaboración propia; las fuentes metodológicas se citan solo si son reales y comprobables.
+
+## Ver también
+
+- README.md · idea.md · rubrica.md · situacion-aprendizaje.md · explicacion-producto.md · qa.md
+</pre></details>
+    <details><summary>Explicación del producto</summary><pre># NE3 · Neuromitos en educación — explicación del producto
+
+## Tipo de producto
+
+mapa mental interactivo interactivo y autocontenido: `entrega/presentacion-interactiva/index.html` (HTML + CSS + JavaScript en un solo archivo, sin CDN ni dependencias externas). Incluye estilos de impresión para papel.
+
+## Cómo se usa
+
+1. Abre `index.html` (o el enlace público) y recorre la portada, el recorrido y los bloques.
+2. Interactúa con tarjetas, nodos o diapositivas; cada interacción muestra el detalle.
+3. Consulta el esquema visual y el gráfico de datos.
+4. Pulsa **Audio-resumen** para escuchar la idea principal con la voz del navegador.
+5. Responde la **comprobación rápida** y comprueba la corrección y la explicación.
+6. Pulsa **Imprimir** para obtener una versión en papel con todo el contenido desplegado.
+
+## Estructura y correspondencia con el enunciado
+
+- **1 · Qué es un neuromito y por qué persiste:** Un neuromito es una afirmación plausible sobre el cerebro que no se sostiene en la evidencia educativa.
+  - Definición: explicación popular o simplificada de la neurociencia que se traslada a la educación sin apoyo empírico (Howard-Jones, 2014).
+  - Persisten porque son intuitivos, fáciles de repetir y encajan con prácticas conocidas.
+  - Riesgo: sustituyen decisiones basadas en evidencia por recetas, etiquetas o diagnósticos improvisados.
+  - Prevalencia: una parte relevante del profesorado suscribe varios de estos mitos (Dekker et al., 2012).
+- **2 · Mito 1: «Solo usamos el 10 % del cerebro»:** Ni existe un 90 % dormido ni el cerebro se enciende por partes: trabaja con redes distribuidas.
+  - El mito: gran parte del cerebro estaría inactivo y podría entrenarse hasta el 100 %.
+  - La evidencia: la neuroimagen muestra actividad distribuida en redes coordinadas; el cerebro consume en torno al 20 % de la energía del organismo.
+  - Consecuencia: promesas comerciales de «gimnasios cerebrales» y falsas esperanzas.
+  - Recurso TIC idóneo: Edpuzzle con un vídeo breve validado y preguntas incrustadas.
+  - Justificación: el vídeo segmentado obliga a procesar activamente y contrapone la imagen visual al mito.
+- **3 · Mito 2: «Cada hemisferio hace una cosa»:** Hay especialización hemisférica, pero las tareas complejas reclutan ambos hemisferios.
+  - El mito: personas de «hemisferio izquierdo» lógicas y de «hemisferio derecho» creativas.
+  - La evidencia: existe especialización para algunas funciones, pero las tareas complejas requieren ambos hemisferios conectados por el cuerpo calloso.
+  - Consecuencia: etiquetar al alumnado y justificar un supuesto tipo de aprendizaje.
+  - Recurso TIC idóneo: Genially con una imagen interactiva del cerebro y puntos calientes.
+  - Justificación: explorar la imagen por capas muestra que una misma tarea activa redes amplias.
+- **4 · Mito 3: «Cada alumno tiene un estilo de aprendizaje»:** La hipótesis de emparejar la enseñanza con el supuesto estilo del alumno no resiste la evidencia.
+  - El mito: enseñar en formato visual, auditivo o kinestésico según la etiqueta del alumno mejora el rendimiento.
+  - La evidencia: la hipótesis de emparejamiento no supera las pruebas disponibles (Pashler et al., 2008; Kirschner, 2017).
+  - Alternativa: representaciones múltiples, elegir el formato según la tarea y tratar el estilo como preferencia modesta (Willingham, Hughes y Dobolyi, 2015).
+  - Recurso TIC idóneo: Google Forms con un cuestionario «mito o evidencia» y feedback automático.
+  - Justificación: cada respuesta devuelve una explicación inmediata y el docente obtiene un mapa de las concepciones del grupo.
+- **5 · Mito 4: «La gimnasia cerebral transfiere a todo»:** Entrenar una aplicación mejora lo entrenado, pero la transferencia a otras habilidades no está demostrada.
+  - El mito: entrenar una aplicación o juego mental mejora la inteligencia general y el rendimiento escolar.
+  - La evidencia: los entrenamientos memorísticos mejoran la tarea entrenada, pero la transferencia lejana es escasa o no demostrada (Simons et al., 2016).
+  - Alternativa: invertir el tiempo en contenido académico, práctica de recuperación y feedback de calidad.
+  - Recurso TIC idóneo: Padlet con un muro colaborativo donde los equipos clasifican afirmaciones y añaden fuentes.
+  - Justificación: el muro hace visible el razonamiento del grupo y permite revisarlo y mejorarlo.
+- **6 · Mito 5: «Si no se aprende en la ventana, se cierra»:** Existen periodos sensibles, pero la plasticidad y el aprendizaje continúan toda la vida.
+  - El mito: hay ventanas breves y cerradas para todo aprendizaje y, después, ya no habría oportunidad.
+  - La evidencia: hay periodos sensibles en funciones como la visión o el lenguaje, pero el cerebro conserva plasticidad y la escolarización potencia el aprendizaje a lo largo de la vida (OECD, 2002).
+  - Consecuencia: ansiedad en las familias y desinterés por la estimulación temprana o tardía.
+  - Recurso TIC idóneo: línea temporal interactiva en Genially que compara hitos del desarrollo con aprendizajes posteriores.
+  - Justificación: la línea sitúa evidencias concretas, de los primeros años a la vida adulta, y desactiva la idea de ventana cerrada.
+- **7 · Taller «Cazadores de neuromitos»:** Sesión de 90 minutos para el claustro con cinco estaciones rotativas, una por neuromito, cada una con su recurso digital.
+  - Inicio (15 min): encuesta anónima en Mentimeter sobre las cinco afirmaciones para activar conocimientos previos.
+  - Cinco estaciones rotativas (75 min, 15 min cada una, un 20 % del taller): cada equipo contrasta el mito, usa su recurso TIC y redacta una ficha «mito / evidencia / alternativa en el aula».
+  - Cierre: segunda ronda en Mentimeter para comparar creencias y acuerdos de centro en un documento compartido.
+  - Evaluación: rúbrica de análisis crítico, uso de fuentes y propuesta alternativa.
+  - Recursos por neuromito: Edpuzzle, Genially, Google Forms, Padlet y línea temporal interactiva.
+
+## Recursos interactivos
+
+- Navegación con scrollspy y enlaces internos.
+- Tarjetas, nodos, diapositivas o pestañas según el tipo de producto.
+- Esquema visual en SVG/CSS y gráfico de datos SVG.
+- Audio-resumen (Web Speech API).
+- Comprobación rápida (quiz con corrección y puntuación).
+- Botón de impresión con CSS de impresión.
+
+## Capturas
+
+Ver `entrega/capturas/NE3_01_inicio.png` … `NE3_04_cierre.png` y la página de capturas del documento Word.
+</pre></details>
+    <details><summary>Rúbrica y checklist</summary><pre># NE3 · Neuromitos en educación — rúbrica y checklist
+
+## Rúbrica del modelo
+
+El modelo asigna 10 puntos al conjunto y no reparte necesariamente puntos por cada requisito. Se enumeran todos los criterios con su evidencia.
+
+| # | Criterio del modelo | Evidencia | ¿Cumple? |
+|---|---|---|---|
+| 1 | Elaborar un mapa mental para identificar y explicar los neuromitos más extendidos en el ámbito educativo. | Producto: mapa mental, secciones 1-6; apartado 2. | Sí |
+| 2 | Desarrollar una actividad donde expliques los neuromitos. | Sección 7 y apartado 3. | Sí |
+| 3 | Elegir los recursos tecnológicos idóneos para trabajar cada uno de ellos. | Tabla y secciones 2-6. | Sí |
+| 4 | Justificar la elección de cada recurso. | Puntos «Justificación» y apartado 4. | Sí |
+| 5 | Usar una herramienta web para el mapa y ofrecer un enlace público. | Sección 7 y capturas 01-04. | Sí |
+| 6 | Incluir interactividad con varios recursos distintos. | Secciones 2-6. | Sí |
+
+## Rúbrica de la situación de aprendizaje (4 niveles)
+
+| Criterio (peso) | 4 · Avanzado | 3 · Logrado | 2 · En desarrollo | 1 · Inicial |
+|---|---|---|---|---|
+| C1. Identificación y explicación rigurosa de los neuromitos (40 %) | Avanzado: explica cinco neuromitos con precisión, aporta la evidencia que los refuta y señala su consecuencia educativa. | Logrado: explica correctamente los neuromitos y ofrece evidencia suficiente en la mayoría. | En desarrollo: identifica los mitos pero la explicación o la evidencia son incompletas. | Inicial: confunde neuromitos con hallazgos o no explica por qué son falsos. |
+| C2. Actividad, recursos TIC por neuromito y su justificación (35 %) | Avanzado: diseña una actividad viable y asigna a cada neuromito un recurso idóneo con justificación didáctica sólida. | Logrado: la actividad es aplicable y los recursos se justifican de forma correcta. | En desarrollo: la actividad es genérica o las justificaciones son superficiales. | Inicial: no relaciona cada neuromito con un recurso ni justifica su uso. |
+| C3. Calidad del mapa mental, interactividad y originalidad (25 %) | Avanzado: el mapa es claro, original, accesible y con al menos tres recursos interactivos distintos y funcionales. | Logrado: el mapa es comprensible, navegable y con interactividad suficiente. | En desarrollo: el mapa presenta problemas de organización o de interactividad. | Inicial: el producto es incompleto, no se comprende o no incluye recursos interactivos. |
+
+Escala: 4 = Avanzado · 3 = Logrado · 2 = En desarrollo · 1 = Inicial. Nivel 3 = criterio tal como se enuncia; el 4 exige ampliar o transferir.
+
+## Checklist de entrega
+
+- [x] `entrega/presentacion.pptx` validado, exportado con PowerPoint real y con navegación interactiva.
+- [x] Producto web interactivo publicado con URL pública (HTTP 200, sin registro).
+- [x] Capturas de pantalla: 4 capturas reales (inicio, desarrollo, interacción y cierre).
+- [x] Documento de entrega con enlaces al comienzo (incluida la presentación PowerPoint) y respuesta escrita.
+- [x] Producto comprimido en `entrega/producto.zip`.
+- [x] Enlaces al comienzo del documento y en `entrega/enlace.txt`.
+- [x] Sin datos personales de terceros ni texto copiado de los PDFs fuente.
+- [x] QA real en navegador (Playwright) documentado en qa.md.
+</pre></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Material de estudio no oficial · Ejemplos originales a partir de enunciados UNIR · <a href="../../">Volver al inicio</a> · <a href="https://github.com/margandona/examen-programacion-robotica" rel="noopener">Repositorio</a></div></footer>
+</body>
+</html>

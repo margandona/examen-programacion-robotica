@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neurociencias · exámenes resueltos</title>
+<style>:root{--c:#6D28D9;--c2:#2E1065}
+:root{--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#fff;--line:#d7e0ea;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:#0e5f7a}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topin{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:9px}
+.mark{background:var(--c);color:#fff;border-radius:9px;padding:4px 8px;font-size:.78rem}
+.top nav a{margin-left:12px;text-decoration:none;font-size:.88rem;color:var(--muted)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:34px 0 38px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 8px}
+.hero p{max-width:780px;margin:0;opacity:.94}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 11px;font-size:.78rem;margin:0 0 12px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:9px 15px;font-weight:800;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--c2);cursor:pointer}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn:hover{border-color:var(--c)}
+section{padding:24px 0}
+h2{font-family:Georgia,serif;color:var(--c2);font-size:clamp(1.35rem,2.5vw,1.95rem);margin:0 0 10px}
+h3{color:var(--c2);margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.excard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(16,24,40,.04)}
+.excard:hover{border-color:var(--c);transform:translateY(-1px)}
+.excard .thumb{aspect-ratio:16/10;background:#dfe9f2;overflow:hidden;position:relative}
+.excard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.excard .body{padding:14px 15px 16px}
+.eid{position:absolute;top:10px;left:10px;background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;font-size:.78rem}
+.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;color:var(--c);margin:0 0 4px}
+.excard h3{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 6px}
+.excard p{font-size:.88rem;color:var(--muted);margin:0 0 9px}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.meta li{background:#f1f6fa;border-radius:999px;padding:3px 8px}
+.note{font-size:.85rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px 19px}
+.panel h2{font-size:1.35rem}
+.panel ul{margin:6px 0 0;padding-left:19px}
+.panel li{margin:4px 0;font-size:.9rem}
+.frame{width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:7px 10px;font-size:.78rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.84rem}
+th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+th{background:var(--c2);color:#fff}
+tr:nth-child(even) td{background:#f7fafc}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+details{margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 11px}
+summary{font-weight:800;color:var(--c2);cursor:pointer}
+pre{white-space:pre-wrap;font:inherit;font-size:.84rem;margin:8px 0 0}
+.warn{background:#fef3c7;border:1px solid #f59e0b;color:#78350f;border-radius:12px;padding:10px 12px;font-size:.85rem;margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 30px;color:var(--muted);font-size:.8rem}
+.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:10px 12px;font:12px/1.45 Consolas,monospace;overflow:auto}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.frame{height:430px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.top nav{display:none}.wrap{padding:0 15px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="topin">
+  <a class="brand" href="../"><span class="mark">Examen</span><span>Neurociencias</span></a>
+  <nav aria-label="Materias"><a href="../emprendimiento/">Emprendimiento</a><a href="../neurociencias/">Neurociencias</a></nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="--c:#6D28D9;--c2:#2E1065"><div class="wrap">
+  <span class="tag">09924 · Ejemplos resueltos</span>
+  <h1>Neurociencias</h1>
+  <p>Ejemplos originales de examen convertidos en <b>productos interactivos</b> (infografía, presentación, línea temporal, mapa conceptual o mapa mental), con documento de entrega, capturas reales y QA en navegador. Cada ejemplo parte de un modelo de examen y deja clara la correspondencia entre lo que pide el enunciado y lo que se entrega.</p>
+</div></section>
+<section><div class="wrap">
+  <h2>Ejemplos de Neurociencias</h2>
+  <p class="note">Pulsa una tarjeta para ver el producto interactivo, las capturas, la respuesta escrita y las descargas.</p>
+  <div class="cards"><a class="excard" href="NE1/" style="--c:#4F46E5;--c2:#1E1B4B">
+              <div class="thumb"><img src="NE1/capturas/NE1_01_inicio.png" alt="Captura de inicio de Atención y motivación en el aula" loading="lazy"><span class="eid">NE1</span></div>
+              <div class="body"><p class="kicker">Modelo 2024 · código 10182324</p><h3>Atención y motivación en el aula</h3><p>Línea temporal interactiva que ordena seis estrategias para desarrollar la atención y la motivación en 3.º de ESO y asigna a cada una un recurso digital justificado desde la neurociencia.…</p>
+              <ul class="meta"><li>linea_temporal</li><li>3.º de Educación Secundaria Obligatoria (Biología y </li></ul></div></a><a class="excard" href="NE2/" style="--c:#0D9488;--c2:#134E4A">
+              <div class="thumb"><img src="NE2/capturas/NE2_01_inicio.png" alt="Captura de inicio de Atención y motivación activas" loading="lazy"><span class="eid">NE2</span></div>
+              <div class="body"><p class="kicker">Modelo 2025 · código 10224104</p><h3>Atención y motivación activas</h3><p>Mapa mental interactivo que explica la atención, propone cuatro estrategias de motivación y desarrolla la actividad «Expedición Ecosistemas» con recursos digitales, evaluación con CoRubrics …</p>
+              <ul class="meta"><li>mapa_mental</li><li>5.º de Educación Primaria (Ciencias de la Naturaleza</li></ul></div></a><a class="excard" href="NE3/" style="--c:#DC2626;--c2:#7F1D1D">
+              <div class="thumb"><img src="NE3/capturas/NE3_01_inicio.png" alt="Captura de inicio de Neuromitos en educación" loading="lazy"><span class="eid">NE3</span></div>
+              <div class="body"><p class="kicker">Modelo D 2022 · código 10085264</p><h3>Neuromitos en educación</h3><p>Mapa mental que identifica y explica cinco neuromitos frecuentes en educación, asigna un recurso tecnológico idóneo a cada uno y diseña el taller «Cazadores de neuromitos» con justificación …</p>
+              <ul class="meta"><li>mapa_mental</li><li>Formación docente (claustro de Secundaria) con proye</li></ul></div></a><a class="excard" href="NE4/" style="--c:#EA580C;--c2:#7C2D12">
+              <div class="thumb"><img src="NE4/capturas/NE4_01_inicio.png" alt="Captura de inicio de El proceso atencional en el aula" loading="lazy"><span class="eid">NE4</span></div>
+              <div class="body"><p class="kicker">Modelo D 2023 · código 10121590</p><h3>El proceso atencional en el aula</h3><p>Infografía que explica cómo se produce la atención —de la alerta al control ejecutivo— y propone cinco medidas para mejorarla en el aula, cuatro de ellas con recursos TIC, además de indicado…</p>
+              <ul class="meta"><li>infografia</li><li>2.º de Educación Secundaria Obligatoria (Geografía e</li></ul></div></a><a class="excard" href="NE5/" style="--c:#2563EB;--c2:#1E3A8A">
+              <div class="thumb"><img src="NE5/capturas/NE5_01_inicio.png" alt="Captura de inicio de Habilidades del pensamiento y TIC" loading="lazy"><span class="eid">NE5</span></div>
+              <div class="body"><p class="kicker">Modelo D 2024 · código 10182930</p><h3>Habilidades del pensamiento y TIC</h3><p>Mapa conceptual interactivo para unas jornadas de 4.º de ESO sobre habilidades del pensamiento y tecnología, con contextualización, base científica, cinco recursos interactivos y tres tareas…</p>
+              <ul class="meta"><li>mapa_conceptual</li><li>4.º de Educación Secundaria Obligatoria (Tecnología </li></ul></div></a><a class="excard" href="NE6/" style="--c:#16A34A;--c2:#14532D">
+              <div class="thumb"><img src="NE6/capturas/NE6_01_inicio.png" alt="Captura de inicio de Funciones ejecutivas en marcha" loading="lazy"><span class="eid">NE6</span></div>
+              <div class="body"><p class="kicker">Modelo E 2024 · código 10184554</p><h3>Funciones ejecutivas en marcha</h3><p>Línea temporal interactiva que define y desarrolla motivación, atención, observación y razonamiento en 6.º de Primaria, con la importancia de cada función y un recurso tecnológico justificad…</p>
+              <ul class="meta"><li>linea_temporal</li><li>6.º de Educación Primaria (Matemáticas)</li></ul></div></a><a class="excard" href="NE7/" style="--c:#9333EA;--c2:#4C1D95">
+              <div class="thumb"><img src="NE7/capturas/NE7_01_inicio.png" alt="Captura de inicio de Habilidades de pensamiento según Monereo" loading="lazy"><span class="eid">NE7</span></div>
+              <div class="body"><p class="kicker">Modelo E 2025 · código 10219056</p><h3>Habilidades de pensamiento según Monereo</h3><p>Mapa mental interactivo sobre las siete habilidades de pensamiento de la clasificación de Monereo, con una actividad y un recurso TIC por habilidad en 3.º de ESO y un apartado de conclusione…</p>
+              <ul class="meta"><li>mapa_mental</li><li>3.º de Educación Secundaria Obligatoria (Lengua Cast</li></ul></div></a><a class="excard" href="NE8/" style="--c:#0891B2;--c2:#164E63">
+              <div class="thumb"><img src="NE8/capturas/NE8_01_inicio.png" alt="Captura de inicio de Aprendemos en casa y en la Nube" loading="lazy"><span class="eid">NE8</span></div>
+              <div class="body"><p class="kicker">Modelo E 2026 · sin código</p><h3>Aprendemos en casa y en la Nube</h3><p>Infografía interactiva que responde al caso «Aprendemos en casa y en la Nube»: factores que influyen en la atención e-learning, relación entre emoción, atención y memoria, dos actividades co…</p>
+              <ul class="meta"><li>infografia</li><li>4.º de Educación Primaria (Ciencias Sociales)</li></ul></div></a><a class="excard" href="NE9/" style="--c:#B45309;--c2:#451A03">
+              <div class="thumb"><img src="NE9/capturas/NE9_01_inicio.png" alt="Captura de inicio de Sobrecarga cognitiva y aprendizaje con TIC" loading="lazy"><span class="eid">NE9</span></div>
+              <div class="body"><p class="kicker">Examen público · código C94DE308</p><h3>Sobrecarga cognitiva y aprendizaje con TIC</h3><p>Mapa conceptual interactivo que rediseña una experiencia de aprendizaje en 1.º de Bachillerato para reducir la sobrecarga cognitiva con dos recursos digitales, dos acciones neuroeducativas, …</p>
+              <ul class="meta"><li>mapa_conceptual</li><li>1.º de Bachillerato (Historia de España)</li></ul></div></a><a class="excard" href="NE10/" style="--c:#DB2777;--c2:#831843">
+              <div class="thumb"><img src="NE10/capturas/NE10_01_inicio.png" alt="Captura de inicio de TDAH y funciones ejecutivas en el aula" loading="lazy"><span class="eid">NE10</span></div>
+              <div class="body"><p class="kicker">Modelo F 2025 · código 10251095</p><h3>TDAH y funciones ejecutivas en el aula</h3><p>Mapa mental interactivo que identifica las cuatro funciones ejecutivas afectadas en un alumno con TDAH —planificación, memoria de trabajo, atención sostenida y flexibilidad— y propone para c…</p>
+              <ul class="meta"><li>mapa_mental</li><li>3.º de Educación Secundaria Obligatoria (apoyo inclu</li></ul></div></a></div>
+</div></section>
+<section><div class="wrap">
+  <div class="panel">
+    <h2>Cómo se hicieron</h2>
+    <ul>
+      <li>Lectura literal del enunciado y tabla requisito → evidencia.</li>
+      <li>Producto interactivo autocontenido: HTML + CSS + JS, sin CDN, con al menos 3 recursos interactivos diferentes (esquema, gráfico, audio-resumen, tarjetas/nodos, comprobación rápida) y estilos de impresión.</li>
+      <li>4 capturas reales del producto en Chromium (Playwright): inicio, desarrollo, interacción y cierre.</li>
+      <li>Documento Word con enlaces al comienzo, respuesta escrita y reflexión; validado con OOXML y exportado con Word.</li>
+      <li>Sin datos personales ni copia de respuestas de alumnos de los PDFs.</li>
+    </ul>
+    <div class="actions"><a class="btn" href="../">Volver al inicio de todos los exámenes</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Material de estudio no oficial · Ejemplos originales a partir de enunciados UNIR · <a href="../">Volver al inicio</a> · <a href="https://github.com/margandona/examen-programacion-robotica" rel="noopener">Repositorio</a></div></footer>
+</body>
+</html>

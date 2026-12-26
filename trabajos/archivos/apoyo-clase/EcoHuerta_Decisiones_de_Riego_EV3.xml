@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<export xmlns="http://de.fhg.iais.roberta.blockly">
+  <program>
+    <block_set robottype="ev3" xmlversion="3.1" description="EcoHuerta | Decisiones de riego" tags="">
+      <instance x="40" y="40">
+        <block type="robControls_start" id="eco1" intask="true" deletable="false">
+          <mutation declare="true" />
+          <field name="DEBUG">FALSE</field>
+          <statement name="ST">
+            <block type="robGlobalVariables_declare" id="eco2" intask="true" deletable="false" movable="false">
+              <mutation next="false" declaration_type="Number" />
+              <field name="VAR">humedad</field>
+              <field name="TYPE">Number</field>
+              <value name="VALUE">
+                <block type="math_number" id="eco3" intask="true">
+                  <field name="NUM">20</field>
+                </block>
+              </value>
+            </block>
+          </statement>
+        </block>
+        <block type="robControls_ifElse" id="eco5" intask="true">
+          <mutation elseif="1" else="1" />
+          <repetitions>
+            <value name="IF0">
+              <block type="logic_compare" id="eco6" intask="true">
+                <field name="OP">LT</field>
+                <value name="A">
+                  <block type="variables_get" id="eco7" intask="true">
+                    <mutation datatype="Number" />
+                    <field name="VAR">humedad</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="eco8" intask="true">
+                    <field name="NUM">30</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="robActions_display_text" id="eco9" intask="true" inline="true">
+                <value name="OUT">
+                  <block type="text" id="eco9t" intask="true">
+                    <field name="TEXT">Revisar riego</field>
+                  </block>
+                </value>
+                <value name="COL">
+                  <block type="math_number" id="eco9c" intask="true">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <value name="ROW">
+                  <block type="math_number" id="eco9r" intask="true">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+            <value name="IF1">
+              <block type="logic_compare" id="eco13" intask="true">
+                <field name="OP">GT</field>
+                <value name="A">
+                  <block type="variables_get" id="eco14" intask="true">
+                    <mutation datatype="Number" />
+                    <field name="VAR">humedad</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="eco15" intask="true">
+                    <field name="NUM">60</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO1">
+              <block type="robActions_display_text" id="eco16" intask="true" inline="true">
+                <value name="OUT">
+                  <block type="text" id="eco16t" intask="true">
+                    <field name="TEXT">Posible exceso</field>
+                  </block>
+                </value>
+                <value name="COL">
+                  <block type="math_number" id="eco16c" intask="true">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <value name="ROW">
+                  <block type="math_number" id="eco16r" intask="true">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="robActions_display_text" id="eco20" intask="true" inline="true">
+                <value name="OUT">
+                  <block type="text" id="eco20t" intask="true">
+                    <field name="TEXT">Observar</field>
+                  </block>
+                </value>
+                <value name="COL">
+                  <block type="math_number" id="eco20c" intask="true">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <value name="ROW">
+                  <block type="math_number" id="eco20r" intask="true">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </repetitions>
+        </block>
+        <block type="robControls_wait_time" id="eco24" intask="true">
+          <value name="WAIT">
+            <block type="math_number" id="eco25" intask="true">
+              <field name="NUM">8000</field>
+            </block>
+          </value>
+        </block>
+      </instance>
+    </block_set>
+  </program>
+  <config>
+    <block_set robottype="ev3" xmlversion="3.1" description="" tags="">
+      <instance x="450" y="256">
+        <block type="robBrick_EV3-Brick" id="1" intask="true" deletable="false">
+          <field name="WHEEL_DIAMETER">5.6</field>
+          <field name="TRACK_WIDTH">18</field>
+          <value name="MA">
+            <block type="robBrick_motor_middle" id="q?I+nvG;|gPP|At|poug" intask="true">
+              <field name="MOTOR_REGULATION">TRUE</field>
+              <field name="MOTOR_REVERSE">OFF</field>
+            </block>
+          </value>
+          <value name="MB">
+            <block type="robBrick_motor_big" id="6" intask="true">
+              <field name="MOTOR_REGULATION">TRUE</field>
+              <field name="MOTOR_REVERSE">OFF</field>
+              <field name="MOTOR_DRIVE">RIGHT</field>
+            </block>
+          </value>
+          <value name="MC">
+            <block type="robBrick_motor_big" id="7" intask="true">
+              <field name="MOTOR_REGULATION">TRUE</field>
+              <field name="MOTOR_REVERSE">OFF</field>
+              <field name="MOTOR_DRIVE">LEFT</field>
+            </block>
+          </value>
+          <value name="MD">
+            <block type="robBrick_actor" id="7TC`LxF#l]!;]4yT:`!E" intask="true" />
+          </value>
+        </block>
+      </instance>
+    </block_set>
+  </config>
+</export>

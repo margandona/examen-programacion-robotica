@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NE8 · Aprendemos en casa y en la Nube</title>
+<meta name="description" content="Infografía interactiva que responde al caso «Aprendemos en casa y en la Nube»: factores que influyen en la atención e-learning, relación entre emoción, atención y memoria, dos actividades con TIC —una con familias— y reflexión personal.">
+<style>
+:root{--c:#0891B2;--c2:#164E63;--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#ffffff;--line:#d7e0ea;--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+img,svg{max-width:100%;height:auto}
+a{color:var(--c2)}
+button{font:inherit;cursor:pointer}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--c2);padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{left:12px}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto}
+.brand .mark{background:var(--c);color:#fff;border-radius:10px;padding:5px 9px;font-size:.82rem;letter-spacing:.04em}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;color:var(--muted);font-size:.86rem;padding:6px 9px;border-radius:999px}
+.nav a:hover,.nav a:focus-visible{background:#eef3f8;color:var(--c2)}
+.top-actions{display:flex;gap:6px}
+.btn{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:7px 12px;font-size:.82rem;font-weight:700}
+.btn:hover{border-color:var(--c)}
+.btn.primary{background:var(--c);color:#fff;border-color:var(--c)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;border-radius:0 0 34px 34px;padding:34px 0 40px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,.12)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(220px,.65fr);gap:28px;align-items:center}
+.badge-model{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.03em;margin:0 0 12px}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,4.5vw,3.45rem);line-height:1.05;margin:0 0 10px}
+.lema{font-size:1.15rem;font-weight:600;margin:0 0 10px;opacity:.95}
+.hero p.resumen{font-size:1rem;opacity:.92;margin:0 0 16px;max-width:680px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none}
+.meta li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 11px;font-size:.8rem}
+.hero-art{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:26px;padding:22px;text-align:center}
+.hero-art .big{font-size:4.8rem;line-height:1;display:block;margin-bottom:8px}
+.hero-art b{display:block;font-size:1.05rem;margin-bottom:4px}
+.hero-art small{opacity:.9;font-size:.83rem}
+.acciones{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.acciones .btn{background:#fff;border-color:transparent;color:var(--c2)}
+.acciones .btn.primary{background:var(--c);color:#fff;border-color:var(--c)}
+.kicker{text-transform:uppercase;letter-spacing:.1em;font-size:.74rem;font-weight:800;color:var(--c);margin:0 0 6px}
+section{padding:26px 0}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.45rem,2.5vw,2.05rem);line-height:1.15;margin:0 0 12px;color:var(--c2)}
+h3{font-size:1.06rem;margin:0 0 8px;color:var(--c2)}
+.lead{font-size:1.02rem;color:var(--muted);margin:0 0 10px}
+.intro-band{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-top:18px}
+.intro-band p{margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;min-height:190px;box-shadow:0 1px 0 rgba(16,24,40,.03)}
+.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.ico{font-size:1.7rem;line-height:1}
+.badge{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c2);border-radius:999px;padding:3px 10px;font-size:.76rem;font-weight:800}
+.res{color:var(--muted);margin:0 0 10px;font-size:.93rem}
+.det{display:none;margin-top:4px}
+.card.open .det{display:block}
+.det ul{margin:0 0 8px;padding-left:18px;font-size:.9rem}
+.more{margin-top:auto;align-self:flex-start;border:1px solid var(--line);background:#fff;color:var(--c2);font-weight:700;border-radius:999px;padding:7px 12px;font-size:.82rem}
+.card.open .more{background:var(--c2);color:#fff;border-color:var(--c2)}
+.nota{background:#f1f6fb;border-left:4px solid var(--c);padding:8px 10px;margin:8px 0 0;border-radius:0 10px 10px 0;font-size:.86rem}
+.visual-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;align-items:start}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.ruta{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0 0}
+.ruta li{flex:1 1 150px}
+.ruta-node{width:100%;text-align:left;background:#f7fafc;border:1px solid var(--line);border-radius:14px;padding:9px 10px;display:flex;gap:8px;align-items:center;color:var(--c2);font-weight:700;font-size:.82rem}
+.ruta-node:hover{border-color:var(--c)}
+.ruta-num{background:var(--c);color:#fff;border-radius:8px;min-width:24px;height:24px;display:grid;place-items:center;font-size:.78rem}
+.ruta-ico{font-size:1.1rem}
+.chart{display:block;width:100%;background:#fff;border-radius:14px}
+.chart-val{font-size:15px;font-weight:800;fill:var(--c2)}
+.chart-lab{font-size:12px;fill:#334155}
+.chart-legend{font-size:.8rem;color:var(--muted);margin:6px 0 0}
+.recursos{background:linear-gradient(180deg,#fff,#eef5fa);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.rec-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.rec{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font:inherit;text-align:left}
+.rec span{font-size:1.4rem;display:block;margin-bottom:4px}
+.rec b{display:block;color:var(--c2);font-size:.92rem}
+.rec small{display:block;color:var(--muted);font-size:.78rem;margin-top:2px}
+.rec:hover{border-color:var(--c)}
+.deck{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:16px;box-shadow:0 14px 34px rgba(16,24,40,.08)}
+.deck-bar{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.progress{flex:1;height:8px;border-radius:999px;background:#e7eef5;overflow:hidden}
+.progress span{display:block;height:100%;width:10%;background:var(--c);transition:width .25s ease}
+.count{font-size:.8rem;font-weight:800;color:var(--muted);min-width:44px;text-align:right}
+.stage{position:relative;min-height:380px;border-radius:20px;background:linear-gradient(135deg,#f8fbff,#edf5fb);border:1px solid var(--line);overflow:hidden}
+.slide{display:none;padding:28px 30px;min-height:380px}
+.slide.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:.2;transform:translateY(4px)}to{opacity:1;transform:none}}
+.slide-cover{min-height:310px;display:flex;flex-direction:column;justify-content:center}
+.slide-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.slide-ico{font-size:2.1rem;line-height:1}
+.slide h2{font-size:clamp(1.4rem,3vw,2.15rem);margin:0 0 10px}
+.slide-pts{margin:12px 0 0;padding-left:20px}
+.slide-pts li{margin:7px 0;font-size:1.02rem}
+.deck-ctrl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;flex-wrap:wrap}
+.deck-ctrl button{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:8px 14px;font-weight:800}
+.deck-ctrl button:hover{border-color:var(--c)}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dot{width:12px;height:12px;border-radius:50%;padding:0;border:1px solid var(--c);background:#fff}
+.dot.active{background:var(--c)}
+.hint{font-size:.8rem;color:var(--muted);margin:8px 2px 0}
+.tl-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:16px;align-items:start}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline:before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--c),var(--c2));border-radius:3px}
+.timeline li{position:relative;padding:0 0 12px 0}
+.tl-node{width:100%;text-align:left;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 12px 10px 8px;color:var(--ink);position:relative}
+.tl-node:hover,.tl-node[aria-pressed="true"]{border-color:var(--c);box-shadow:0 8px 20px rgba(16,24,40,.08)}
+.tl-dot{width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.82rem;flex:0 0 32px;z-index:1;border:3px solid #fff;box-shadow:0 0 0 2px var(--c)}
+.tl-body{display:flex;flex-direction:column;gap:2px}
+.tl-ico{font-size:1.25rem}
+.tl-body b{color:var(--c2);font-size:.95rem}
+.tl-body small{color:var(--muted);font-size:.82rem}
+.tl-detail,.mapa-detail{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:18px;min-height:220px;position:sticky;top:84px}
+.det-head{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.det-head .big{font-size:2rem}
+.det-head h3{margin:0}
+.det-list{margin:8px 0 0;padding-left:19px}
+.det-list li{margin:5px 0;font-size:.94rem}
+.tl-ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px}
+.tl-ctrl button{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:7px 13px;font-weight:800}
+.tl-ctrl span{font-size:.82rem;color:var(--muted);font-weight:700}
+.mapa{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:22px;display:grid;grid-template-columns:minmax(180px,.62fr) minmax(0,1.38fr);gap:20px;align-items:center}
+.hub{background:radial-gradient(circle at 30% 20%,var(--c),var(--c2));color:#fff;border-radius:50%;aspect-ratio:1;max-width:230px;width:100%;margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;box-shadow:0 16px 32px rgba(16,24,40,.16)}
+.hub span{font-size:2.4rem;line-height:1}
+.hub b{font-family:Georgia,serif;font-size:1.05rem;margin:4px 0 2px}
+.hub small{font-size:.73rem;opacity:.9;line-height:1.25}
+.ramas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mapa-node{display:flex;gap:9px;align-items:flex-start;text-align:left;background:#f8fbfe;border:1px solid var(--line);border-radius:16px;padding:10px 11px;color:var(--ink)}
+.mapa-node:hover,.mapa-node[aria-pressed="true"]{border-color:var(--c);background:#fff;box-shadow:0 7px 16px rgba(16,24,40,.08)}
+.mapa-ico{font-size:1.3rem}
+.mapa-node b{display:block;font-size:.86rem;color:var(--c2)}
+.mapa-node small{display:block;font-size:.76rem;color:var(--muted);margin-top:2px}
+.mapa-wrap{display:grid;gap:14px}
+.mapa-wrap .mapa-detail{position:static;min-height:120px}
+.quiz{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.q{border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0}
+.q legend{font-weight:700;font-size:.94rem;padding:0 4px}
+.q-num{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font-size:.75rem;margin-right:4px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{text-align:left;border:1px solid var(--line);background:#f8fbfe;border-radius:12px;padding:8px 10px;font-size:.87rem;color:var(--ink)}
+.opt:hover{border-color:var(--c)}
+.opt.ok{background:#dcfce7;border-color:#16a34a;font-weight:700}
+.opt.bad{background:#fee2e2;border-color:#dc2626}
+.fb{font-size:.83rem;color:var(--muted);margin:8px 0 0}
+.score{font-weight:800;color:var(--c2);margin:12px 0 0}
+footer.pie{border-top:1px solid var(--line);margin-top:18px;padding:20px 0 32px;color:var(--muted);font-size:.82rem}
+footer.pie .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.sim{background:#fef3c7;color:#78350f;border:1px solid #f59e0b;border-radius:999px;padding:3px 10px;font-weight:800;font-size:.75rem;display:inline-block;margin-bottom:8px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-art{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.rec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.visual-grid,.tl-grid,.quiz-grid{grid-template-columns:1fr}.tl-detail{position:static}.mapa{grid-template-columns:1fr}.hub{max-width:190px}}
+@media(max-width:560px){.cards,.ramas{grid-template-columns:1fr}.topin{padding:8px 14px}.nav{display:none}.hero{padding:24px 0 28px}.stage{min-height:0}.slide{padding:18px 16px;min-height:0}.rec-grid{grid-template-columns:1fr}.wrap{padding:0 15px}.card{min-height:0}}
+@media print{
+ .top,.hero-art,.deck-ctrl,.hint,.recursos,.acciones,.skip,.more,.opt{display:none!important}
+ body{background:#fff;color:#000}
+ .hero{background:#fff!important;color:#000;border:2px solid #000;border-radius:0}
+ .hero p,.hero h1{color:#000!important}
+ .slide,.det{display:block!important;page-break-inside:avoid;border:1px solid #999;margin:0 0 10px;border-radius:8px}
+ .card{break-inside:avoid;box-shadow:none}
+ .stage{overflow:visible;border:0;background:#fff}
+ .deck,.panel,.quiz,.card,.mapa,.mapa-detail,.tl-detail{border-color:#999;box-shadow:none}
+ .opt.ok,.opt.bad{background:#fff!important}
+ a{color:#000}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top" id="inicio">
+  <div class="topin">
+    <a class="brand" href="#inicio"><span class="mark">NE8</span><span>Aprendemos en casa y en la Nube</span></a>
+    <nav class="nav" aria-label="Secciones"><a href="#inicio">Inicio</a><a href="#visual">Producto</a><a href="#esquema-panel">Esquema</a><a href="#datos">Datos</a><a href="#quiz">Comprobación</a></nav>
+    <div class="top-actions">
+      <button type="button" class="btn" data-print>Imprimir</button>
+      <a class="btn primary" href="#quiz">Comprobar</a>
+    </div>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        
+        <span class="badge-model">Modelo E 2026 · sin código</span>
+        <h1>Aprendemos en casa y en la Nube</h1>
+        <p class="lema">Una propuesta e-learning que une aula, hogar y nube para atender, recordar y motivarse.</p>
+        <p class="resumen">Infografía interactiva que responde al caso «Aprendemos en casa y en la Nube»: factores que influyen en la atención e-learning, relación entre emoción, atención y memoria, dos actividades con TIC —una con familias— y reflexión personal.</p>
+        <ul class="meta"><li>Modelo E 2026 · sin código</li><li>4.º de Educación Primaria (Ciencias Sociales)</li><li>E-learning y neuroeducación · Aprendizaje en casa y en la nube</li></ul>
+        <div class="acciones"><a class="btn primary" href="#visual">Explorar el producto</a><a class="btn" href="#quiz">Comprobación rápida</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span class="big">☁️</span><b>NE8</b><small>4.º de Educación Primaria (Ciencias Sociales)</small></div>
+    </div>
+  </section>
+  
+    <section class="wrap" aria-labelledby="idea-h">
+      <div class="intro-band">
+        <p class="kicker">Idea en una frase</p>
+        <h2 id="idea-h">Una propuesta e-learning que une aula, hogar y nube para atender, recordar y motivarse.</h2>
+        <p>Infografía interactiva que responde al caso «Aprendemos en casa y en la Nube»: factores que influyen en la atención e-learning, relación entre emoción, atención y memoria, dos actividades con TIC —una con familias— y reflexión personal.</p>
+      </div>
+    </section>
+  
+    <section class="wrap" id="visual" aria-labelledby="visual-h">
+      <p class="kicker">Producto interactivo · infografia</p>
+      <h2 id="visual-h">Explora la propuesta</h2>
+      <div class="cards"><article class="card" data-i="0"><div class="card-top"><span class="badge">1</span><span class="ico" aria-hidden="true">🏠</span></div><h3>El reto: aprender entre casa y la nube</h3><p class="res">Contexto del caso: alumnado que combina presencial y herramientas digitales y muestra dificultades de atención, organización y motivación.</p><div class="det" id="det-0"><ul><li>Nivel y materia: 4.º de Educación Primaria (9-10 años), Ciencias Sociales, unidad «Los paisajes de España».</li><li>Síntomas observados: distracción, tareas sin terminar, frustración ante lo digital y familias sin pautas de acompañamiento.</li><li>Respuesta: propuesta e-learning con pedagogía visible, rutinas breves y una alianza explícita con las familias.</li><li>Focos neuroeducativos: atención, memoria, autorregulación y motivación.</li></ul><p class="nota">El título de la propuesta es «Aprendemos en casa y en la Nube».</p></div><button type="button" class="more" aria-expanded="false" aria-controls="det-0">Ver detalle</button></article><article class="card" data-i="1"><div class="card-top"><span class="badge">2</span><span class="ico" aria-hidden="true">🧭</span></div><h3>Factores que influyen en el e-learning</h3><p class="res">Cuatro familias de factores —emocionales, ambientales, motivacionales y tecnológicos— y cómo se abordan en el diseño.</p><div class="det" id="det-1"><ul><li>Emocionales: miedo al error, sobrecarga y soledad ante la pantalla; se abordan con retos graduados, feedback amable y presencia del docente.</li><li>Ambientales: ruido en casa, falta de un lugar fijo de estudio y horarios dispersos; se abordan con una rutina breve, un rincón de estudio y recordatorios visuales.</li><li>Motivacionales: tareas sin sentido, dificultad mal calibrada y ausencia de progreso visible; se abordan con elección, metas pequeñas y tablero de logros.</li><li>Tecnológicos: notificaciones, multimodalidad excesiva y problemas de conexión; se abordan con un itinerario único, modo concentración y versión descargable de los materiales.</li></ul><p class="nota">Cada factor se traduce en una decisión concreta dentro de las actividades.</p></div><button type="button" class="more" aria-expanded="false" aria-controls="det-1">Ver detalle</button></article><article class="card" data-i="2"><div class="card-top"><span class="badge">3</span><span class="ico" aria-hidden="true">💓</span></div><h3>Emoción, atención y memoria en lo digital</h3><p class="res">La emoción marca qué se atiende; la atención decide qué entra en la memoria de trabajo; la consolidación fija lo aprendido.</p><div class="det" id="det-2"><ul><li>Emoción: lo relevante, novedoso o seguro moviliza la atención y aumenta la profundidad del procesamiento (Immordino-Yang y Damasio, 2007).</li><li>Atención: filtra y selecciona la información que llega a la memoria de trabajo, de capacidad limitada (Baddeley y Hitch, 1974).</li><li>Memoria: se consolida con repetición espaciada y recuperación activa, no con la simple relectura (Roediger y Karpicke, 2006).</li><li>Riesgo digital: las notificaciones y el ruido visual fragmentan la atención y aumentan la carga extrínseca (Sweller, 1988).</li><li>Síntesis: el diseño debe emocionar sin sobreestimular, guiar la atención y ofrecer oportunidades de recuperar lo aprendido.</li></ul><p class="nota">Emoción, atención y memoria forman un circuito, no tres compartimentos.</p></div><button type="button" class="more" aria-expanded="false" aria-controls="det-2">Ver detalle</button></article><article class="card" data-i="3"><div class="card-top"><span class="badge">4</span><span class="ico" aria-hidden="true">🗺️</span></div><h3>Actividad 1: «Expedición Paisajes de España»</h3><p class="res">Itinerario digital guiado para descubrir relieves y climas, con búsqueda activa y puesta en común síncrona.</p><div class="det" id="det-3"><ul><li>Objetivo: identificar y describir cuatro grandes paisajes y sus elementos con vocabulario geográfico.</li><li>Procedimiento: vídeo segmentado en Edpuzzle; exploración con Google Earth; ficha en Google Slides; sesión síncrona de 20 minutos para compartir hallazgos.</li><li>Recursos digitales: Edpuzzle, Google Earth, Google Slides y Google Classroom.</li><li>Principio neuroeducativo: atención focalizada mediante segmentación y señalización; curiosidad y emoción positiva ante un entorno real.</li></ul><p class="nota">Duración: dos sesiones de 45 minutos y 30 minutos de trabajo asíncrono.</p></div><button type="button" class="more" aria-expanded="false" aria-controls="det-3">Ver detalle</button></article><article class="card" data-i="4"><div class="card-top"><span class="badge">5</span><span class="ico" aria-hidden="true">👨‍👩‍👧</span></div><h3>Actividad 2: «Paisajes de mi familia»</h3><p class="res">Actividad con familias: entrevista breve, creación de una infografía y reto de repaso espaciado.</p><div class="det" id="det-4"><ul><li>Objetivo: explicar un paisaje cercano a partir del relato de una familia y recordar el vocabulario clave.</li><li>Procedimiento: entrevista de tres preguntas a un familiar; infografía en Canva con una foto o dibujo; reto familiar de cinco minutos en Kahoot o Quizizz en tres momentos separados.</li><li>Recursos digitales: Canva, Google Meet para el encuentro inicial y Kahoot o Quizizz para el repaso.</li><li>Principio neuroeducativo: memoria activa, elaboración personal, recuperación espaciada y vínculo emocional con la tarea.</li></ul><p class="nota">Las familias reciben una guía de dos páginas con preguntas y orientaciones.</p></div><button type="button" class="more" aria-expanded="false" aria-controls="det-4">Ver detalle</button></article><article class="card" data-i="5"><div class="card-top"><span class="badge">6</span><span class="ico" aria-hidden="true">🪞</span></div><h3>Reflexión y justificación</h3><p class="res">El enfoque reduce la sobrecarga digital, convierte a la familia en aliada y concreta principios neuroeducativos.</p><div class="det" id="det-5"><ul><li>Diseño cognitivo: rutinas breves, una sola tarea por pantalla y consignas visuales reducen la carga extrínseca (Sweller, 1988).</li><li>Motivación y emoción: el aprendizaje conecta con la vida del alumnado y con su familia, lo que refuerza el sentido (Immordino-Yang y Damasio, 2007).</li><li>Autorregulación: el tablero de progreso y las preguntas de cierre enseñan a planificar y revisar el esfuerzo.</li><li>Límites: el uso de pantallas es breve y guiado; las familias participan con pautas claras y sin exigencia técnica.</li></ul><p class="nota">La reflexión personal completa se desarrolla en el documento de entrega (máximo, una página).</p></div><button type="button" class="more" aria-expanded="false" aria-controls="det-5">Ver detalle</button></article><article class="card" data-i="6"><div class="card-top"><span class="badge">7</span><span class="ico" aria-hidden="true">🎨</span></div><h3>Diseño interactivo de la infografía</h3><p class="res">Infografía «Aprendemos en casa y en la Nube» con cinco elementos interactivos distintos.</p><div class="det" id="det-6"><ul><li>Tarjetas giratorias por factor, audio de bienvenida y una escala deslizante de bienestar digital.</li><li>Punto interactivo sobre el mapa de España con paisajes y un quiz final de cuatro preguntas con feedback.</li><li>Diseño original: paleta azul y turquesa, iconografía hogar-nube y una ruta visual de siete paradas.</li><li>Accesibilidad: contraste alto, textos breves, subtítulos en el vídeo y versión imprimible de la guía familiar.</li></ul><p class="nota">El enlace se comprueba en navegación privada y se adjuntan capturas del proceso.</p></div><button type="button" class="more" aria-expanded="false" aria-controls="det-6">Ver detalle</button></article></div>
+    </section>
+  
+  
+  
+        <div class="visual-grid">
+          <div class="panel" id="esquema-panel">
+            <h3>Esquema visual del recorrido</h3>
+            <p class="chart-legend">Pulsa un paso para abrir o resaltar su bloque.</p>
+            <ol class="ruta" aria-label="Recorrido de la propuesta"><li><button type="button" class="ruta-node" data-goto="0" aria-label="Ir a El reto: aprender entre casa y la nube"><span class="ruta-num">1</span><span class="ruta-ico" aria-hidden="true">🏠</span><span class="ruta-txt">El reto: aprender entre casa y la nube</span></button></li><li><button type="button" class="ruta-node" data-goto="1" aria-label="Ir a Factores que influyen en el e-learning"><span class="ruta-num">2</span><span class="ruta-ico" aria-hidden="true">🧭</span><span class="ruta-txt">Factores que influyen en el e-learning</span></button></li><li><button type="button" class="ruta-node" data-goto="2" aria-label="Ir a Emoción, atención y memoria en lo digital"><span class="ruta-num">3</span><span class="ruta-ico" aria-hidden="true">💓</span><span class="ruta-txt">Emoción, atención y memoria en lo digital</span></button></li><li><button type="button" class="ruta-node" data-goto="3" aria-label="Ir a Actividad 1: «Expedición Paisajes de España»"><span class="ruta-num">4</span><span class="ruta-ico" aria-hidden="true">🗺️</span><span class="ruta-txt">Actividad 1: «Expedición Paisajes de España»</span></button></li><li><button type="button" class="ruta-node" data-goto="4" aria-label="Ir a Actividad 2: «Paisajes de mi familia»"><span class="ruta-num">5</span><span class="ruta-ico" aria-hidden="true">👨‍👩‍👧</span><span class="ruta-txt">Actividad 2: «Paisajes de mi familia»</span></button></li><li><button type="button" class="ruta-node" data-goto="5" aria-label="Ir a Reflexión y justificación"><span class="ruta-num">6</span><span class="ruta-ico" aria-hidden="true">🪞</span><span class="ruta-txt">Reflexión y justificación</span></button></li><li><button type="button" class="ruta-node" data-goto="6" aria-label="Ir a Diseño interactivo de la infografía"><span class="ruta-num">7</span><span class="ruta-ico" aria-hidden="true">🎨</span><span class="ruta-txt">Diseño interactivo de la infografía</span></button></li></ol>
+          </div>
+          <div class="panel" id="datos">
+            <h3>Datos clave de la propuesta</h3>
+            <svg class="chart" viewBox="0 0 760 230" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Gráfico de datos clave</title><desc id="chart-desc">Atención: 25; Memoria: 25; Autorregulación: 20; Motivación: 20; Colaboración familiar: 10</desc><defs><linearGradient id="gbar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0891B2"/><stop offset="1" stop-color="#164E63"/></linearGradient></defs><rect x="52.7" y="24.0" width="96.6" height="154.0" rx="10" fill="url(#gbar)"/><text x="101.0" y="17.0" text-anchor="middle" class="chart-val">25</text><text x="101.0" y="206" text-anchor="middle" class="chart-lab">Atención</text><rect x="194.7" y="24.0" width="96.6" height="154.0" rx="10" fill="url(#gbar)"/><text x="243.0" y="17.0" text-anchor="middle" class="chart-val">25</text><text x="243.0" y="206" text-anchor="middle" class="chart-lab">Memoria</text><rect x="336.7" y="54.8" width="96.6" height="123.2" rx="10" fill="url(#gbar)"/><text x="385.0" y="47.8" text-anchor="middle" class="chart-val">20</text><text x="385.0" y="206" text-anchor="middle" class="chart-lab">Autorregulación</text><rect x="478.7" y="54.8" width="96.6" height="123.2" rx="10" fill="url(#gbar)"/><text x="527.0" y="47.8" text-anchor="middle" class="chart-val">20</text><text x="527.0" y="206" text-anchor="middle" class="chart-lab">Motivación</text><rect x="620.7" y="116.4" width="96.6" height="61.6" rx="10" fill="url(#gbar)"/><text x="669.0" y="109.4" text-anchor="middle" class="chart-val">10</text><text x="669.0" y="206" text-anchor="middle" class="chart-lab">Colaboración familiar</text><line x1="30" y1="178" x2="740" y2="178" stroke="#0891B2" stroke-opacity=".35" stroke-width="2"/></svg>
+            <p class="chart-legend">Pesos o distribución orientativa de la propuesta (elaboración propia).</p>
+          </div>
+        </div>
+  <section class="wrap">
+    <section class="recursos" id="recursos" aria-labelledby="rec-h">
+      <p class="kicker">Recursos interactivos</p>
+      <h2 id="rec-h">Cuatro formas de explorar este infografia</h2>
+      <div class="rec-grid">
+        <a class="rec" href="#visual"><span aria-hidden="true">🧭</span><b>Esquema visual</b><small>Recorrido por los bloques de la propuesta.</small></a>
+        <a class="rec" href="#datos"><span aria-hidden="true">📊</span><b>Gráfico de datos</b><small>Pesos y distribución de la propuesta.</small></a>
+        <button type="button" class="rec" id="btn-audio"><span aria-hidden="true">🔊</span><b>Audio-resumen</b><small>Escucha la idea principal con la voz del navegador.</small></button>
+        <a class="rec" href="#quiz"><span aria-hidden="true">✅</span><b>Comprobación rápida</b><small>Dos preguntas con corrección inmediata.</small></a>
+      </div>
+    </section></section>
+  <section class="wrap">
+    <section class="quiz" id="quiz" aria-labelledby="quiz-h">
+      <p class="kicker">Comprobación rápida</p>
+      <h2 id="quiz-h">¿Lo has entendido? Comprueba tu idea clave</h2>
+      <div class="quiz-grid"><fieldset class="q" data-q="0"><legend><span class="q-num">1</span> En el caso, ¿qué factor ambiental se aborda con un rincón de estudio y una rutina breve?</legend><div class="opts"><button type="button" class="opt" data-q="0" data-o="0">El ruido y la falta de un lugar fijo en casa</button><button type="button" class="opt" data-q="0" data-o="1">La dificultad intrínseca del contenido</button><button type="button" class="opt" data-q="0" data-o="2">La ausencia de notificaciones</button></div><p class="fb" hidden></p></fieldset><fieldset class="q" data-q="1"><legend><span class="q-num">2</span> ¿Qué actividad implica directamente a las familias y por qué?</legend><div class="opts"><button type="button" class="opt" data-q="1" data-o="0">Expedición Paisajes de España, porque usa Google Earth.</button><button type="button" class="opt" data-q="1" data-o="1">Paisajes de mi familia, porque la entrevista y el reto familiar conectan la emoción con la memoria activa.</button><button type="button" class="opt" data-q="1" data-o="2">El quiz final, porque es individual.</button></div><p class="fb" hidden></p></fieldset></div>
+      <p class="score" id="score" aria-live="polite">Aciertos: 0 de 2</p>
+    </section></section>
+</main>
+<footer class="pie">
+  <div class="wrap">
+    <span><b>NE8 · Aprendemos en casa y en la Nube</b> · Modelo E 2026 · sin código</span>
+    <span>Fuente: Neuro/Exámenes ejemplos/NE8_modelo-e-2026_sin-codigo.pdf · Producto de estudio original · Material de estudio no oficial</span>
+  </div>
+</footer>
+<script>
+(function(){
+  const tipo = "infografia";
+  const qs = [{"pregunta": "En el caso, ¿qué factor ambiental se aborda con un rincón de estudio y una rutina breve?", "opciones": ["El ruido y la falta de un lugar fijo en casa", "La dificultad intrínseca del contenido", "La ausencia de notificaciones"], "correcta": 0, "explicacion": "Los factores ambientales se refieren al espacio, el ruido y los horarios; se atienden con un rincón estable y una rutina, no con más contenido ni con medidas sobre notificaciones."}, {"pregunta": "¿Qué actividad implica directamente a las familias y por qué?", "opciones": ["Expedición Paisajes de España, porque usa Google Earth.", "Paisajes de mi familia, porque la entrevista y el reto familiar conectan la emoción con la memoria activa.", "El quiz final, porque es individual."], "correcta": 1, "explicacion": "La segunda actividad diseña una entrevista familiar y un reto de recuperación espaciada en casa; la primera es individual con puesta en común y el quiz es una comprobación individual."}];
+  const SEC = [{"titulo": "El reto: aprender entre casa y la nube", "icono": "🏠", "etiqueta": "1", "resumen": "Contexto del caso: alumnado que combina presencial y herramientas digitales y muestra dificultades de atención, organización y motivación.", "puntos": ["Nivel y materia: 4.º de Educación Primaria (9-10 años), Ciencias Sociales, unidad «Los paisajes de España».", "Síntomas observados: distracción, tareas sin terminar, frustración ante lo digital y familias sin pautas de acompañamiento.", "Respuesta: propuesta e-learning con pedagogía visible, rutinas breves y una alianza explícita con las familias.", "Focos neuroeducativos: atención, memoria, autorregulación y motivación."], "nota": "El título de la propuesta es «Aprendemos en casa y en la Nube»."}, {"titulo": "Factores que influyen en el e-learning", "icono": "🧭", "etiqueta": "2", "resumen": "Cuatro familias de factores —emocionales, ambientales, motivacionales y tecnológicos— y cómo se abordan en el diseño.", "puntos": ["Emocionales: miedo al error, sobrecarga y soledad ante la pantalla; se abordan con retos graduados, feedback amable y presencia del docente.", "Ambientales: ruido en casa, falta de un lugar fijo de estudio y horarios dispersos; se abordan con una rutina breve, un rincón de estudio y recordatorios visuales.", "Motivacionales: tareas sin sentido, dificultad mal calibrada y ausencia de progreso visible; se abordan con elección, metas pequeñas y tablero de logros.", "Tecnológicos: notificaciones, multimodalidad excesiva y problemas de conexión; se abordan con un itinerario único, modo concentración y versión descargable de los materiales."], "nota": "Cada factor se traduce en una decisión concreta dentro de las actividades."}, {"titulo": "Emoción, atención y memoria en lo digital", "icono": "💓", "etiqueta": "3", "resumen": "La emoción marca qué se atiende; la atención decide qué entra en la memoria de trabajo; la consolidación fija lo aprendido.", "puntos": ["Emoción: lo relevante, novedoso o seguro moviliza la atención y aumenta la profundidad del procesamiento (Immordino-Yang y Damasio, 2007).", "Atención: filtra y selecciona la información que llega a la memoria de trabajo, de capacidad limitada (Baddeley y Hitch, 1974).", "Memoria: se consolida con repetición espaciada y recuperación activa, no con la simple relectura (Roediger y Karpicke, 2006).", "Riesgo digital: las notificaciones y el ruido visual fragmentan la atención y aumentan la carga extrínseca (Sweller, 1988).", "Síntesis: el diseño debe emocionar sin sobreestimular, guiar la atención y ofrecer oportunidades de recuperar lo aprendido."], "nota": "Emoción, atención y memoria forman un circuito, no tres compartimentos."}, {"titulo": "Actividad 1: «Expedición Paisajes de España»", "icono": "🗺️", "etiqueta": "4", "resumen": "Itinerario digital guiado para descubrir relieves y climas, con búsqueda activa y puesta en común síncrona.", "puntos": ["Objetivo: identificar y describir cuatro grandes paisajes y sus elementos con vocabulario geográfico.", "Procedimiento: vídeo segmentado en Edpuzzle; exploración con Google Earth; ficha en Google Slides; sesión síncrona de 20 minutos para compartir hallazgos.", "Recursos digitales: Edpuzzle, Google Earth, Google Slides y Google Classroom.", "Principio neuroeducativo: atención focalizada mediante segmentación y señalización; curiosidad y emoción positiva ante un entorno real."], "nota": "Duración: dos sesiones de 45 minutos y 30 minutos de trabajo asíncrono."}, {"titulo": "Actividad 2: «Paisajes de mi familia»", "icono": "👨‍👩‍👧", "etiqueta": "5", "resumen": "Actividad con familias: entrevista breve, creación de una infografía y reto de repaso espaciado.", "puntos": ["Objetivo: explicar un paisaje cercano a partir del relato de una familia y recordar el vocabulario clave.", "Procedimiento: entrevista de tres preguntas a un familiar; infografía en Canva con una foto o dibujo; reto familiar de cinco minutos en Kahoot o Quizizz en tres momentos separados.", "Recursos digitales: Canva, Google Meet para el encuentro inicial y Kahoot o Quizizz para el repaso.", "Principio neuroeducativo: memoria activa, elaboración personal, recuperación espaciada y vínculo emocional con la tarea."], "nota": "Las familias reciben una guía de dos páginas con preguntas y orientaciones."}, {"titulo": "Reflexión y justificación", "icono": "🪞", "etiqueta": "6", "resumen": "El enfoque reduce la sobrecarga digital, convierte a la familia en aliada y concreta principios neuroeducativos.", "puntos": ["Diseño cognitivo: rutinas breves, una sola tarea por pantalla y consignas visuales reducen la carga extrínseca (Sweller, 1988).", "Motivación y emoción: el aprendizaje conecta con la vida del alumnado y con su familia, lo que refuerza el sentido (Immordino-Yang y Damasio, 2007).", "Autorregulación: el tablero de progreso y las preguntas de cierre enseñan a planificar y revisar el esfuerzo.", "Límites: el uso de pantallas es breve y guiado; las familias participan con pautas claras y sin exigencia técnica."], "nota": "La reflexión personal completa se desarrolla en el documento de entrega (máximo, una página)."}, {"titulo": "Diseño interactivo de la infografía", "icono": "🎨", "etiqueta": "7", "resumen": "Infografía «Aprendemos en casa y en la Nube» con cinco elementos interactivos distintos.", "puntos": ["Tarjetas giratorias por factor, audio de bienvenida y una escala deslizante de bienestar digital.", "Punto interactivo sobre el mapa de España con paisajes y un quiz final de cuatro preguntas con feedback.", "Diseño original: paleta azul y turquesa, iconografía hogar-nube y una ruta visual de siete paradas.", "Accesibilidad: contraste alto, textos breves, subtítulos en el vídeo y versión imprimible de la guía familiar."], "nota": "El enlace se comprueba en navegación privada y se adjuntan capturas del proceso."}];
+  const state = {slide:0, active:0, quiz:qs.map(()=>null)};
+
+  // 1) tarjetas expandibles (infografia/tablero)
+  document.querySelectorAll('.card .more').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const card = btn.closest('.card'); const open = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true':'false');
+      btn.textContent = open ? 'Ocultar detalle' : 'Ver detalle';
+    });
+  });
+
+  // 2) presentación por diapositivas
+  if(tipo === 'presentacion'){
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const total = slides.length;
+    const bar = document.getElementById('bar'), count = document.getElementById('count');
+    const dots = Array.from(document.querySelectorAll('.dot'));
+    function show(i){
+      state.slide = Math.max(0, Math.min(total-1, i));
+      slides.forEach((s,k)=>{ s.classList.toggle('active', k===state.slide); s.setAttribute('aria-hidden', k===state.slide?'false':'true'); });
+      dots.forEach((d,k)=>d.classList.toggle('active', k===state.slide));
+      if(bar) bar.style.width = ((state.slide+1)/total*100).toFixed(1)+'%';
+      if(count) count.textContent = (state.slide+1)+' / '+total;
+    }
+    document.getElementById('prev')?.addEventListener('click',()=>show(state.slide-1));
+    document.getElementById('next')?.addEventListener('click',()=>show(state.slide+1));
+    dots.forEach(d=>d.addEventListener('click',()=>show(Number(d.dataset.dot))));
+    document.addEventListener('keydown',e=>{
+      if(e.key==='ArrowRight' && !e.target.matches('input,textarea')) show(state.slide+1);
+      if(e.key==='ArrowLeft' && !e.target.matches('input,textarea')) show(state.slide-1);
+    });
+    show(0);
+  }
+
+  // 3) detalle reutilizable para línea temporal y mapa
+  function detailHTML(s, idx){
+    const pts = (s.puntos||[]).map(p=>'<li>'+escapeHtml(p)+'</li>').join('');
+    const nota = s.nota ? '<p class="nota">'+escapeHtml(s.nota)+'</p>' : '';
+    return '<div class="det-head"><span class="big" aria-hidden="true">'+escapeHtml(s.icono||'•')+'</span><div><span class="badge">'+escapeHtml(s.etiqueta||String(idx+1))+'</span><h3>'+escapeHtml(s.titulo||'')+'</h3></div></div>'+
+      '<p class="lead">'+escapeHtml(s.resumen||'')+'</p><ul class="det-list">'+pts+'</ul>'+nota;
+  }
+  function escapeHtml(x){return String(x ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  function selectDetail(i, rootSel, nodeSel, detailId, countId){
+    const nodes = Array.from(document.querySelectorAll(nodeSel));
+    const box = document.getElementById(detailId);
+    if(!nodes.length || !box) return;
+    const idx = (i + nodes.length) % nodes.length;
+    state.active = idx;
+    nodes.forEach((n,k)=>n.setAttribute('aria-pressed', k===idx?'true':'false'));
+    box.innerHTML = detailHTML(SEC[idx], idx);
+    const cnt = document.getElementById(countId); if(cnt) cnt.textContent = (idx+1)+' de '+nodes.length;
+  }
+  if(tipo === 'linea_temporal'){
+    const nodes = Array.from(document.querySelectorAll('.tl-node'));
+    nodes.forEach((n,i)=>n.addEventListener('click',()=>selectDetail(i,'.timeline','.tl-node','detalle','tl-count')));
+    document.getElementById('tl-prev')?.addEventListener('click',()=>selectDetail(state.active-1,'.timeline','.tl-node','detalle','tl-count'));
+    document.getElementById('tl-next')?.addEventListener('click',()=>selectDetail(state.active+1,'.timeline','.tl-node','detalle','tl-count'));
+    selectDetail(0,'.timeline','.tl-node','detalle','tl-count');
+  }
+  if(tipo === 'mapa_conceptual' || tipo === 'mapa_mental'){
+    document.querySelectorAll('.mapa-node').forEach((n,i)=>n.addEventListener('click',()=>selectDetail(i,'.mapa','.mapa-node','detalle',null)));
+    selectDetail(0,'.mapa','.mapa-node','detalle',null);
+  }
+
+  // 4) ruta visual: llevar al bloque correspondiente
+  document.querySelectorAll('.ruta-node').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const i = Number(btn.dataset.goto);
+      if(tipo === 'presentacion'){
+        document.querySelectorAll('.dot')[i+1]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else if(tipo === 'linea_temporal'){
+        document.querySelectorAll('.tl-node')[i]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else if(tipo === 'mapa_conceptual' || tipo === 'mapa_mental'){
+        document.querySelectorAll('.mapa-node')[i]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else {
+        const card = document.querySelector('.card[data-i="'+i+'"]');
+        if(card){ card.classList.add('open'); const m=card.querySelector('.more'); if(m){m.setAttribute('aria-expanded','true'); m.textContent='Ocultar detalle';} card.scrollIntoView({behavior:'smooth', block:'center'}); }
+      }
+    });
+  });
+
+  // 5) quiz
+  const scoreEl = document.getElementById('score');
+  function updateScore(){
+    const ok = state.quiz.filter(x=>x===true).length;
+    if(scoreEl) scoreEl.textContent = 'Aciertos: '+ok+' de '+qs.length;
+  }
+  document.querySelectorAll('.opt').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const qi = Number(btn.dataset.q), oi = Number(btn.dataset.o);
+      const q = qs[qi]; if(!q) return;
+      const field = document.querySelector('.q[data-q="'+qi+'"]');
+      field.querySelectorAll('.opt').forEach(b=>{ b.disabled = true; });
+      const correct = Number(q.correcta) === oi;
+      btn.classList.add(correct ? 'ok' : 'bad');
+      if(!correct){ field.querySelector('.opt[data-o="'+Number(q.correcta)+'"]')?.classList.add('ok'); }
+      const fb = field.querySelector('.fb');
+      if(fb){ fb.hidden = false; fb.innerHTML = '<b>'+(correct?'¡Correcto!':'Casi.')+'</b> '+escapeHtml(q.explicacion||''); }
+      state.quiz[qi] = correct; updateScore();
+    });
+  });
+
+  // 6) audio-resumen con la voz del navegador
+  const audioBtn = document.getElementById('btn-audio');
+  if(audioBtn){
+    audioBtn.addEventListener('click',()=>{
+      const txt = "Aprendemos en casa y en la Nube. Una propuesta e-learning que une aula, hogar y nube para atender, recordar y motivarse. Infografía interactiva que responde al caso «Aprendemos en casa y en la Nube»: factores que influyen en la atención e-learning, relación entre emoción, atención y memoria, dos actividades con TIC —una con familias— y reflexión personal.";
+      if(!('speechSynthesis' in window)){ audioBtn.querySelector('small').textContent = 'Este navegador no tiene voz integrada; lee el resumen en pantalla.'; return; }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'es-ES'; u.rate = 0.98;
+      window.speechSynthesis.speak(u);
+      audioBtn.classList.add('playing');
+      setTimeout(()=>audioBtn.classList.remove('playing'), 3000);
+    });
+  }
+
+  // 7) impresión
+  document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
+
+  // 8) scrollspy sencillo
+  const links = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
+  const secs = links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if('IntersectionObserver' in window && secs.length){
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{ if(en.isIntersecting){ links.forEach(a=>a.style.background = a.getAttribute('href')==='#'+en.target.id ? '#e8f1f8' : ''); } });
+    },{rootMargin:'-30% 0px -60% 0px'});
+    secs.forEach(s=>io.observe(s));
+  }
+})();
+</script>
+</body>
+</html>

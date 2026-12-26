@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NE7 · Habilidades de pensamiento según Monereo</title>
+<meta name="description" content="Mapa mental interactivo sobre las siete habilidades de pensamiento de la clasificación de Monereo, con una actividad y un recurso TIC por habilidad en 3.º de ESO y un apartado de conclusiones que las defiende.">
+<style>
+:root{--c:#9333EA;--c2:#4C1D95;--ink:#13202b;--muted:#4b5b6b;--bg:#f4f7fb;--surf:#ffffff;--line:#d7e0ea;--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+img,svg{max-width:100%;height:auto}
+a{color:var(--c2)}
+button{font:inherit;cursor:pointer}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--c2);padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{left:12px}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--c2);text-decoration:none;margin-right:auto}
+.brand .mark{background:var(--c);color:#fff;border-radius:10px;padding:5px 9px;font-size:.82rem;letter-spacing:.04em}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;color:var(--muted);font-size:.86rem;padding:6px 9px;border-radius:999px}
+.nav a:hover,.nav a:focus-visible{background:#eef3f8;color:var(--c2)}
+.top-actions{display:flex;gap:6px}
+.btn{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:7px 12px;font-size:.82rem;font-weight:700}
+.btn:hover{border-color:var(--c)}
+.btn.primary{background:var(--c);color:#fff;border-color:var(--c)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;border-radius:0 0 34px 34px;padding:34px 0 40px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,.12)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(220px,.65fr);gap:28px;align-items:center}
+.badge-model{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.03em;margin:0 0 12px}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,4.5vw,3.45rem);line-height:1.05;margin:0 0 10px}
+.lema{font-size:1.15rem;font-weight:600;margin:0 0 10px;opacity:.95}
+.hero p.resumen{font-size:1rem;opacity:.92;margin:0 0 16px;max-width:680px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none}
+.meta li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 11px;font-size:.8rem}
+.hero-art{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:26px;padding:22px;text-align:center}
+.hero-art .big{font-size:4.8rem;line-height:1;display:block;margin-bottom:8px}
+.hero-art b{display:block;font-size:1.05rem;margin-bottom:4px}
+.hero-art small{opacity:.9;font-size:.83rem}
+.acciones{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.acciones .btn{background:#fff;border-color:transparent;color:var(--c2)}
+.acciones .btn.primary{background:var(--c);color:#fff;border-color:var(--c)}
+.kicker{text-transform:uppercase;letter-spacing:.1em;font-size:.74rem;font-weight:800;color:var(--c);margin:0 0 6px}
+section{padding:26px 0}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.45rem,2.5vw,2.05rem);line-height:1.15;margin:0 0 12px;color:var(--c2)}
+h3{font-size:1.06rem;margin:0 0 8px;color:var(--c2)}
+.lead{font-size:1.02rem;color:var(--muted);margin:0 0 10px}
+.intro-band{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-top:18px}
+.intro-band p{margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;min-height:190px;box-shadow:0 1px 0 rgba(16,24,40,.03)}
+.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.ico{font-size:1.7rem;line-height:1}
+.badge{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c2);border-radius:999px;padding:3px 10px;font-size:.76rem;font-weight:800}
+.res{color:var(--muted);margin:0 0 10px;font-size:.93rem}
+.det{display:none;margin-top:4px}
+.card.open .det{display:block}
+.det ul{margin:0 0 8px;padding-left:18px;font-size:.9rem}
+.more{margin-top:auto;align-self:flex-start;border:1px solid var(--line);background:#fff;color:var(--c2);font-weight:700;border-radius:999px;padding:7px 12px;font-size:.82rem}
+.card.open .more{background:var(--c2);color:#fff;border-color:var(--c2)}
+.nota{background:#f1f6fb;border-left:4px solid var(--c);padding:8px 10px;margin:8px 0 0;border-radius:0 10px 10px 0;font-size:.86rem}
+.visual-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;align-items:start}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.ruta{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0 0}
+.ruta li{flex:1 1 150px}
+.ruta-node{width:100%;text-align:left;background:#f7fafc;border:1px solid var(--line);border-radius:14px;padding:9px 10px;display:flex;gap:8px;align-items:center;color:var(--c2);font-weight:700;font-size:.82rem}
+.ruta-node:hover{border-color:var(--c)}
+.ruta-num{background:var(--c);color:#fff;border-radius:8px;min-width:24px;height:24px;display:grid;place-items:center;font-size:.78rem}
+.ruta-ico{font-size:1.1rem}
+.chart{display:block;width:100%;background:#fff;border-radius:14px}
+.chart-val{font-size:15px;font-weight:800;fill:var(--c2)}
+.chart-lab{font-size:12px;fill:#334155}
+.chart-legend{font-size:.8rem;color:var(--muted);margin:6px 0 0}
+.recursos{background:linear-gradient(180deg,#fff,#eef5fa);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.rec-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.rec{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font:inherit;text-align:left}
+.rec span{font-size:1.4rem;display:block;margin-bottom:4px}
+.rec b{display:block;color:var(--c2);font-size:.92rem}
+.rec small{display:block;color:var(--muted);font-size:.78rem;margin-top:2px}
+.rec:hover{border-color:var(--c)}
+.deck{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:16px;box-shadow:0 14px 34px rgba(16,24,40,.08)}
+.deck-bar{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.progress{flex:1;height:8px;border-radius:999px;background:#e7eef5;overflow:hidden}
+.progress span{display:block;height:100%;width:10%;background:var(--c);transition:width .25s ease}
+.count{font-size:.8rem;font-weight:800;color:var(--muted);min-width:44px;text-align:right}
+.stage{position:relative;min-height:380px;border-radius:20px;background:linear-gradient(135deg,#f8fbff,#edf5fb);border:1px solid var(--line);overflow:hidden}
+.slide{display:none;padding:28px 30px;min-height:380px}
+.slide.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:.2;transform:translateY(4px)}to{opacity:1;transform:none}}
+.slide-cover{min-height:310px;display:flex;flex-direction:column;justify-content:center}
+.slide-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.slide-ico{font-size:2.1rem;line-height:1}
+.slide h2{font-size:clamp(1.4rem,3vw,2.15rem);margin:0 0 10px}
+.slide-pts{margin:12px 0 0;padding-left:20px}
+.slide-pts li{margin:7px 0;font-size:1.02rem}
+.deck-ctrl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;flex-wrap:wrap}
+.deck-ctrl button{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:8px 14px;font-weight:800}
+.deck-ctrl button:hover{border-color:var(--c)}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dot{width:12px;height:12px;border-radius:50%;padding:0;border:1px solid var(--c);background:#fff}
+.dot.active{background:var(--c)}
+.hint{font-size:.8rem;color:var(--muted);margin:8px 2px 0}
+.tl-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:16px;align-items:start}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline:before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--c),var(--c2));border-radius:3px}
+.timeline li{position:relative;padding:0 0 12px 0}
+.tl-node{width:100%;text-align:left;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 12px 10px 8px;color:var(--ink);position:relative}
+.tl-node:hover,.tl-node[aria-pressed="true"]{border-color:var(--c);box-shadow:0 8px 20px rgba(16,24,40,.08)}
+.tl-dot{width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.82rem;flex:0 0 32px;z-index:1;border:3px solid #fff;box-shadow:0 0 0 2px var(--c)}
+.tl-body{display:flex;flex-direction:column;gap:2px}
+.tl-ico{font-size:1.25rem}
+.tl-body b{color:var(--c2);font-size:.95rem}
+.tl-body small{color:var(--muted);font-size:.82rem}
+.tl-detail,.mapa-detail{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:18px;min-height:220px;position:sticky;top:84px}
+.det-head{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.det-head .big{font-size:2rem}
+.det-head h3{margin:0}
+.det-list{margin:8px 0 0;padding-left:19px}
+.det-list li{margin:5px 0;font-size:.94rem}
+.tl-ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px}
+.tl-ctrl button{border:1px solid var(--line);background:#fff;color:var(--c2);border-radius:999px;padding:7px 13px;font-weight:800}
+.tl-ctrl span{font-size:.82rem;color:var(--muted);font-weight:700}
+.mapa{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:22px;display:grid;grid-template-columns:minmax(180px,.62fr) minmax(0,1.38fr);gap:20px;align-items:center}
+.hub{background:radial-gradient(circle at 30% 20%,var(--c),var(--c2));color:#fff;border-radius:50%;aspect-ratio:1;max-width:230px;width:100%;margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;box-shadow:0 16px 32px rgba(16,24,40,.16)}
+.hub span{font-size:2.4rem;line-height:1}
+.hub b{font-family:Georgia,serif;font-size:1.05rem;margin:4px 0 2px}
+.hub small{font-size:.73rem;opacity:.9;line-height:1.25}
+.ramas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mapa-node{display:flex;gap:9px;align-items:flex-start;text-align:left;background:#f8fbfe;border:1px solid var(--line);border-radius:16px;padding:10px 11px;color:var(--ink)}
+.mapa-node:hover,.mapa-node[aria-pressed="true"]{border-color:var(--c);background:#fff;box-shadow:0 7px 16px rgba(16,24,40,.08)}
+.mapa-ico{font-size:1.3rem}
+.mapa-node b{display:block;font-size:.86rem;color:var(--c2)}
+.mapa-node small{display:block;font-size:.76rem;color:var(--muted);margin-top:2px}
+.mapa-wrap{display:grid;gap:14px}
+.mapa-wrap .mapa-detail{position:static;min-height:120px}
+.quiz{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.q{border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0}
+.q legend{font-weight:700;font-size:.94rem;padding:0 4px}
+.q-num{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font-size:.75rem;margin-right:4px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{text-align:left;border:1px solid var(--line);background:#f8fbfe;border-radius:12px;padding:8px 10px;font-size:.87rem;color:var(--ink)}
+.opt:hover{border-color:var(--c)}
+.opt.ok{background:#dcfce7;border-color:#16a34a;font-weight:700}
+.opt.bad{background:#fee2e2;border-color:#dc2626}
+.fb{font-size:.83rem;color:var(--muted);margin:8px 0 0}
+.score{font-weight:800;color:var(--c2);margin:12px 0 0}
+footer.pie{border-top:1px solid var(--line);margin-top:18px;padding:20px 0 32px;color:var(--muted);font-size:.82rem}
+footer.pie .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.sim{background:#fef3c7;color:#78350f;border:1px solid #f59e0b;border-radius:999px;padding:3px 10px;font-weight:800;font-size:.75rem;display:inline-block;margin-bottom:8px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-art{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.rec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.visual-grid,.tl-grid,.quiz-grid{grid-template-columns:1fr}.tl-detail{position:static}.mapa{grid-template-columns:1fr}.hub{max-width:190px}}
+@media(max-width:560px){.cards,.ramas{grid-template-columns:1fr}.topin{padding:8px 14px}.nav{display:none}.hero{padding:24px 0 28px}.stage{min-height:0}.slide{padding:18px 16px;min-height:0}.rec-grid{grid-template-columns:1fr}.wrap{padding:0 15px}.card{min-height:0}}
+@media print{
+ .top,.hero-art,.deck-ctrl,.hint,.recursos,.acciones,.skip,.more,.opt{display:none!important}
+ body{background:#fff;color:#000}
+ .hero{background:#fff!important;color:#000;border:2px solid #000;border-radius:0}
+ .hero p,.hero h1{color:#000!important}
+ .slide,.det{display:block!important;page-break-inside:avoid;border:1px solid #999;margin:0 0 10px;border-radius:8px}
+ .card{break-inside:avoid;box-shadow:none}
+ .stage{overflow:visible;border:0;background:#fff}
+ .deck,.panel,.quiz,.card,.mapa,.mapa-detail,.tl-detail{border-color:#999;box-shadow:none}
+ .opt.ok,.opt.bad{background:#fff!important}
+ a{color:#000}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top" id="inicio">
+  <div class="topin">
+    <a class="brand" href="#inicio"><span class="mark">NE7</span><span>Habilidades de pensamiento según Monereo</span></a>
+    <nav class="nav" aria-label="Secciones"><a href="#inicio">Inicio</a><a href="#visual">Producto</a><a href="#esquema-panel">Esquema</a><a href="#datos">Datos</a><a href="#quiz">Comprobación</a></nav>
+    <div class="top-actions">
+      <button type="button" class="btn" data-print>Imprimir</button>
+      <a class="btn primary" href="#quiz">Comprobar</a>
+    </div>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        
+        <span class="badge-model">Modelo E 2025 · código 10219056</span>
+        <h1>Habilidades de pensamiento según Monereo</h1>
+        <p class="lema">Siete habilidades, siete actividades y siete TIC para aprender a pensar en Lengua.</p>
+        <p class="resumen">Mapa mental interactivo sobre las siete habilidades de pensamiento de la clasificación de Monereo, con una actividad y un recurso TIC por habilidad en 3.º de ESO y un apartado de conclusiones que las defiende.</p>
+        <ul class="meta"><li>Modelo E 2025 · código 10219056</li><li>3.º de Educación Secundaria Obligatoria (Lengua Castellana y Literatura)</li><li>Habilidades de pensamiento · Lengua y estrategias de aprendizaje</li></ul>
+        <div class="acciones"><a class="btn primary" href="#visual">Explorar el producto</a><a class="btn" href="#quiz">Comprobación rápida</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span class="big">💡</span><b>NE7</b><small>3.º de Educación Secundaria Obligatoria (Lengua Castellana y Literatura)</small></div>
+    </div>
+  </section>
+  
+    <section class="wrap" aria-labelledby="idea-h">
+      <div class="intro-band">
+        <p class="kicker">Idea en una frase</p>
+        <h2 id="idea-h">Siete habilidades, siete actividades y siete TIC para aprender a pensar en Lengua.</h2>
+        <p>Mapa mental interactivo sobre las siete habilidades de pensamiento de la clasificación de Monereo, con una actividad y un recurso TIC por habilidad en 3.º de ESO y un apartado de conclusiones que las defiende.</p>
+      </div>
+    </section>
+  
+    <section class="wrap" aria-labelledby="visual-h">
+      <p class="kicker">Producto interactivo · mapa mental</p>
+      <h2 id="visual-h">Explora la propuesta</h2>
+      
+    <section class="mapa-wrap" id="visual" aria-label="Mapa mental interactivo">
+      <div class="mapa">
+        <div class="hub"><span aria-hidden="true">💡</span><b>Habilidades de pensamiento según Monereo</b><small>Siete habilidades, siete actividades y siete TIC para aprender a pensar en Lengua.</small></div>
+        <div class="ramas"><button type="button" class="mapa-node" data-i="0" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">📚</span><span><b>1 · Conocimiento: activar lo que ya se sabe</b><small>Recordar e identificar conceptos, datos y estructuras básicas del área.</small></span></button><button type="button" class="mapa-node" data-i="1" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">🧩</span><span><b>2 · Comprensión: explicar con tus palabras</b><small>Interpretar y parafrasear la información, elaborando una representación propia.</small></span></button><button type="button" class="mapa-node" data-i="2" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">🔍</span><span><b>3 · Observación: mirar con intención</b><small>Detectar elementos, diferencias y detalles relevantes en un objeto de estudio.</small></span></button><button type="button" class="mapa-node" data-i="3" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">✍️</span><span><b>4 · Aplicación: usar lo aprendido</b><small>Transferir reglas y estructuras a una producción propia.</small></span></button><button type="button" class="mapa-node" data-i="4" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">🔬</span><span><b>5 · Análisis: descomponer para entender</b><small>Separar las partes de un texto, comparar fuentes y detectar intenciones o sesgos.</small></span></button><button type="button" class="mapa-node" data-i="5" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">🎙️</span><span><b>6 · Síntesis: crear y conectar</b><small>Integrar información de varias fuentes en una producción nueva y coherente.</small></span></button><button type="button" class="mapa-node" data-i="6" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">⚖️</span><span><b>7 · Evaluación: juzgar con criterios</b><small>Valorar el propio trabajo y el ajeno con criterios explícitos.</small></span></button><button type="button" class="mapa-node" data-i="7" aria-pressed="false"><span class="mapa-ico" aria-hidden="true">🏛️</span><span><b>8 · Conclusiones: defender las habilidades de pensamiento</b><small>Las siete habilidades forman un continuo: no se sustituyen, se escalonan y se transfieren a cualquier materia.</small></span></button></div>
+      </div>
+      <aside class="mapa-detail" id="detalle" aria-live="polite"></aside>
+    </section>
+    </section>
+  
+  
+  
+        <div class="visual-grid">
+          <div class="panel" id="esquema-panel">
+            <h3>Esquema visual del recorrido</h3>
+            <p class="chart-legend">Pulsa un paso para abrir o resaltar su bloque.</p>
+            <ol class="ruta" aria-label="Recorrido de la propuesta"><li><button type="button" class="ruta-node" data-goto="0" aria-label="Ir a Conocimiento: activar lo que ya se sabe"><span class="ruta-num">1</span><span class="ruta-ico" aria-hidden="true">📚</span><span class="ruta-txt">Conocimiento: activar lo que ya se sabe</span></button></li><li><button type="button" class="ruta-node" data-goto="1" aria-label="Ir a Comprensión: explicar con tus palabras"><span class="ruta-num">2</span><span class="ruta-ico" aria-hidden="true">🧩</span><span class="ruta-txt">Comprensión: explicar con tus palabras</span></button></li><li><button type="button" class="ruta-node" data-goto="2" aria-label="Ir a Observación: mirar con intención"><span class="ruta-num">3</span><span class="ruta-ico" aria-hidden="true">🔍</span><span class="ruta-txt">Observación: mirar con intención</span></button></li><li><button type="button" class="ruta-node" data-goto="3" aria-label="Ir a Aplicación: usar lo aprendido"><span class="ruta-num">4</span><span class="ruta-ico" aria-hidden="true">✍️</span><span class="ruta-txt">Aplicación: usar lo aprendido</span></button></li><li><button type="button" class="ruta-node" data-goto="4" aria-label="Ir a Análisis: descomponer para entender"><span class="ruta-num">5</span><span class="ruta-ico" aria-hidden="true">🔬</span><span class="ruta-txt">Análisis: descomponer para entender</span></button></li><li><button type="button" class="ruta-node" data-goto="5" aria-label="Ir a Síntesis: crear y conectar"><span class="ruta-num">6</span><span class="ruta-ico" aria-hidden="true">🎙️</span><span class="ruta-txt">Síntesis: crear y conectar</span></button></li><li><button type="button" class="ruta-node" data-goto="6" aria-label="Ir a Evaluación: juzgar con criterios"><span class="ruta-num">7</span><span class="ruta-ico" aria-hidden="true">⚖️</span><span class="ruta-txt">Evaluación: juzgar con criterios</span></button></li><li><button type="button" class="ruta-node" data-goto="7" aria-label="Ir a Conclusiones: defender las habilidades de pensamiento"><span class="ruta-num">8</span><span class="ruta-ico" aria-hidden="true">🏛️</span><span class="ruta-txt">Conclusiones: defender las habilidades de pensamiento</span></button></li></ol>
+          </div>
+          <div class="panel" id="datos">
+            <h3>Datos clave de la propuesta</h3>
+            <svg class="chart" viewBox="0 0 760 230" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Gráfico de datos clave</title><desc id="chart-desc">Conocimiento: 15; Comprensión: 30; Observación y aplicación: 50; Análisis y síntesis: 75; Evaluación: 95</desc><defs><linearGradient id="gbar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9333EA"/><stop offset="1" stop-color="#4C1D95"/></linearGradient></defs><rect x="52.7" y="153.7" width="96.6" height="24.3" rx="10" fill="url(#gbar)"/><text x="101.0" y="146.7" text-anchor="middle" class="chart-val">15</text><text x="101.0" y="206" text-anchor="middle" class="chart-lab">Conocimiento</text><rect x="194.7" y="129.4" width="96.6" height="48.6" rx="10" fill="url(#gbar)"/><text x="243.0" y="122.4" text-anchor="middle" class="chart-val">30</text><text x="243.0" y="206" text-anchor="middle" class="chart-lab">Comprensión</text><rect x="336.7" y="96.9" width="96.6" height="81.1" rx="10" fill="url(#gbar)"/><text x="385.0" y="89.9" text-anchor="middle" class="chart-val">50</text><text x="385.0" y="206" text-anchor="middle" class="chart-lab">Observación y aplicación</text><rect x="478.7" y="56.4" width="96.6" height="121.6" rx="10" fill="url(#gbar)"/><text x="527.0" y="49.4" text-anchor="middle" class="chart-val">75</text><text x="527.0" y="206" text-anchor="middle" class="chart-lab">Análisis y síntesis</text><rect x="620.7" y="24.0" width="96.6" height="154.0" rx="10" fill="url(#gbar)"/><text x="669.0" y="17.0" text-anchor="middle" class="chart-val">95</text><text x="669.0" y="206" text-anchor="middle" class="chart-lab">Evaluación</text><line x1="30" y1="178" x2="740" y2="178" stroke="#9333EA" stroke-opacity=".35" stroke-width="2"/></svg>
+            <p class="chart-legend">Pesos o distribución orientativa de la propuesta (elaboración propia).</p>
+          </div>
+        </div>
+  <section class="wrap">
+    <section class="recursos" id="recursos" aria-labelledby="rec-h">
+      <p class="kicker">Recursos interactivos</p>
+      <h2 id="rec-h">Cuatro formas de explorar este mapa mental</h2>
+      <div class="rec-grid">
+        <a class="rec" href="#visual"><span aria-hidden="true">🧭</span><b>Esquema visual</b><small>Recorrido por los bloques de la propuesta.</small></a>
+        <a class="rec" href="#datos"><span aria-hidden="true">📊</span><b>Gráfico de datos</b><small>Pesos y distribución de la propuesta.</small></a>
+        <button type="button" class="rec" id="btn-audio"><span aria-hidden="true">🔊</span><b>Audio-resumen</b><small>Escucha la idea principal con la voz del navegador.</small></button>
+        <a class="rec" href="#quiz"><span aria-hidden="true">✅</span><b>Comprobación rápida</b><small>Dos preguntas con corrección inmediata.</small></a>
+      </div>
+    </section></section>
+  <section class="wrap">
+    <section class="quiz" id="quiz" aria-labelledby="quiz-h">
+      <p class="kicker">Comprobación rápida</p>
+      <h2 id="quiz-h">¿Lo has entendido? Comprueba tu idea clave</h2>
+      <div class="quiz-grid"><fieldset class="q" data-q="0"><legend><span class="q-num">1</span> ¿Qué actividad y recurso TIC se asocian a la habilidad de síntesis?</legend><div class="opts"><button type="button" class="opt" data-q="0" data-o="0">Coevaluar noticias en Google Forms</button><button type="button" class="opt" data-q="0" data-o="1">Grabar un pódcast de dos minutos en Audacity</button><button type="button" class="opt" data-q="0" data-o="2">Clasificar titulares en Mentimeter</button></div><p class="fb" hidden></p></fieldset><fieldset class="q" data-q="1"><legend><span class="q-num">2</span> ¿Por qué se incluye un apartado de conclusiones en el mapa?</legend><div class="opts"><button type="button" class="opt" data-q="1" data-o="0">Porque lo exige el formato del mapa.</button><button type="button" class="opt" data-q="1" data-o="1">Para defender que las habilidades de pensamiento se enseñan dentro de la materia y se transfieren.</button><button type="button" class="opt" data-q="1" data-o="2">Para repetir la definición de cada habilidad.</button></div><p class="fb" hidden></p></fieldset></div>
+      <p class="score" id="score" aria-live="polite">Aciertos: 0 de 2</p>
+    </section></section>
+</main>
+<footer class="pie">
+  <div class="wrap">
+    <span><b>NE7 · Habilidades de pensamiento según Monereo</b> · Modelo E 2025 · código 10219056</span>
+    <span>Fuente: Neuro/Exámenes ejemplos/NE7_modelo-e-2025_10219056.pdf · Producto de estudio original · Material de estudio no oficial</span>
+  </div>
+</footer>
+<script>
+(function(){
+  const tipo = "mapa_mental";
+  const qs = [{"pregunta": "¿Qué actividad y recurso TIC se asocian a la habilidad de síntesis?", "opciones": ["Coevaluar noticias en Google Forms", "Grabar un pódcast de dos minutos en Audacity", "Clasificar titulares en Mentimeter"], "correcta": 1, "explicacion": "La síntesis integra dos noticias en una producción nueva, el pódcast con Audacity; Google Forms corresponde a evaluación y Mentimeter al análisis."}, {"pregunta": "¿Por qué se incluye un apartado de conclusiones en el mapa?", "opciones": ["Porque lo exige el formato del mapa.", "Para defender que las habilidades de pensamiento se enseñan dentro de la materia y se transfieren.", "Para repetir la definición de cada habilidad."], "correcta": 1, "explicacion": "El enunciado pide conclusiones que defiendan las habilidades; el apartado argumenta su valor educativo y su transferencia, no repite definiciones."}];
+  const SEC = [{"titulo": "Conocimiento: activar lo que ya se sabe", "icono": "📚", "etiqueta": "1", "resumen": "Recordar e identificar conceptos, datos y estructuras básicas del área.", "puntos": ["Qué es: habilidad de evocar y reconocer información relevante (hechos, términos y reglas).", "Actividad: «Caza de conceptos»; localizar en tres textos periodísticos los elementos de la noticia (titular, entradilla, lead y fuentes).", "Recurso TIC: Quizlet, con tarjetas y test de emparejamiento sobre géneros periodísticos.", "Por qué: la recuperación activa con feedback fortalece la memoria y prepara la comprensión (Roediger y Karpicke, 2006)."], "nota": "Sin una base sólida de conceptos no se puede comprender ni crear."}, {"titulo": "Comprensión: explicar con tus palabras", "icono": "🧩", "etiqueta": "2", "resumen": "Interpretar y parafrasear la información, elaborando una representación propia.", "puntos": ["Qué es: organizar y relacionar la información para explicarla con palabras propias.", "Actividad: reescribir una noticia para un público de 10 años y comentar las versiones de dos compañeros en un muro común.", "Recurso TIC: Padlet, con una columna por equipo y comentarios de retroalimentación.", "Por qué: la elaboración con lenguaje propio consolida la comprensión y el muro hace visible el progreso."], "nota": "Explicar a otro es una de las mejores pruebas de comprensión."}, {"titulo": "Observación: mirar con intención", "icono": "🔍", "etiqueta": "3", "resumen": "Detectar elementos, diferencias y detalles relevantes en un objeto de estudio.", "puntos": ["Qué es: fijar intencionalmente la atención en rasgos, patrones y detalles de un texto o una imagen.", "Actividad: explorar la primera página de un diario digital y señalar en una imagen interactiva jerarquía visual, secciones y reclamos.", "Recurso TIC: Genially, con puntos calientes sobre una portada de periódico.", "Por qué: la imagen interactiva guía la mirada y pide justificar cada hallazgo."], "nota": "Observar no es mirar: es buscar con una pregunta."}, {"titulo": "Aplicación: usar lo aprendido", "icono": "✍️", "etiqueta": "4", "resumen": "Transferir reglas y estructuras a una producción propia.", "puntos": ["Qué es: emplear el conocimiento en una situación nueva siguiendo criterios de calidad.", "Actividad: redactar y maquetar una noticia de tres párrafos con titular y fuentes sobre un acto del centro.", "Recurso TIC: Canva, con plantilla de periódico y lista de comprobación.", "Por qué: el producto final da sentido a la tarea y activa la motivación por la competencia."], "nota": "La aplicación convierte la teoría en práctica visible."}, {"titulo": "Análisis: descomponer para entender", "icono": "🔬", "etiqueta": "5", "resumen": "Separar las partes de un texto, comparar fuentes y detectar intenciones o sesgos.", "puntos": ["Qué es: descomponer el objeto, distinguir elementos y establecer relaciones causa-efecto.", "Actividad: comparar titulares de dos medios sobre una misma noticia y clasificarlos según sensacionalismo, fuente y evidencia.", "Recurso TIC: Mentimeter, con una matriz de columnas para clasificar y comparar en grupo.", "Por qué: la comparación guiada entrena el pensamiento crítico y la argumentación."], "nota": "Analizar es preguntar quién lo dice, cómo lo dice y por qué."}, {"titulo": "Síntesis: crear y conectar", "icono": "🎙️", "etiqueta": "6", "resumen": "Integrar información de varias fuentes en una producción nueva y coherente.", "puntos": ["Qué es: combinar elementos dispersos para construir un todo original con sentido.", "Actividad: grabar un pódcast de dos minutos que conecte dos noticias sobre un mismo tema y proponga una conclusión.", "Recurso TIC: Audacity, para grabar, editar y exportar el pódcast.", "Por qué: crear un producto nuevo exige seleccionar, jerarquizar y reformular."], "nota": "La síntesis obliga a elegir lo esencial y a darle una forma propia."}, {"titulo": "Evaluación: juzgar con criterios", "icono": "⚖️", "etiqueta": "7", "resumen": "Valorar el propio trabajo y el ajeno con criterios explícitos.", "puntos": ["Qué es: emitir juicios fundamentados según criterios y valorar alternativas.", "Actividad: coevaluar las noticias de Canva con una rúbrica de cuatro criterios y proponer una mejora concreta.", "Recurso TIC: Google Forms, con rúbrica de escala y comentario abierto por equipo.", "Por qué: la coevaluación con criterios compartidos hace visible el valor del proceso y no solo de la nota."], "nota": "Evaluar con criterios enseña a aprender del error propio y ajeno."}, {"titulo": "Conclusiones: defender las habilidades de pensamiento", "icono": "🏛️", "etiqueta": "8", "resumen": "Las siete habilidades forman un continuo: no se sustituyen, se escalonan y se transfieren a cualquier materia.", "puntos": ["El pensamiento estratégico no es un contenido aparte: se enseña dentro de la asignatura y se transfiere a situaciones nuevas (Monereo, 1994).", "La tecnología aporta el andamiaje justo: no sustituye el esfuerzo cognitivo, lo hace visible y compartible.", "Analizar, sintetizar y evaluar son las habilidades que más preparan para la ciudadanía crítica y para el estudio autónomo.", "La conferencia termina con un compromiso: integrar una habilidad de pensamiento por unidad didáctica."], "nota": "Defender estas habilidades es defender una escuela que enseña a pensar, no solo a aprobar."}];
+  const state = {slide:0, active:0, quiz:qs.map(()=>null)};
+
+  // 1) tarjetas expandibles (infografia/tablero)
+  document.querySelectorAll('.card .more').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const card = btn.closest('.card'); const open = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true':'false');
+      btn.textContent = open ? 'Ocultar detalle' : 'Ver detalle';
+    });
+  });
+
+  // 2) presentación por diapositivas
+  if(tipo === 'presentacion'){
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const total = slides.length;
+    const bar = document.getElementById('bar'), count = document.getElementById('count');
+    const dots = Array.from(document.querySelectorAll('.dot'));
+    function show(i){
+      state.slide = Math.max(0, Math.min(total-1, i));
+      slides.forEach((s,k)=>{ s.classList.toggle('active', k===state.slide); s.setAttribute('aria-hidden', k===state.slide?'false':'true'); });
+      dots.forEach((d,k)=>d.classList.toggle('active', k===state.slide));
+      if(bar) bar.style.width = ((state.slide+1)/total*100).toFixed(1)+'%';
+      if(count) count.textContent = (state.slide+1)+' / '+total;
+    }
+    document.getElementById('prev')?.addEventListener('click',()=>show(state.slide-1));
+    document.getElementById('next')?.addEventListener('click',()=>show(state.slide+1));
+    dots.forEach(d=>d.addEventListener('click',()=>show(Number(d.dataset.dot))));
+    document.addEventListener('keydown',e=>{
+      if(e.key==='ArrowRight' && !e.target.matches('input,textarea')) show(state.slide+1);
+      if(e.key==='ArrowLeft' && !e.target.matches('input,textarea')) show(state.slide-1);
+    });
+    show(0);
+  }
+
+  // 3) detalle reutilizable para línea temporal y mapa
+  function detailHTML(s, idx){
+    const pts = (s.puntos||[]).map(p=>'<li>'+escapeHtml(p)+'</li>').join('');
+    const nota = s.nota ? '<p class="nota">'+escapeHtml(s.nota)+'</p>' : '';
+    return '<div class="det-head"><span class="big" aria-hidden="true">'+escapeHtml(s.icono||'•')+'</span><div><span class="badge">'+escapeHtml(s.etiqueta||String(idx+1))+'</span><h3>'+escapeHtml(s.titulo||'')+'</h3></div></div>'+
+      '<p class="lead">'+escapeHtml(s.resumen||'')+'</p><ul class="det-list">'+pts+'</ul>'+nota;
+  }
+  function escapeHtml(x){return String(x ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  function selectDetail(i, rootSel, nodeSel, detailId, countId){
+    const nodes = Array.from(document.querySelectorAll(nodeSel));
+    const box = document.getElementById(detailId);
+    if(!nodes.length || !box) return;
+    const idx = (i + nodes.length) % nodes.length;
+    state.active = idx;
+    nodes.forEach((n,k)=>n.setAttribute('aria-pressed', k===idx?'true':'false'));
+    box.innerHTML = detailHTML(SEC[idx], idx);
+    const cnt = document.getElementById(countId); if(cnt) cnt.textContent = (idx+1)+' de '+nodes.length;
+  }
+  if(tipo === 'linea_temporal'){
+    const nodes = Array.from(document.querySelectorAll('.tl-node'));
+    nodes.forEach((n,i)=>n.addEventListener('click',()=>selectDetail(i,'.timeline','.tl-node','detalle','tl-count')));
+    document.getElementById('tl-prev')?.addEventListener('click',()=>selectDetail(state.active-1,'.timeline','.tl-node','detalle','tl-count'));
+    document.getElementById('tl-next')?.addEventListener('click',()=>selectDetail(state.active+1,'.timeline','.tl-node','detalle','tl-count'));
+    selectDetail(0,'.timeline','.tl-node','detalle','tl-count');
+  }
+  if(tipo === 'mapa_conceptual' || tipo === 'mapa_mental'){
+    document.querySelectorAll('.mapa-node').forEach((n,i)=>n.addEventListener('click',()=>selectDetail(i,'.mapa','.mapa-node','detalle',null)));
+    selectDetail(0,'.mapa','.mapa-node','detalle',null);
+  }
+
+  // 4) ruta visual: llevar al bloque correspondiente
+  document.querySelectorAll('.ruta-node').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const i = Number(btn.dataset.goto);
+      if(tipo === 'presentacion'){
+        document.querySelectorAll('.dot')[i+1]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else if(tipo === 'linea_temporal'){
+        document.querySelectorAll('.tl-node')[i]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else if(tipo === 'mapa_conceptual' || tipo === 'mapa_mental'){
+        document.querySelectorAll('.mapa-node')[i]?.click();
+        document.getElementById('visual')?.scrollIntoView({behavior:'smooth'});
+      } else {
+        const card = document.querySelector('.card[data-i="'+i+'"]');
+        if(card){ card.classList.add('open'); const m=card.querySelector('.more'); if(m){m.setAttribute('aria-expanded','true'); m.textContent='Ocultar detalle';} card.scrollIntoView({behavior:'smooth', block:'center'}); }
+      }
+    });
+  });
+
+  // 5) quiz
+  const scoreEl = document.getElementById('score');
+  function updateScore(){
+    const ok = state.quiz.filter(x=>x===true).length;
+    if(scoreEl) scoreEl.textContent = 'Aciertos: '+ok+' de '+qs.length;
+  }
+  document.querySelectorAll('.opt').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const qi = Number(btn.dataset.q), oi = Number(btn.dataset.o);
+      const q = qs[qi]; if(!q) return;
+      const field = document.querySelector('.q[data-q="'+qi+'"]');
+      field.querySelectorAll('.opt').forEach(b=>{ b.disabled = true; });
+      const correct = Number(q.correcta) === oi;
+      btn.classList.add(correct ? 'ok' : 'bad');
+      if(!correct){ field.querySelector('.opt[data-o="'+Number(q.correcta)+'"]')?.classList.add('ok'); }
+      const fb = field.querySelector('.fb');
+      if(fb){ fb.hidden = false; fb.innerHTML = '<b>'+(correct?'¡Correcto!':'Casi.')+'</b> '+escapeHtml(q.explicacion||''); }
+      state.quiz[qi] = correct; updateScore();
+    });
+  });
+
+  // 6) audio-resumen con la voz del navegador
+  const audioBtn = document.getElementById('btn-audio');
+  if(audioBtn){
+    audioBtn.addEventListener('click',()=>{
+      const txt = "Habilidades de pensamiento según Monereo. Siete habilidades, siete actividades y siete TIC para aprender a pensar en Lengua. Mapa mental interactivo sobre las siete habilidades de pensamiento de la clasificación de Monereo, con una actividad y un recurso TIC por habilidad en 3.º de ESO y un apartado de conclusiones que las defiende.";
+      if(!('speechSynthesis' in window)){ audioBtn.querySelector('small').textContent = 'Este navegador no tiene voz integrada; lee el resumen en pantalla.'; return; }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'es-ES'; u.rate = 0.98;
+      window.speechSynthesis.speak(u);
+      audioBtn.classList.add('playing');
+      setTimeout(()=>audioBtn.classList.remove('playing'), 3000);
+    });
+  }
+
+  // 7) impresión
+  document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
+
+  // 8) scrollspy sencillo
+  const links = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
+  const secs = links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if('IntersectionObserver' in window && secs.length){
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{ if(en.isIntersecting){ links.forEach(a=>a.style.background = a.getAttribute('href')==='#'+en.target.id ? '#e8f1f8' : ''); } });
+    },{rootMargin:'-30% 0px -60% 0px'});
+    secs.forEach(s=>io.observe(s));
+  }
+})();
+</script>
+</body>
+</html>
